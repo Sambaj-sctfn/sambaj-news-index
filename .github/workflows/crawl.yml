@@ -1,0 +1,81 @@
+# Crawl → update the sharded index → publish it to the `data` branch (one orphan commit
+# per run, force-pushed, so history never grows) and point the `pointer` branch at it.
+# Public repo: standard GitHub-hosted runners are free and unmetered.
+name: crawl
+on:
+  schedule:
+    - cron: '4,19,34,49 * * * *'
+  workflow_dispatch:
+    inputs:
+      budget:
+        description: crawl time budget (ms)
+        default: '540000'
+concurrency:
+  group: crawl
+  cancel-in-progress: false
+permissions:
+  contents: write
+  actions: write
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch current index (data branch)
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          if git ls-remote --exit-code "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" refs/heads/data >/dev/null; then
+            git clone --quiet --depth 1 --branch data --single-branch "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" data
+          else
+            mkdir data && git -C data init --quiet -b data && git -C data remote add origin "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          fi
+          du -sh data --exclude=.git || true
+      - name: Crawl
+        run: |
+          IMPORT=""
+          if [ ! -f data/meta.json ] && [ -f meta.json ]; then IMPORT="--import=."; fi   # first run: carry over the v1 index
+          node src/crawl.mjs --out=data --budget=${{ github.event.inputs.budget || '540000' }} --window=120 --max-bytes=800000000 $IMPORT | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Publish
+        working-directory: data
+        run: |
+          cp ../DATA_README.md README.md
+          git config user.name "sambaj-index-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --quiet --orphan snapshot
+          git add -A
+          git commit --quiet -m "index $(date -u +%Y-%m-%dT%H:%MZ)"
+          SHA=$(git rev-parse HEAD)
+          N=$(node -e "console.log(require('./meta.json').N)")
+          BLOB=$(printf '{"sha":"%s","updatedAt":"%s","N":%s}\n' "$SHA" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$N" | git hash-object -w --stdin)
+          TREE=$(printf '100644 blob %s\tHEAD.json\n' "$BLOB" | git mktree)
+          PTR=$(git commit-tree "$TREE" -m "pointer → $SHA")
+          git push --quiet --atomic --force origin "$SHA:refs/heads/data" "$PTR:refs/heads/pointer"
+          echo "published $SHA (N=$N)" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Keep schedules alive (GitHub disables crons after 60 days without activity)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X PUT "repos/${GITHUB_REPOSITORY}/actions/workflows/crawl.yml/enable" || true
+          gh api -X PUT "repos/${GITHUB_REPOSITORY}/actions/workflows/keepalive.yml/enable" || true
+      - name: Watchdog (re-dispatch when the cron is not firing)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          last=$(gh run list -R "$GITHUB_REPOSITORY" --workflow crawl.yml --event schedule --limit 1 --json createdAt -q '.[0].createdAt' || true)
+          age=999999
+          if [ -n "$last" ]; then age=$(( $(date +%s) - $(date -d "$last" +%s) )); fi
+          echo "last scheduled run: ${last:-never} (${age}s ago)"
+          if [ "$age" -gt 5400 ] && [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "cron silent for >90 min: chaining the next run in ~10 min"
+            sleep 540
+            gh workflow run crawl.yml -R "$GITHUB_REPOSITORY" --ref main
+          fi

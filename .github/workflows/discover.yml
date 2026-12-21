@@ -1,0 +1,32 @@
+# Weekly: re-validate every candidate outlet (curated list + live IFCN signatory list),
+# auto-discover feeds from homepages (robots.txt honoured) and commit sources/feeds.json.
+name: discover
+on:
+  schedule:
+    - cron: '41 3 * * 0'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: discover
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test test/*.test.mjs
+      - run: node src/discover.mjs --ifcn --budget=1800000 | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Commit if the feed list changed (never shrink it by more than a third)
+        run: |
+          new=$(node -e "console.log(require('./sources/feeds.json').length)")
+          old=$(git show HEAD:sources/feeds.json 2>/dev/null | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{try{console.log(JSON.parse(s).length)}catch{console.log(0)}})")
+          echo "feeds: $old → $new"
+          if [ "$new" -lt $(( old * 2 / 3 )) ]; then echo "refusing: too many outlets lost"; git checkout sources/feeds.json; fi
+          git config user.name "sambaj-index-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sources/feeds.json sources/discovery-report.json
+          git diff --cached --quiet || (git commit -m "sources: weekly feed validation ($new outlets)" && git push)

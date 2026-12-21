@@ -1,0 +1,15 @@
+{
+  "name": "sambaj-news-index",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Free, open, sharded news search index (Persian + international) used by the Sambaj fact-checking service",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "crawl": "node src/crawl.mjs --out=data",
+    "discover": "node src/discover.mjs --ifcn",
+    "query": "node src/query.mjs --remote"
+  },
+  "license": "MIT"
+}

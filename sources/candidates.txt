@@ -1,0 +1,449 @@
+# Candidate outlets: lang|kind|host|name|nameFa|feed urls (space separated; empty → auto-discovery from the homepage)
+# kind: wire | outlet | factcheck | primary | reference
+# Validated by `node src/discover.mjs` → sources/feeds.json (only feeds that answered with items).
+# ---------------- Persian: Iranian news agencies
+fa|wire|mashreghnews.ir|Mashregh News|مشرق نیوز|https://www.mashreghnews.ir/rss
+fa|wire|ana.ir|ANA|خبرگزاری آنا|https://ana.ir/fa/rss
+fa|wire|iqna.ir|IQNA|ایکنا|https://iqna.ir/fa/rss
+fa|wire|shana.ir|Shana|شانا|https://www.shana.ir/rss
+fa|wire|ibna.ir|IBNA|ایبنا|https://www.ibna.ir/rss
+fa|wire|hawzahnews.com|Hawzah News|خبرگزاری حوزه|https://www.hawzahnews.com/rss
+fa|wire|abna24.com|ABNA|ابنا|https://www.abna24.com/rss
+fa|wire|snn.ir|SNN|خبرگزاری دانشجو|https://snn.ir/fa/rss/allnews
+fa|wire|pana.ir|PANA|پانا|https://www.pana.ir/rss
+fa|wire|imna.ir|IMNA|ایمنا|https://www.imna.ir/rss
+fa|wire|borna.news|Borna|برنا|https://www.borna.news/fa/rss/allnews
+fa|wire|mizanonline.ir|Mizan|میزان|https://www.mizanonline.ir/fa/rss/allnews
+fa|wire|iscanews.ir|ISCA News|ایسکانیوز|https://www.iscanews.ir/rss
+fa|wire|irinn.ir|IRINN|شبکه خبر|
+fa|wire|presstv.ir|Press TV|پرس تی‌وی|https://www.presstv.ir/rss.xml
+fa|wire|ifpnews.com|IFP News|آی‌اف‌پی|https://ifpnews.com/feed/
+fa|wire|aa.com.tr/fa|Anadolu Persian|آناتولی فارسی|https://www.aa.com.tr/fa/rss/default?cat=guncel
+fa|wire|parstoday.ir|Pars Today|پارس تودی|https://parstoday.ir/fa/rss
+fa|wire|ecna.ir|ECNA|اکنا|
+fa|wire|sena.ir|Sena|سنا|https://www.sena.ir/rss
+fa|wire|ilnanews|ILNA (all)|ایلنا|
+# ---------------- Persian: Iranian newspapers and sites
+fa|outlet|kayhan.ir|Kayhan|کیهان|https://kayhan.ir/fa/rss/allnews
+fa|outlet|ettelaat.com|Ettelaat|اطلاعات|
+fa|outlet|sharghdaily.com|Shargh|شرق|https://www.sharghdaily.com/fa/rss/allnews
+fa|outlet|hammihanonline.ir|Ham-Mihan|هم‌میهن|https://hammihanonline.ir/fa/rss/allnews
+fa|outlet|jamejamonline.ir|Jame Jam|جام جم|https://jamejamonline.ir/fa/rss/allnews
+fa|outlet|irannewspaper.ir|Iran newspaper|روزنامه ایران|https://irannewspaper.ir/rss
+fa|outlet|javanonline.ir|Javan|جوان|https://www.javanonline.ir/fa/rss/allnews
+fa|outlet|vatanemrooz.ir|Vatan Emrooz|وطن امروز|
+fa|outlet|farhikhtegandaily.com|Farhikhtegan|فرهیختگان|
+fa|outlet|khorasannews.com|Khorasan|خراسان|
+fa|outlet|resalat-news.com|Resalat|رسالت|
+fa|outlet|ebtekarnews.com|Ebtekar|ابتکار|https://www.ebtekarnews.com/fa/rss/allnews
+fa|outlet|armandaily.ir|Arman Melli|آرمان ملی|
+fa|outlet|setaresobh.ir|Setareh Sobh|ستاره صبح|
+fa|outlet|aftabeyazd.ir|Aftab-e Yazd|آفتاب یزد|
+fa|outlet|siasatrooz.ir|Siasat-e Rooz|سیاست روز|
+fa|outlet|eghtesadonline.com|Eghtesad Online|اقتصادآنلاین|https://www.eghtesadonline.com/fa/rss/allnews
+fa|outlet|eghtesadnews.com|Eghtesad News|اقتصاد نیوز|https://www.eghtesadnews.com/fa/rss/allnews
+fa|outlet|ecoiran.com|EcoIran|اکوایران|https://ecoiran.com/fa/rss/allnews
+fa|outlet|tejaratnews.com|Tejarat News|تجارت نیوز|https://tejaratnews.com/feed
+fa|outlet|fararu.com|Fararu|فرارو|https://fararu.com/fa/rss/allnews
+fa|outlet|bartarinha.ir|Bartarinha|برترین‌ها|https://www.bartarinha.ir/fa/rss/allnews
+fa|outlet|khabarfoori.com|Khabarfoori|خبر فوری|https://www.khabarfoori.com/fa/rss/allnews
+fa|outlet|aftabnews.ir|Aftab News|آفتاب نیوز|https://aftabnews.ir/fa/rss/allnews
+fa|outlet|didbaniran.ir|Didban Iran|دیدبان ایران|https://www.didbaniran.ir/fa/rss/allnews
+fa|outlet|rouydad24.ir|Rouydad24|رویداد۲۴|https://www.rouydad24.ir/fa/rss/allnews
+fa|outlet|nournews.ir|Nour News|نورنیوز|https://nournews.ir/fa/rss
+fa|outlet|alef.ir|Alef|الف|https://www.alef.ir/rss
+fa|outlet|jamaran.news|Jamaran|جماران|https://www.jamaran.news/fa/rss/allnews
+fa|outlet|ensafnews.com|Ensaf News|انصاف نیوز|https://www.ensafnews.com/feed/
+fa|outlet|rokna.net|Rokna|رکنا|https://www.rokna.net/fa/rss/allnews
+fa|outlet|khabaronline.ir/econ|Khabaronline|خبرآنلاین|
+fa|outlet|iranwire.com|IranWire|ایران‌وایر|https://iranwire.com/fa/feed/
+fa|outlet|radiozamaneh.com|Radio Zamaneh|رادیو زمانه|https://www.radiozamaneh.com/feed/
+fa|outlet|kayhan.london|Kayhan London|کیهان لندن|https://kayhan.london/fa/feed
+fa|outlet|manototv.com|Manoto|منوتو|
+fa|outlet|ir.voanews.com|VOA Persian|صدای آمریکا|https://ir.voanews.com/api/
+fa|outlet|rfi.fr/fa|RFI Persian|رادیو فرانسه|https://www.rfi.fr/fa/rss
+fa|outlet|trt.net.tr/persian|TRT Persian|تی‌آر‌تی فارسی|https://www.trt.net.tr/persian/rss
+fa|outlet|iran-emrooz.net|Iran Emrooz|ایران امروز|https://www.iran-emrooz.net/index.php?format=feed&type=rss
+fa|outlet|news.gooya.com|Gooya News|گویا نیوز|https://news.gooya.com/feed
+fa|outlet|akhbar-rooz.com|Akhbar-e Rooz|اخبار روز|https://www.akhbar-rooz.com/feed/
+fa|outlet|zeitoons.com|Zeitoon|زیتون|https://www.zeitoons.com/feed
+fa|outlet|hra-news.org|HRANA|هرانا|https://www.hra-news.org/feed/
+fa|outlet|iranhumanrights.org|CHRI|مرکز حقوق بشر ایران|https://iranhumanrights.org/fa/feed/
+fa|outlet|isna.ir/provinces|ISNA provinces|ایسنا استان‌ها|
+fa|outlet|varzesh3.com|Varzesh3|ورزش سه|https://www.varzesh3.com/rss/all
+fa|outlet|khabarvarzeshi.com|Khabar Varzeshi|خبرورزشی|
+fa|outlet|digiato.com|Digiato|دیجیاتو|https://digiato.com/feed
+fa|outlet|zoomit.ir|Zoomit|زومیت|https://www.zoomit.ir/feed/
+fa|outlet|salamatnews.com|Salamat News|سلامت نیوز|https://www.salamatnews.com/rss
+fa|outlet|cinemapress.ir|Cinema Press|سینماپرس|
+fa|outlet|chetor.com|Chetor|چطور|
+fa|outlet|asrkhabar.com|Asr Khabar|عصر خبر|
+fa|outlet|seratnews.com|Serat News|صراط نیوز|https://www.seratnews.com/fa/rss/allnews
+fa|outlet|598.ir|598|۵۹۸|https://www.598.ir/fa/rss/allnews
+fa|outlet|rajanews.com|Raja News|رجانیوز|https://www.rajanews.com/rss.xml
+fa|outlet|defapress.ir|Defa Press|دفاع پرس|https://www.defapress.ir/fa/rss/allnews
+fa|outlet|sepahnews.ir|Sepah News|سپاه نیوز|
+fa|outlet|khamenei.ir|Khamenei.ir|پایگاه رهبری|https://farsi.khamenei.ir/rss
+fa|primary|president.ir|President.ir|پایگاه ریاست جمهوری|https://www.president.ir/fa/rss
+fa|primary|dolat.ir|Dolat.ir|پایگاه دولت|https://dolat.ir/rss
+fa|primary|mfa.ir|Iran MFA|وزارت خارجه|https://mfa.ir/portal/rss
+fa|primary|icana.ir|ICANA (Majlis)|خانه ملت|https://www.icana.ir/fa/rss
+fa|primary|cbi.ir|Central Bank of Iran|بانک مرکزی|
+fa|primary|irimo.ir|IRIMO|هواشناسی|
+fa|outlet|tehrantimes.com/fa|Tehran Times|تهران تایمز|
+fa|outlet|eghtesad100.ir|Eghtesad 100|اقتصاد ۱۰۰|https://www.eghtesad100.ir/fa/rss/allnews
+fa|outlet|khabarban.com|Khabarban|خبربان|
+fa|outlet|shahraranews.ir|Shahrara|شهرآرا|https://shahraranews.ir/fa/rss/allnews
+fa|outlet|esfahanemrooz.ir|Esfahan Emrooz|اصفهان امروز|https://www.esfahanemrooz.ir/fa/rss/allnews
+fa|outlet|isfahanziba.ir|Isfahan Ziba|اصفهان زیبا|
+fa|outlet|khabarjonoob.ir|Khabar Jonoob|خبر جنوب|https://www.khabarjonoob.ir/rss
+fa|outlet|asriran.com/tabriz|Fadaq|فدک|
+fa|outlet|tabriz.ir|Tabriz municipality|شهرداری تبریز|
+fa|outlet|mashhadnews.ir|Mashhad News|مشهدنیوز|
+fa|outlet|kermannews.ir|Kerman News|کرمان نیوز|
+fa|outlet|shirazeh.ir|Shirazeh|شیرازه|
+fa|outlet|hamedanpayam.com|Hamedan Payam|همدان پیام|
+fa|outlet|gilannews.ir|Gilan News|گیلان نیوز|
+fa|outlet|mazandnume.com|Mazand Nume|مازند نومه|
+fa|outlet|kurdpa.net|Kurdpa|کوردپا|
+fa|outlet|hengaw.net|Hengaw|هه‌نگاو|https://hengaw.net/fa/feed
+fa|outlet|halvash.org|Haalvsh|حال‌وش|
+fa|outlet|iranintl.com/afghanistan|Afghanistan International|افغانستان اینترنشنال|https://www.afintl.com/fa/feed
+# ---------------- Persian: Afghanistan (Dari) and Tajikistan
+fa|outlet|8am.media|Hasht-e Subh|هشت صبح|https://8am.media/fa/feed/
+fa|outlet|tolonews.com|TOLOnews|طلوع‌نیوز|https://tolonews.com/fa/rss.xml
+fa|outlet|pajhwok.com|Pajhwok|پژواک|https://pajhwok.com/fa/feed/
+fa|outlet|etilaatroz.com|Etilaatroz|اطلاعات روز|https://www.etilaatroz.com/feed/
+fa|outlet|khaama.com|Khaama Press|خامه پرس|https://www.khaama.com/persian/feed/
+fa|outlet|rukhshana.com|Rukhshana|رخشانه|https://rukhshana.com/fa/feed
+fa|outlet|amu.tv|Amu TV|آمو|https://amu.tv/fa/feed/
+fa|outlet|azadiradio.com|Radio Azadi|رادیو آزادی|https://da.azadiradio.com/api/
+fa|outlet|bakhtarnews.af|Bakhtar|باختر|
+fa|outlet|salamwatandar.com|Salam Watandar|سلام وطندار|https://swn.af/feed/
+fa|outlet|ariananews.af|Ariana News|آریانا نیوز|https://ariananews.af/fa/feed/
+fa|outlet|afghanistan.voanews.com|VOA Dari|صدای آمریکا دری|https://www.darivoa.com/api/
+tg|outlet|ozodi.org|Radio Ozodi|رادیو آزادی تاجیکی|https://www.ozodi.org/api/
+tg|outlet|asiaplustj.info|Asia-Plus|آسیا پلاس|https://asiaplustj.info/rss.xml
+tg|wire|khovar.tj|Khovar|خبرگزاری خاور|https://khovar.tj/feed/
+tg|outlet|sputnik-tj.com|Sputnik Tajikistan|اسپوتنیک تاجیکستان|https://sputnik-tj.com/export/rss2/archive/index.xml
+fa|outlet|bbc.com/persian/afghanistan|BBC Persian Afghanistan|بی‌بی‌سی افغانستان|
+# ---------------- Persian fact-checkers
+fa|factcheck|factnameh.com/en|Factnameh (English)|فکت‌نامه انگلیسی|https://factnameh.com/en/feed
+fa|factcheck|factyar.org|Factyar|فکتیار|https://factyar.org/fa/feed/
+fa|factcheck|gomaneh.com|Gomaneh|گمانه|
+# ---------------- English: wires, broadcasters, broadsheets
+en|outlet|nbcnews.com|NBC News|ان‌بی‌سی|https://feeds.nbcnews.com/nbcnews/public/world https://feeds.nbcnews.com/nbcnews/public/news
+en|outlet|cnn.com|CNN|سی‌ان‌ان|http://rss.cnn.com/rss/edition_world.rss http://rss.cnn.com/rss/edition.rss
+en|outlet|nytimes.com|The New York Times|نیویورک تایمز|https://rss.nytimes.com/services/xml/rss/nyt/World.xml https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml
+en|outlet|washingtonpost.com|The Washington Post|واشنگتن پست|https://feeds.washingtonpost.com/rss/world https://feeds.washingtonpost.com/rss/national
+en|outlet|wsj.com|The Wall Street Journal|وال‌استریت ژورنال|https://feeds.a.dj.com/rss/RSSWorldNews.xml
+en|outlet|ft.com|Financial Times|فایننشال تایمز|https://www.ft.com/world?format=rss
+en|outlet|economist.com|The Economist|اکونومیست|https://www.economist.com/international/rss.xml https://www.economist.com/middle-east-and-africa/rss.xml
+en|outlet|latimes.com|Los Angeles Times|لس‌آنجلس تایمز|https://www.latimes.com/world-nation/rss2.0.xml
+en|outlet|usatoday.com|USA Today|یو‌اس‌ای تودی|
+en|outlet|politico.com|Politico|پولیتیکو|https://rss.politico.com/politics-news.xml
+en|outlet|thehill.com|The Hill|د هیل|https://thehill.com/news/feed/
+en|outlet|axios.com|Axios|اکسیوس|https://api.axios.com/feed/
+en|outlet|foxnews.com|Fox News|فاکس نیوز|https://moxie.foxnews.com/google-publisher/world.xml https://moxie.foxnews.com/google-publisher/politics.xml
+en|outlet|news.sky.com|Sky News|اسکای نیوز|https://feeds.skynews.com/feeds/rss/world.xml https://feeds.skynews.com/feeds/rss/home.xml
+en|outlet|independent.co.uk|The Independent|ایندیپندنت|https://www.independent.co.uk/news/world/rss
+en|outlet|telegraph.co.uk|The Telegraph|تلگراف|https://www.telegraph.co.uk/news/rss.xml
+en|outlet|cbc.ca|CBC News|سی‌بی‌سی|https://www.cbc.ca/webfeed/rss/rss-world https://www.cbc.ca/webfeed/rss/rss-topstories
+en|outlet|globalnews.ca|Global News|گلوبال نیوز|https://globalnews.ca/world/feed/
+en|outlet|abc.net.au|ABC Australia|ای‌بی‌سی استرالیا|https://www.abc.net.au/news/feed/2942460/rss.xml https://www.abc.net.au/news/feed/51120/rss.xml
+en|outlet|smh.com.au|Sydney Morning Herald|سیدنی مورنینگ هرالد|https://www.smh.com.au/rss/world.xml
+en|outlet|rnz.co.nz|RNZ|آر‌ان‌زد|https://www.rnz.co.nz/rss/world.xml
+en|outlet|scmp.com|South China Morning Post|ساوث چاینا مورنینگ پست|https://www.scmp.com/rss/91/feed
+en|outlet|japantimes.co.jp|The Japan Times|ژاپن تایمز|https://www.japantimes.co.jp/feed/
+en|outlet|www3.nhk.or.jp|NHK World|ان‌اچ‌کی|https://www3.nhk.or.jp/rss/news/cat0.xml
+en|outlet|straitstimes.com|The Straits Times|استریتس تایمز|https://www.straitstimes.com/news/world/rss.xml
+en|outlet|thehindu.com|The Hindu|هندو|https://www.thehindu.com/news/international/feeder/default.rss https://www.thehindu.com/news/national/feeder/default.rss
+en|outlet|hindustantimes.com|Hindustan Times|هندوستان تایمز|https://www.hindustantimes.com/feeds/rss/world-news/rssfeed.xml
+en|outlet|timesofindia.indiatimes.com|Times of India|تایمز هند|https://timesofindia.indiatimes.com/rssfeeds/296589292.cms
+en|outlet|indianexpress.com|Indian Express|ایندین اکسپرس|https://indianexpress.com/section/world/feed/
+en|outlet|dawn.com|Dawn|داون|https://www.dawn.com/feeds/home https://www.dawn.com/feeds/world
+en|outlet|arabnews.com|Arab News|عرب نیوز|https://www.arabnews.com/cat/1/rss.xml
+en|outlet|thenationalnews.com|The National|نشنال|https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml
+en|outlet|timesofisrael.com|The Times of Israel|تایمز اسرائیل|https://www.timesofisrael.com/feed/
+en|outlet|jpost.com|Jerusalem Post|جروزالم پست|https://www.jpost.com/rss/rssfeedsheadlines.aspx
+en|outlet|haaretz.com|Haaretz|هاآرتص|https://www.haaretz.com/srv/haaretz-latest-headlines
+en|outlet|middleeasteye.net|Middle East Eye|میدل ایست آی|https://www.middleeasteye.net/rss
+en|outlet|al-monitor.com|Al-Monitor|المانیتور|https://www.al-monitor.com/rss
+en|outlet|voanews.com|VOA News|صدای آمریکا|https://www.voanews.com/api/
+en|outlet|rfi.fr/en|RFI English|آر‌اف‌آی انگلیسی|https://www.rfi.fr/en/rss
+en|outlet|euractiv.com|Euractiv|یوراکتیو|https://www.euractiv.com/feed/
+en|outlet|politico.eu|Politico Europe|پولیتیکو اروپا|https://www.politico.eu/feed/
+en|outlet|cnbc.com|CNBC|سی‌ان‌بی‌سی|https://www.cnbc.com/id/100727362/device/rss/rss.html https://www.cnbc.com/id/100003114/device/rss/rss.html
+en|outlet|marketwatch.com|MarketWatch|مارکت‌واچ|https://feeds.content.dowjones.io/public/rss/mw_topstories
+en|outlet|theconversation.com|The Conversation|کانورسیشن|https://theconversation.com/global/articles.atom
+en|outlet|propublica.org|ProPublica|پروپابلیکا|https://www.propublica.org/feeds/propublica/main
+en|outlet|pbs.org|PBS NewsHour|پی‌بی‌اس|https://www.pbs.org/newshour/feeds/rss/headlines https://www.pbs.org/newshour/feeds/rss/world
+en|outlet|newsweek.com|Newsweek|نیوزویک|https://www.newsweek.com/rss
+en|outlet|time.com|TIME|تایم|https://time.com/feed/
+en|outlet|theatlantic.com|The Atlantic|آتلانتیک|https://www.theatlantic.com/feed/all/
+en|outlet|vox.com|Vox|واکس|https://www.vox.com/rss/index.xml
+en|outlet|nature.com|Nature News|نیچر|https://www.nature.com/nature.rss
+en|outlet|science.org|Science|ساینس|https://www.science.org/rss/news_current.xml
+en|outlet|scientificamerican.com|Scientific American|ساینتیفیک امریکن|http://rss.sciam.com/ScientificAmerican-Global
+en|outlet|newscientist.com|New Scientist|نیو ساینتیست|https://www.newscientist.com/feed/home/
+en|outlet|livescience.com|Live Science|لایو ساینس|https://www.livescience.com/feeds/all
+en|outlet|arstechnica.com|Ars Technica|آرس تکنیکا|https://feeds.arstechnica.com/arstechnica/index
+en|outlet|wired.com|Wired|وایرد|https://www.wired.com/feed/rss
+en|outlet|theverge.com|The Verge|ورج|https://www.theverge.com/rss/index.xml
+en|outlet|techcrunch.com|TechCrunch|تک‌کرانچ|https://techcrunch.com/feed/
+en|outlet|bbc.com/science|BBC Science|بی‌بی‌سی علم|https://feeds.bbci.co.uk/news/science_and_environment/rss.xml https://feeds.bbci.co.uk/news/health/rss.xml https://feeds.bbci.co.uk/news/business/rss.xml https://feeds.bbci.co.uk/news/world/middle_east/rss.xml
+en|outlet|theguardian.com/all|The Guardian (all)|گاردین|https://www.theguardian.com/international/rss https://www.theguardian.com/science/rss https://www.theguardian.com/world/middleeast/rss
+en|outlet|aljazeera.com/me|Al Jazeera ME|الجزیره|
+en|outlet|presstv.ir/en|Press TV English|پرس تی‌وی انگلیسی|
+en|wire|mehrnews.com/en|Mehr News English|مهر انگلیسی|https://en.mehrnews.com/rss
+en|wire|tasnimnews.com/en|Tasnim English|تسنیم انگلیسی|https://www.tasnimnews.com/en/rss/feed/0/7/0/
+en|wire|isna.ir/en|ISNA English|ایسنا انگلیسی|https://en.isna.ir/rss
+en|outlet|iranwire.com/en|IranWire English|ایران‌وایر انگلیسی|https://iranwire.com/en/feed/
+en|outlet|iranintl.com/en|Iran International English|ایران اینترنشنال انگلیسی|https://www.iranintl.com/en/feed
+en|outlet|kabulnow.com|KabulNow|کابل‌ناو|https://kabulnow.com/feed/
+en|outlet|tolonews.com/en|TOLOnews English|طلوع‌نیوز انگلیسی|https://tolonews.com/rss.xml
+en|outlet|eurasianet.org|Eurasianet|یوریشیانت|https://eurasianet.org/rss.xml
+en|outlet|thediplomat.com|The Diplomat|دیپلمات|https://thediplomat.com/feed/
+en|outlet|foreignpolicy.com|Foreign Policy|فارن پالیسی|https://foreignpolicy.com/feed/
+en|outlet|bellingcat.com|Bellingcat|بلینگکت|https://www.bellingcat.com/feed/
+en|outlet|kyivindependent.com|Kyiv Independent|کی‌یف ایندیپندنت|https://kyivindependent.com/rss/
+en|outlet|themoscowtimes.com|The Moscow Times|مسکو تایمز|https://www.themoscowtimes.com/rss/news
+en|outlet|dailysabah.com|Daily Sabah|دیلی صباح|https://www.dailysabah.com/rssFeed/world
+en|outlet|hurriyetdailynews.com|Hurriyet Daily News|حریت دیلی نیوز|https://www.hurriyetdailynews.com/rss
+en|outlet|trtworld.com|TRT World|تی‌آر‌تی ورلد|https://www.trtworld.com/rss
+en|outlet|aa.com.tr/en|Anadolu Agency English|آناتولی انگلیسی|https://www.aa.com.tr/en/rss/default?cat=guncel
+en|wire|upi.com|UPI|یو‌پی‌آی|https://rss.upi.com/news/top_news.rss https://rss.upi.com/news/world_news.rss
+en|wire|xinhuanet.com|Xinhua|شین‌هوا|http://www.news.cn/english/rss/worldrss.xml
+en|wire|kyodonews.net|Kyodo|کیودو|https://english.kyodonews.net/rss/all.xml
+en|wire|yonhapnews|Yonhap|یونهاپ|https://en.yna.co.kr/RSS/news.xml
+en|wire|tass.com|TASS|تاس|https://tass.com/rss/v2.xml
+en|wire|apnews.com/hub|AP (topics)|آسوشیتدپرس|
+en|wire|pa.media|PA Media|پی‌ای|
+en|wire|efe.com/en|EFE English|افه|
+en|outlet|bloomberg.com|Bloomberg|بلومبرگ|https://feeds.bloomberg.com/politics/news.rss https://feeds.bloomberg.com/markets/news.rss
+en|outlet|businessinsider.com|Business Insider|بیزینس اینسایدر|https://feeds.businessinsider.com/custom/all
+en|outlet|irishtimes.com|The Irish Times|آیریش تایمز|https://www.irishtimes.com/arc/outboundfeeds/feed-world/?outputType=xml
+en|outlet|thejournal.ie|TheJournal.ie|ژورنال|https://www.thejournal.ie/feed/
+en|outlet|dw.com/en/top|DW Top|دویچه‌وله|https://rss.dw.com/xml/rss-en-top
+en|outlet|france24.com/me|France 24 ME|فرانس ۲۴|https://www.france24.com/en/middle-east/rss
+en|outlet|lemonde.fr/en|Le Monde English|لوموند انگلیسی|https://www.lemonde.fr/en/rss/une.xml
+en|outlet|spiegel.de/international|Spiegel International|اشپیگل انگلیسی|https://www.spiegel.de/international/index.rss
+en|outlet|elpais.com/en|El País English|ال‌پائیس انگلیسی|https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada
+en|outlet|africanews.com|Africanews|آفریکانیوز|https://www.africanews.com/feed/rss
+en|outlet|allafrica.com|AllAfrica|آل‌آفریکا|https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf
+en|outlet|mercopress.com|MercoPress|مرکوپرس|https://en.mercopress.com/rss/
+en|outlet|batimes.com.ar|Buenos Aires Times|بوئنوس آیرس تایمز|
+en|outlet|koreaherald.com|Korea Herald|کره هرالد|https://www.koreaherald.com/common/rss_xml.php?ct=102
+en|outlet|bangkokpost.com|Bangkok Post|بانکوک پست|https://www.bangkokpost.com/rss/data/world.xml
+en|outlet|rappler.com|Rappler|رپلر|https://www.rappler.com/feed/
+en|outlet|thestar.com.my|The Star Malaysia|استار|
+en|outlet|channelnewsasia.com|CNA|سی‌ان‌ای|https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml
+en|outlet|geo.tv|Geo News|جیو نیوز|https://www.geo.tv/rss/1/1
+en|outlet|thedailystar.net|The Daily Star|دیلی استار|https://www.thedailystar.net/frontpage/rss.xml
+en|outlet|gulfnews.com|Gulf News|گلف نیوز|https://gulfnews.com/rss
+en|outlet|khaleejtimes.com|Khaleej Times|خلیج تایمز|
+en|outlet|thenewarab.com|The New Arab|نیو عرب|https://www.newarab.com/rss
+en|outlet|rudaw.net|Rudaw English|روداو|https://www.rudaw.net/english/rss
+en|outlet|kurdistan24.net|Kurdistan24|کردستان۲۴|
+en|outlet|thecradle.co|The Cradle|کریدل|
+en|outlet|amwaj.media|Amwaj.media|امواج|https://amwaj.media/rss
+en|outlet|stimson.org|Stimson|استیمسون|
+en|reference|iaea.org|IAEA|آژانس انرژی اتمی|https://www.iaea.org/feeds/topnews
+en|primary|unhcr.org|UNHCR|کمیساریای پناهندگان|https://www.unhcr.org/rss
+en|primary|state.gov|US State Department|وزارت خارجه آمریکا|https://www.state.gov/rss-feed/press-releases/feed/
+en|primary|reliefweb.int|ReliefWeb|ریلیف‌وب|https://reliefweb.int/updates/rss.xml
+en|primary|ec.europa.eu|European Commission|کمیسیون اروپا|
+en|primary|nasa.gov|NASA|ناسا|https://www.nasa.gov/news-release/feed/
+en|primary|earthquake.usgs.gov|USGS Earthquakes|زمین‌لرزه‌های USGS|https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.atom
+en|primary|cdc.gov|CDC|سی‌دی‌سی|
+en|primary|imf.org|IMF|صندوق بین‌المللی پول|https://www.imf.org/en/News/rss?language=eng
+en|primary|worldbank.org|World Bank|بانک جهانی|
+en|primary|amnesty.org|Amnesty International|عفو بین‌الملل|https://www.amnesty.org/en/feed/
+en|primary|hrw.org|Human Rights Watch|دیده‌بان حقوق بشر|https://www.hrw.org/rss/news
+# ---------------- English fact-checkers (more; IFCN list is added by discovery)
+en|factcheck|apnews.com/ap-fact-check|AP Fact Check|راستی‌آزمایی آسوشیتدپرس|
+en|factcheck|healthfeedback.org|Health Feedback|هلث فیدبک|https://healthfeedback.org/feed/
+en|factcheck|climatefeedback.org|Climate Feedback|کلایمت فیدبک|https://climatefeedback.org/feed/
+en|factcheck|checkyourfact.com|Check Your Fact|چک یور فکت|https://checkyourfact.com/feed/
+en|factcheck|boomlive.in|BOOM|بوم|https://www.boomlive.in/feeds/rss.xml
+en|factcheck|factly.in|Factly|فکتلی|https://factly.in/feed/
+en|factcheck|altnews.in|Alt News|آلت نیوز|https://www.altnews.in/feed/
+en|factcheck|newschecker.in|Newschecker|نیوزچکر|https://newschecker.in/feed
+en|factcheck|verafiles.org|VERA Files|ورا فایلز|https://verafiles.org/feed
+en|factcheck|pesacheck.org|PesaCheck|پساچک|https://pesacheck.org/feed
+en|factcheck|dubawa.org|Dubawa|دوباوا|https://dubawa.org/feed/
+en|factcheck|stopfake.org|StopFake|استاپ فیک|https://www.stopfake.org/en/feed/
+en|factcheck|euvsdisinfo.eu|EUvsDisinfo|EUvsDisinfo|https://euvsdisinfo.eu/feed/
+en|factcheck|logicallyfacts.com|Logically Facts|لاجیکالی|
+en|factcheck|thequint.com/webqoof|The Quint WebQoof|وب‌کوف|
+en|factcheck|factcheck.thecable.ng|TheCable Fact Check|کیبل|
+en|factcheck|usatoday.com/factcheck|USA Today Fact Check|راستی‌آزمایی یو‌اس‌ای تودی|
+en|factcheck|washingtonpost.com/fact-checker|WaPo Fact Checker|راستی‌آزمایی واشنگتن پست|
+en|factcheck|aap.com.au/factcheck|AAP FactCheck|ای‌ای‌پی|https://www.aap.com.au/factcheck/feed/
+en|factcheck|factcheck.afp.com/en|AFP Fact Check (site)|راستی‌آزمایی AFP|https://factcheck.afp.com/rss.xml
+en|factcheck|misbar.com/ar|Misbar Arabic|مسبار عربی|https://misbar.com/rss
+en|factcheck|bbc.com/verify|BBC Verify|بی‌بی‌سی وریفای|
+# ---------------- Arabic
+ar|outlet|aljazeera.net|Al Jazeera Arabic|الجزیره عربی|https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9
+ar|outlet|alarabiya.net|Al Arabiya|العربیه|https://www.alarabiya.net/.mrss/ar.xml
+ar|outlet|bbc.com/arabic|BBC Arabic|بی‌بی‌سی عربی|https://feeds.bbci.co.uk/arabic/rss.xml
+ar|outlet|skynewsarabia.com|Sky News Arabia|اسکای نیوز عربی|https://www.skynewsarabia.com/web/rss
+ar|outlet|france24.com/ar|France 24 Arabic|فرانس ۲۴ عربی|https://www.france24.com/ar/rss
+ar|outlet|dw.com/ar|DW Arabic|دویچه‌وله عربی|https://rss.dw.com/rdf/rss-ar-all
+ar|outlet|arabic.rt.com|RT Arabic|آرتی عربی|https://arabic.rt.com/rss/
+ar|outlet|arabic.cnn.com|CNN Arabic|سی‌ان‌ان عربی|
+ar|outlet|aawsat.com|Asharq Al-Awsat|الشرق الاوسط|https://aawsat.com/feed
+ar|outlet|alquds.co.uk|Al-Quds Al-Arabi|القدس العربی|https://www.alquds.co.uk/feed/
+ar|outlet|almayadeen.net|Al Mayadeen|المیادین|https://www.almayadeen.net/rss
+ar|outlet|alhurra.com|Alhurra|الحره|https://www.alhurra.com/api/
+ar|outlet|independentarabia.com|Independent Arabia|ایندیپندنت عربی|https://www.independentarabia.com/rss.xml
+ar|outlet|al-akhbar.com|Al-Akhbar|الاخبار|
+ar|outlet|annahar.com|An-Nahar|النهار|
+ar|outlet|youm7.com|Youm7|الیوم السابع|https://www.youm7.com/rss/SectionRss?SectionID=65
+ar|outlet|ahram.org.eg|Al-Ahram|الاهرام|
+ar|outlet|masrawy.com|Masrawy|مصراوی|
+ar|outlet|shorouknews.com|Shorouk News|الشروق|https://www.shorouknews.com/rss
+ar|outlet|enabbaladi.net|Enab Baladi|عنب بلدی|https://www.enabbaladi.net/feed
+ar|wire|kuna.net.kw|KUNA|کونا|
+ar|wire|wam.ae|WAM|وام|
+ar|wire|spa.gov.sa|SPA|واس|
+ar|wire|sana.sy|SANA|سانا|https://sana.sy/feed/
+ar|wire|petra.gov.jo|Petra|پترا|
+ar|wire|qna.org.qa|QNA|قنا|
+ar|outlet|alaraby.co.uk|Al-Araby Al-Jadeed|العربی الجدید|https://www.alaraby.co.uk/rss
+ar|outlet|arabi21.com|Arabi21|عربی۲۱|https://arabi21.com/rss
+ar|outlet|elaph.com|Elaph|ایلاف|
+ar|outlet|euronews.com/ar|Euronews Arabic|یورونیوز عربی|https://arabic.euronews.com/rss
+ar|outlet|aa.com.tr/ar|Anadolu Arabic|آناتولی عربی|https://www.aa.com.tr/ar/rss/default?cat=guncel
+ar|outlet|shafaq.com|Shafaq News|شفق نیوز|
+ar|outlet|alsumaria.tv|Alsumaria|السومریه|
+ar|outlet|rudaw.net/arabic|Rudaw Arabic|روداو عربی|https://www.rudaw.net/arabic/rss
+ar|outlet|hespress.com|Hespress|هسپرس|https://www.hespress.com/feed
+ar|outlet|aljazeera.net/mubasher|Al Jazeera Mubasher|الجزیره مباشر|
+ar|factcheck|fatabyyano.net|Fatabyyano|فتبینوا|https://fatabyyano.net/feed/
+ar|factcheck|akhbarmeter.org|Akhbarmeter|اخبارمتر|
+ar|factcheck|verify-sy.com|Verify-Sy|تأکد|
+ar|factcheck|kashif.ps|Kashif|کاشف|
+# ---------------- French
+fr|outlet|lemonde.fr|Le Monde|لوموند|https://www.lemonde.fr/rss/une.xml https://www.lemonde.fr/international/rss_full.xml
+fr|outlet|lefigaro.fr|Le Figaro|لوفیگارو|https://www.lefigaro.fr/rss/figaro_actualites.xml https://www.lefigaro.fr/rss/figaro_international.xml
+fr|outlet|liberation.fr|Libération|لیبراسیون|https://www.liberation.fr/arc/outboundfeeds/rss-all/collection/accueil-une/?outputType=xml
+fr|outlet|france24.com/fr|France 24 FR|فرانس ۲۴ فرانسوی|https://www.france24.com/fr/rss
+fr|outlet|rfi.fr/fr|RFI|آر‌اف‌آی|https://www.rfi.fr/fr/rss
+fr|outlet|francetvinfo.fr|Franceinfo|فرانس‌اینفو|https://www.francetvinfo.fr/titres.rss https://www.francetvinfo.fr/monde.rss
+fr|outlet|20minutes.fr|20 Minutes|۲۰ مینوت|https://www.20minutes.fr/feeds/rss-une.xml
+fr|outlet|ouest-france.fr|Ouest-France|اوست فرانس|https://www.ouest-france.fr/rss/une
+fr|outlet|leparisien.fr|Le Parisien|لوپاریزین|https://feeds.leparisien.fr/leparisien/rss
+fr|outlet|lexpress.fr|L'Express|اکسپرس|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml
+fr|outlet|lepoint.fr|Le Point|لوپوئن|https://www.lepoint.fr/rss.xml
+fr|outlet|nouvelobs.com|L'Obs|لوبس|https://www.nouvelobs.com/a-la-une/rss.xml
+fr|outlet|euronews.com/fr|Euronews FR|یورونیوز فرانسوی|https://fr.euronews.com/rss
+fr|outlet|tf1info.fr|TF1 Info|تی‌اف۱|https://www.tf1info.fr/feeds/rss-une.xml
+fr|outlet|bfmtv.com|BFMTV|بی‌اف‌ام|https://www.bfmtv.com/rss/news-24-7/
+fr|outlet|la-croix.com|La Croix|لاکروا|https://www.la-croix.com/RSS/UNIVERS
+fr|outlet|courrierinternational.com|Courrier international|کوریه انترناسیونال|https://www.courrierinternational.com/feed/all/rss.xml
+fr|outlet|rtbf.be|RTBF|آر‌تی‌بی‌اف|
+fr|outlet|lesoir.be|Le Soir|لوسوار|https://www.lesoir.be/rss/81853/cible_principale_gratuit
+fr|outlet|rts.ch|RTS|آر‌تی‌اس|https://www.rts.ch/info/?format=rss/news
+fr|outlet|letemps.ch|Le Temps|لوتان|https://www.letemps.ch/articles.rss
+fr|outlet|ici.radio-canada.ca|Radio-Canada|رادیو کانادا|https://ici.radio-canada.ca/rss/4159
+fr|outlet|lapresse.ca|La Presse|لاپرس|https://www.lapresse.ca/actualites/rss
+fr|outlet|jeuneafrique.com|Jeune Afrique|ژن آفریک|https://www.jeuneafrique.com/feed/
+fr|outlet|dw.com/fr|DW Français|دویچه‌وله فرانسوی|https://rss.dw.com/rdf/rss-fr-all
+fr|factcheck|factuel.afp.com|AFP Factuel|راستی‌آزمایی AFP فرانسوی|https://factuel.afp.com/rss.xml
+fr|factcheck|lessurligneurs.eu|Les Surligneurs|لس سورلینیور|
+# ---------------- German
+de|outlet|spiegel.de|Der Spiegel|اشپیگل|https://www.spiegel.de/schlagzeilen/index.rss https://www.spiegel.de/ausland/index.rss
+de|outlet|zeit.de|Die Zeit|دی‌سایت|https://newsfeed.zeit.de/index https://newsfeed.zeit.de/politik/index
+de|outlet|faz.net|FAZ|فرانکفورتر آلگماینه|https://www.faz.net/rss/aktuell/ https://www.faz.net/rss/aktuell/politik/ausland/
+de|outlet|sueddeutsche.de|Süddeutsche Zeitung|زود‌دویچه|https://rss.sueddeutsche.de/rss/Topthemen https://rss.sueddeutsche.de/rss/Politik
+de|outlet|tagesschau.de|Tagesschau|تاگس‌شاو|https://www.tagesschau.de/index~rss2.xml https://www.tagesschau.de/ausland/index~rss2.xml
+de|outlet|zdf.de|ZDFheute|زد‌د‌اف|https://www.zdf.de/rss/zdf/nachrichten
+de|outlet|dw.com/de|DW Deutsch|دویچه‌وله آلمانی|https://rss.dw.com/rdf/rss-de-all
+de|outlet|welt.de|Die Welt|دی‌ولت|https://www.welt.de/feeds/latest.rss https://www.welt.de/feeds/section/politik/ausland.rss
+de|outlet|focus.de|Focus|فوکوس|https://rss.focus.de/fol/XML/rss_folnews.xml
+de|outlet|n-tv.de|n-tv|ان‌تی‌وی|https://www.n-tv.de/rss
+de|outlet|stern.de|Stern|اشترن|https://www.stern.de/feed/standard/alle-nachrichten/
+de|outlet|handelsblatt.com|Handelsblatt|هندلزبلات|https://www.handelsblatt.com/contentexport/feed/top-themen
+de|outlet|taz.de|taz|تاتس|https://taz.de/!p4608;rss/
+de|outlet|nzz.ch|NZZ|نویه تسورشر|https://www.nzz.ch/recent.rss
+de|outlet|derstandard.at|Der Standard|در اشتاندارد|https://www.derstandard.at/rss
+de|outlet|orf.at|ORF|او‌ار‌اف|https://rss.orf.at/news.xml
+de|outlet|srf.ch|SRF|اس‌ار‌اف|https://www.srf.ch/news/bnf/rss/1646
+de|outlet|deutschlandfunk.de|Deutschlandfunk|دویچلاند‌فونک|https://www.deutschlandfunk.de/nachrichten-100.rss
+de|outlet|euronews.com/de|Euronews DE|یورونیوز آلمانی|https://de.euronews.com/rss
+de|factcheck|correctiv.org|Correctiv|کورکتیو|https://correctiv.org/feed/
+de|factcheck|dpa-factchecking.com|dpa Faktencheck|دی‌پی‌ای|
+de|factcheck|mimikama.org|Mimikama|میمیکاما|https://www.mimikama.org/feed/
+# ---------------- Spanish
+es|outlet|elpais.com|El País|ال پائیس|https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada
+es|outlet|elmundo.es|El Mundo|ال موندو|https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml
+es|outlet|abc.es|ABC España|آ‌ب‌ث|https://www.abc.es/rss/2.0/portada/
+es|outlet|lavanguardia.com|La Vanguardia|لا وانگواردیا|https://www.lavanguardia.com/rss/home.xml https://www.lavanguardia.com/rss/internacional.xml
+es|outlet|rtve.es|RTVE|آر‌تی‌وی‌ای|https://api2.rtve.es/rss/temas_noticias.xml
+es|outlet|20minutos.es|20minutos|۲۰ مینوتوس|https://www.20minutos.es/rss/
+es|outlet|eldiario.es|elDiario.es|ال دیاریو|https://www.eldiario.es/rss/
+es|wire|efe.com|EFE|افه|https://efe.com/feed/
+es|outlet|infobae.com|Infobae|اینفوبای|https://www.infobae.com/arc/outboundfeeds/rss/
+es|outlet|clarin.com|Clarín|کلارین|https://www.clarin.com/rss/lo-ultimo/
+es|outlet|lanacion.com.ar|La Nación|لاناسیون|https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml
+es|outlet|eltiempo.com|El Tiempo|ال تیمپو|https://www.eltiempo.com/rss/mundo.xml
+es|outlet|elespectador.com|El Espectador|ال اسپکتادور|https://www.elespectador.com/arc/outboundfeeds/rss/?outputType=xml
+es|outlet|eluniversal.com.mx|El Universal|ال اونیورسال|https://www.eluniversal.com.mx/arc/outboundfeeds/rss/?outputType=xml
+es|outlet|milenio.com|Milenio|میلنیو|
+es|outlet|bbc.com/mundo|BBC Mundo|بی‌بی‌سی موندو|https://feeds.bbci.co.uk/mundo/rss.xml
+es|outlet|cnnespanol.cnn.com|CNN en Español|سی‌ان‌ان اسپانیایی|https://cnnespanol.cnn.com/feed/
+es|outlet|dw.com/es|DW Español|دویچه‌وله اسپانیایی|https://rss.dw.com/rdf/rss-sp-all
+es|outlet|france24.com/es|France 24 ES|فرانس ۲۴ اسپانیایی|https://www.france24.com/es/rss
+es|outlet|euronews.com/es|Euronews ES|یورونیوز اسپانیایی|https://es.euronews.com/rss
+es|outlet|elconfidencial.com|El Confidencial|ال کونفیدنسیال|https://rss.elconfidencial.com/espana/
+es|factcheck|maldita.es|Maldita|مالدیتا|https://maldita.es/feed/
+es|factcheck|newtral.es|Newtral|نوترال|https://www.newtral.es/feed/
+es|factcheck|chequeado.com|Chequeado|چکئادو|https://chequeado.com/feed/
+es|factcheck|colombiacheck.com|Colombiacheck|کلمبیاچک|https://colombiacheck.com/rss.xml
+es|factcheck|animalpolitico.com|Animal Político|انیمال پولیتیکو|
+es|factcheck|efe.com/verifica|EFE Verifica|افه وریفیکا|
+# ---------------- Russian
+ru|wire|ria.ru|RIA Novosti|ریا نووستی|https://ria.ru/export/rss2/archive/index.xml
+ru|wire|tass.ru|TASS (ru)|تاس روسی|https://tass.ru/rss/v2.xml
+ru|wire|interfax.ru|Interfax|اینترفاکس|https://www.interfax.ru/rss.asp
+ru|outlet|kommersant.ru|Kommersant|کومرسانت|https://www.kommersant.ru/RSS/news.xml
+ru|outlet|rbc.ru|RBC|آر‌بی‌سی|https://rssexport.rbc.ru/rbcnews/news/30/full.rss
+ru|outlet|meduza.io|Meduza|مدوزا|https://meduza.io/rss/all
+ru|outlet|novayagazeta.eu|Novaya Gazeta Europe|نوایا گازتا|
+ru|outlet|bbc.com/russian|BBC Russian|بی‌بی‌سی روسی|https://feeds.bbci.co.uk/russian/rss.xml
+ru|outlet|dw.com/ru|DW Russian|دویچه‌وله روسی|https://rss.dw.com/rdf/rss-ru-all
+ru|outlet|lenta.ru|Lenta.ru|لنتا|https://lenta.ru/rss
+ru|outlet|gazeta.ru|Gazeta.ru|گازتا|https://www.gazeta.ru/export/rss/lenta.xml
+ru|outlet|vedomosti.ru|Vedomosti|ودوموستی|https://www.vedomosti.ru/rss/news
+ru|outlet|iz.ru|Izvestia|ایزوستیا|https://iz.ru/xml/rss/all.xml
+ru|outlet|fontanka.ru|Fontanka|فونتانکا|https://www.fontanka.ru/fontanka.rss
+ru|outlet|svoboda.org|Radio Svoboda|رادیو آزادی روسی|https://www.svoboda.org/api/
+ru|outlet|currenttime.tv|Current Time|نستایاشچه وریمیا|https://www.currenttime.tv/api/
+ru|outlet|euronews.com/ru|Euronews RU|یورونیوز روسی|https://ru.euronews.com/rss
+ru|outlet|russian.rt.com|RT (ru)|آرتی روسی|https://russian.rt.com/rss
+ru|factcheck|provereno.media|Provereno|پروورنو|https://provereno.media/feed/
+# ---------------- Turkish
+tr|wire|aa.com.tr/tr|Anadolu Ajansı|آناتولی|https://www.aa.com.tr/tr/rss/default?cat=guncel
+tr|outlet|trthaber.com|TRT Haber|تی‌آر‌تی خبر|https://www.trthaber.com/sondakika.rss
+tr|outlet|hurriyet.com.tr|Hürriyet|حریت|https://www.hurriyet.com.tr/rss/anasayfa
+tr|outlet|milliyet.com.tr|Milliyet|ملیت|https://www.milliyet.com.tr/rss/rssnew/gundemrss.xml
+tr|outlet|sozcu.com.tr|Sözcü|سوزجو|https://www.sozcu.com.tr/feeds-rss-category-sozcu
+tr|outlet|sabah.com.tr|Sabah|صباح|https://www.sabah.com.tr/rss/anasayfa.xml
+tr|outlet|cumhuriyet.com.tr|Cumhuriyet|جمهوریت|https://www.cumhuriyet.com.tr/rss/son_dakika.xml
+tr|outlet|ntv.com.tr|NTV|ان‌تی‌وی ترکیه|https://www.ntv.com.tr/gundem.rss
+tr|outlet|haberturk.com|Habertürk|هابرتورک|https://www.haberturk.com/rss
+tr|outlet|bianet.org|Bianet|بیانت|https://bianet.org/biamag.rss
+tr|outlet|bbc.com/turkce|BBC Türkçe|بی‌بی‌سی ترکی|https://feeds.bbci.co.uk/turkce/rss.xml
+tr|outlet|dw.com/tr|DW Türkçe|دویچه‌وله ترکی|https://rss.dw.com/rdf/rss-tur-all
+tr|outlet|euronews.com/tr|Euronews TR|یورونیوز ترکی|https://tr.euronews.com/rss
+tr|outlet|t24.com.tr|T24|تی۲۴|https://t24.com.tr/rss
+tr|outlet|gazeteduvar.com.tr|Gazete Duvar|گازته دووار|
+tr|outlet|iha.com.tr|İHA|ایها|https://www.iha.com.tr/rss
+tr|factcheck|teyit.org|Teyit|تییت|https://teyit.org/feed
+tr|factcheck|dogrulukpayi.com|Doğruluk Payı|دوغرولوک پایی|
+tr|factcheck|dogrula.org|Doğrula|دوغرولا|
+# ---------------- Pashto / Urdu / Kurdish (regional)
+ps|outlet|bbc.com/pashto|BBC Pashto|بی‌بی‌سی پشتو|https://feeds.bbci.co.uk/pashto/rss.xml
+ur|outlet|bbc.com/urdu|BBC Urdu|بی‌بی‌سی اردو|https://feeds.bbci.co.uk/urdu/rss.xml
+ku|outlet|rudaw.net/sorani|Rudaw Sorani|روداو سورانی|https://www.rudaw.net/sorani/rss

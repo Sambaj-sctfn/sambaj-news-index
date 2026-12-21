@@ -1,0 +1,246 @@
+[
+ {
+  "id": "irna",
+  "name": "IRNA",
+  "nameFa": "ایرنا",
+  "host": "irna.ir",
+  "lang": "fa",
+  "kind": "wire",
+  "urls": [
+   "https://www.irna.ir/rss"
+  ]
+ },
+ {
+  "id": "iranintl",
+  "name": "Iran International",
+  "nameFa": "ایران اینترنشنال",
+  "host": "iranintl.com",
+  "lang": "fa",
+  "kind": "outlet",
+  "urls": [
+   "https://www.iranintl.com/fa/feed"
+  ]
+ },
+ {
+  "id": "snopes",
+  "name": "Snopes",
+  "nameFa": "اسنوپس",
+  "host": "snopes.com",
+  "lang": "en",
+  "kind": "factcheck",
+  "urls": [
+   "https://www.snopes.com/feed/"
+  ]
+ },
+ {
+  "id": "mizanonline-ir",
+  "name": "Mizan",
+  "nameFa": "میزان",
+  "host": "mizanonline.ir",
+  "lang": "fa",
+  "kind": "wire",
+  "urls": [
+   "https://www.mizanonline.ir/fa/rss/allnews"
+  ]
+ },
+ {
+  "id": "resalat-news-com",
+  "name": "Resalat",
+  "nameFa": "رسالت",
+  "host": "resalat-news.com",
+  "lang": "fa",
+  "kind": "outlet",
+  "urls": [
+   "https://resalat-news.com/feed/"
+  ]
+ },
+ {
+  "id": "rokna-net",
+  "name": "Rokna",
+  "nameFa": "رکنا",
+  "host": "rokna.net",
+  "lang": "fa",
+  "kind": "outlet",
+  "urls": [
+   "https://www.rokna.net/feeds/"
+  ]
+ },
+ {
+  "id": "salamatnews-com",
+  "name": "Salamat News",
+  "nameFa": "سلامت نیوز",
+  "host": "salamatnews.com",
+  "lang": "fa",
+  "kind": "outlet",
+  "urls": [
+   "https://www.salamatnews.com/rss"
+  ]
+ },
+ {
+  "id": "esfahanemrooz-ir",
+  "name": "Esfahan Emrooz",
+  "nameFa": "اصفهان امروز",
+  "host": "esfahanemrooz.ir",
+  "lang": "fa",
+  "kind": "outlet",
+  "urls": [
+   "https://esfahanemrooz.ir/rss.xml"
+  ]
+ },
+ {
+  "id": "rukhshana-com",
+  "name": "Rukhshana",
+  "nameFa": "رخشانه",
+  "host": "rukhshana.com",
+  "lang": "fa",
+  "kind": "outlet",
+  "urls": [
+   "https://rukhshana.com/feed/"
+  ]
+ },
+ {
+  "id": "ft-com",
+  "name": "Financial Times",
+  "nameFa": "فایننشال تایمز",
+  "host": "ft.com",
+  "lang": "en",
+  "kind": "outlet",
+  "urls": [
+   "https://www.ft.com/world?format=rss"
+  ]
+ },
+ {
+  "id": "thehindu-com",
+  "name": "The Hindu",
+  "nameFa": "هندو",
+  "host": "thehindu.com",
+  "lang": "en",
+  "kind": "outlet",
+  "urls": [
+   "https://www.thehindu.com/news/international/feeder/default.rss",
+   "https://www.thehindu.com/news/national/feeder/default.rss"
+  ]
+ },
+ {
+  "id": "pbs-org",
+  "name": "PBS NewsHour",
+  "nameFa": "پی‌بی‌اس",
+  "host": "pbs.org",
+  "lang": "en",
+  "kind": "outlet",
+  "urls": [
+   "https://www.pbs.org/newshour/feeds/rss/headlines",
+   "https://www.pbs.org/newshour/feeds/rss/world"
+  ]
+ },
+ {
+  "id": "isna-ir-en",
+  "name": "ISNA English",
+  "nameFa": "ایسنا انگلیسی",
+  "host": "isna.ir",
+  "lang": "en",
+  "kind": "wire",
+  "urls": [
+   "https://en.isna.ir/rss"
+  ]
+ },
+ {
+  "id": "channelnewsasia-com",
+  "name": "CNA",
+  "nameFa": "سی‌ان‌ای",
+  "host": "channelnewsasia.com",
+  "lang": "en",
+  "kind": "outlet",
+  "urls": [
+   "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml"
+  ]
+ },
+ {
+  "id": "youm7-com",
+  "name": "Youm7",
+  "nameFa": "الیوم السابع",
+  "host": "youm7.com",
+  "lang": "ar",
+  "kind": "outlet",
+  "urls": [
+   "https://www.youm7.com/rss/SectionRss?SectionID=65"
+  ]
+ },
+ {
+  "id": "aljazeera-net-mubasher",
+  "name": "Al Jazeera Mubasher",
+  "nameFa": "الجزیره مباشر",
+  "host": "aljazeera.net",
+  "lang": "ar",
+  "kind": "outlet",
+  "urls": [
+   "https://aljazeera.net/rss"
+  ]
+ },
+ {
+  "id": "la-croix-com",
+  "name": "La Croix",
+  "nameFa": "لاکروا",
+  "host": "la-croix.com",
+  "lang": "fr",
+  "kind": "outlet",
+  "urls": [
+   "https://www.la-croix.com/RSS/UNIVERS"
+  ]
+ },
+ {
+  "id": "focus-de",
+  "name": "Focus",
+  "nameFa": "فوکوس",
+  "host": "focus.de",
+  "lang": "de",
+  "kind": "outlet",
+  "urls": [
+   "https://focus.de/rss"
+  ]
+ },
+ {
+  "id": "eldiario-es",
+  "name": "elDiario.es",
+  "nameFa": "ال دیاریو",
+  "host": "eldiario.es",
+  "lang": "es",
+  "kind": "outlet",
+  "urls": [
+   "https://www.eldiario.es/rss/"
+  ]
+ },
+ {
+  "id": "efe-com-verifica",
+  "name": "EFE Verifica",
+  "nameFa": "افه وریفیکا",
+  "host": "efe.com",
+  "lang": "es",
+  "kind": "factcheck",
+  "urls": [
+   "https://efe.com/news-sitemap.xml"
+  ]
+ },
+ {
+  "id": "aa-com-tr-tr",
+  "name": "Anadolu Ajansı",
+  "nameFa": "آناتولی",
+  "host": "aa.com.tr",
+  "lang": "tr",
+  "kind": "wire",
+  "urls": [
+   "https://www.aa.com.tr/tr/rss/default?cat=guncel"
+  ]
+ },
+ {
+  "id": "bbc-com-urdu",
+  "name": "BBC Urdu",
+  "nameFa": "بی‌بی‌سی اردو",
+  "host": "bbc.com",
+  "lang": "ur",
+  "kind": "outlet",
+  "urls": [
+   "https://feeds.bbci.co.uk/urdu/rss.xml"
+  ]
+ }
+]
