@@ -107,7 +107,8 @@
   "lang": "fa",
   "kind": "outlet",
   "urls": [
-   "https://www.asriran.com/fa/rss/allnews"
+   "https://www.asriran.com/fa/rss/allnews",
+   "https://news.google.com/rss/search?q=site%3Aasriran.com%20when%3A1d&hl=fa&gl=IR&ceid=IR:fa"
   ]
  },
  {
@@ -5042,5 +5043,881 @@
    "https://ladiaria.com.uy/feeds/articulos/"
   ],
   "ifcn": true
+ },
+ {
+  "id": "tasnim",
+  "name": "Tasnim",
+  "nameFa": "خبرگزاری تسنیم",
+  "host": "tasnimnews.com",
+  "lang": "fa",
+  "kind": "wire",
+  "urls": [
+   "https://www.tasnimnews.com/fa/rss/feed/0/7/0/",
+   "https://news.google.com/rss/search?q=site%3Atasnimnews.com%20when%3A1d&hl=fa&gl=IR&ceid=IR:fa"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "etemad",
+  "name": "Etemad",
+  "nameFa": "روزنامه اعتماد",
+  "host": "etemadnewspaper.ir",
+  "lang": "fa",
+  "kind": "outlet",
+  "urls": [
+   "https://news.google.com/rss/search?q=site%3Aetemadnewspaper.ir%20when%3A3d&hl=fa&gl=IR&ceid=IR:fa"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "euronews-persian",
+  "name": "Euronews Persian",
+  "nameFa": "یورونیوز فارسی",
+  "host": "parsi.euronews.com",
+  "lang": "fa",
+  "kind": "outlet",
+  "urls": [
+   "https://parsi.euronews.com/rss",
+   "https://news.google.com/rss/search?q=site%3Aparsi.euronews.com%20when%3A2d&hl=fa&gl=IR&ceid=IR:fa"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "factcheck-org",
+  "name": "FactCheck.org",
+  "nameFa": "فکت‌چک",
+  "host": "factcheck.org",
+  "lang": "en",
+  "kind": "factcheck",
+  "urls": [
+   "https://www.factcheck.org/feed/"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "abna24-com",
+  "name": "ABNA",
+  "nameFa": "ابنا",
+  "host": "abna24.com",
+  "lang": "fa",
+  "kind": "wire",
+  "urls": [
+   "https://www.abna24.com/rss"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "ifpnews-com",
+  "name": "IFP News",
+  "nameFa": "آی‌اف‌پی",
+  "host": "ifpnews.com",
+  "lang": "fa",
+  "kind": "wire",
+  "urls": [
+   "https://ifpnews.com/feed/"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "parstoday-ir",
+  "name": "Pars Today",
+  "nameFa": "پارس تودی",
+  "host": "parstoday.ir",
+  "lang": "fa",
+  "kind": "wire",
+  "urls": [
+   "https://parstoday.ir/fa/rss",
+   "https://news.google.com/rss/search?q=site%3Aparstoday.ir%20when%3A1d&hl=fa&gl=IR&ceid=IR:fa"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "sena-ir",
+  "name": "Sena",
+  "nameFa": "سنا",
+  "host": "sena.ir",
+  "lang": "fa",
+  "kind": "wire",
+  "urls": [
+   "https://www.sena.ir/rss"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "irannewspaper-ir",
+  "name": "Iran newspaper",
+  "nameFa": "روزنامه ایران",
+  "host": "irannewspaper.ir",
+  "lang": "fa",
+  "kind": "outlet",
+  "urls": [
+   "https://irannewspaper.ir/rss",
+   "https://www.irannewspaper.ir/rss"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "alef-ir",
+  "name": "Alef",
+  "nameFa": "الف",
+  "host": "alef.ir",
+  "lang": "fa",
+  "kind": "outlet",
+  "urls": [
+   "https://www.alef.ir/rss",
+   "https://news.google.com/rss/search?q=site%3Aalef.ir%20when%3A2d&hl=fa&gl=IR&ceid=IR:fa"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "iranwire-com",
+  "name": "IranWire",
+  "nameFa": "ایران‌وایر",
+  "host": "iranwire.com",
+  "lang": "fa",
+  "kind": "outlet",
+  "urls": [
+   "https://iranwire.com/fa/feed/",
+   "https://news.google.com/rss/search?q=site%3Airanwire.com%20when%3A2d&hl=fa&gl=IR&ceid=IR:fa"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "iran-emrooz-net",
+  "name": "Iran Emrooz",
+  "nameFa": "ایران امروز",
+  "host": "iran-emrooz.net",
+  "lang": "fa",
+  "kind": "outlet",
+  "urls": [
+   "https://www.iran-emrooz.net/index.php?format=feed&type=rss"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "varzesh3-com",
+  "name": "Varzesh3",
+  "nameFa": "ورزش سه",
+  "host": "varzesh3.com",
+  "lang": "fa",
+  "kind": "outlet",
+  "urls": [
+   "https://www.varzesh3.com/rss/all"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "rajanews-com",
+  "name": "Raja News",
+  "nameFa": "رجانیوز",
+  "host": "rajanews.com",
+  "lang": "fa",
+  "kind": "outlet",
+  "urls": [
+   "https://www.rajanews.com/rss.xml"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "khamenei-ir",
+  "name": "Khamenei.ir",
+  "nameFa": "پایگاه رهبری",
+  "host": "khamenei.ir",
+  "lang": "fa",
+  "kind": "outlet",
+  "urls": [
+   "https://farsi.khamenei.ir/rss",
+   "https://news.google.com/rss/search?q=site%3Akhamenei.ir%20when%3A7d&hl=fa&gl=IR&ceid=IR:fa"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "president-ir",
+  "name": "President.ir",
+  "nameFa": "پایگاه ریاست جمهوری",
+  "host": "president.ir",
+  "lang": "fa",
+  "kind": "primary",
+  "urls": [
+   "https://www.president.ir/fa/rss",
+   "https://news.google.com/rss/search?q=site%3Apresident.ir%20when%3A3d&hl=fa&gl=IR&ceid=IR:fa"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "dolat-ir",
+  "name": "Dolat.ir",
+  "nameFa": "پایگاه دولت",
+  "host": "dolat.ir",
+  "lang": "fa",
+  "kind": "primary",
+  "urls": [
+   "https://dolat.ir/rss"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "mfa-ir",
+  "name": "Iran MFA",
+  "nameFa": "وزارت خارجه",
+  "host": "mfa.ir",
+  "lang": "fa",
+  "kind": "primary",
+  "urls": [
+   "https://mfa.ir/portal/rss",
+   "https://news.google.com/rss/search?q=site%3Amfa.ir%20when%3A7d&hl=fa&gl=IR&ceid=IR:fa"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "khabarjonoob-ir",
+  "name": "Khabar Jonoob",
+  "nameFa": "خبر جنوب",
+  "host": "khabarjonoob.ir",
+  "lang": "fa",
+  "kind": "outlet",
+  "urls": [
+   "https://www.khabarjonoob.ir/rss"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "hengaw-net",
+  "name": "Hengaw",
+  "nameFa": "هه‌نگاو",
+  "host": "hengaw.net",
+  "lang": "fa",
+  "kind": "outlet",
+  "urls": [
+   "https://hengaw.net/fa/feed"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "tolonews-com",
+  "name": "TOLOnews",
+  "nameFa": "طلوع‌نیوز",
+  "host": "tolonews.com",
+  "lang": "fa",
+  "kind": "outlet",
+  "urls": [
+   "https://tolonews.com/fa/rss.xml",
+   "https://news.google.com/rss/search?q=site%3Atolonews.com%20when%3A1d&hl=fa&gl=IR&ceid=IR:fa"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "khaama-com",
+  "name": "Khaama Press",
+  "nameFa": "خامه پرس",
+  "host": "khaama.com",
+  "lang": "fa",
+  "kind": "outlet",
+  "urls": [
+   "https://www.khaama.com/persian/feed/"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "factyar-org",
+  "name": "Factyar",
+  "nameFa": "فکتیار",
+  "host": "factyar.org",
+  "lang": "fa",
+  "kind": "factcheck",
+  "urls": [
+   "https://factyar.org/fa/feed/"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "cbc-ca",
+  "name": "CBC News",
+  "nameFa": "سی‌بی‌سی",
+  "host": "cbc.ca",
+  "lang": "en",
+  "kind": "outlet",
+  "urls": [
+   "https://www.cbc.ca/webfeed/rss/rss-world",
+   "https://www.cbc.ca/webfeed/rss/rss-topstories"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "rnz-co-nz",
+  "name": "RNZ",
+  "nameFa": "آر‌ان‌زد",
+  "host": "rnz.co.nz",
+  "lang": "en",
+  "kind": "outlet",
+  "urls": [
+   "https://www.rnz.co.nz/rss/world.xml"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "haaretz-com",
+  "name": "Haaretz",
+  "nameFa": "هاآرتص",
+  "host": "haaretz.com",
+  "lang": "en",
+  "kind": "outlet",
+  "urls": [
+   "https://www.haaretz.com/srv/haaretz-latest-headlines",
+   "https://news.google.com/rss/search?q=site%3Ahaaretz.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "nature-com",
+  "name": "Nature News",
+  "nameFa": "نیچر",
+  "host": "nature.com",
+  "lang": "en",
+  "kind": "outlet",
+  "urls": [
+   "https://www.nature.com/nature.rss"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "newscientist-com",
+  "name": "New Scientist",
+  "nameFa": "نیو ساینتیست",
+  "host": "newscientist.com",
+  "lang": "en",
+  "kind": "outlet",
+  "urls": [
+   "https://www.newscientist.com/feed/home/"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "tasnimnews-com-en",
+  "name": "Tasnim English",
+  "nameFa": "تسنیم انگلیسی",
+  "host": "tasnimnews.com",
+  "lang": "en",
+  "kind": "wire",
+  "urls": [
+   "https://www.tasnimnews.com/en/rss/feed/0/7/0/"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "iranwire-com-en",
+  "name": "IranWire English",
+  "nameFa": "ایران‌وایر انگلیسی",
+  "host": "iranwire.com",
+  "lang": "en",
+  "kind": "outlet",
+  "urls": [
+   "https://iranwire.com/en/feed/"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "tolonews-com-en",
+  "name": "TOLOnews English",
+  "nameFa": "طلوع‌نیوز انگلیسی",
+  "host": "tolonews.com",
+  "lang": "en",
+  "kind": "outlet",
+  "urls": [
+   "https://tolonews.com/rss.xml"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "hurriyetdailynews-com",
+  "name": "Hurriyet Daily News",
+  "nameFa": "حریت دیلی نیوز",
+  "host": "hurriyetdailynews.com",
+  "lang": "en",
+  "kind": "outlet",
+  "urls": [
+   "https://www.hurriyetdailynews.com/rss"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "kyodonews-net",
+  "name": "Kyodo",
+  "nameFa": "کیودو",
+  "host": "kyodonews.net",
+  "lang": "en",
+  "kind": "wire",
+  "urls": [
+   "https://english.kyodonews.net/rss/all.xml"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "allafrica-com",
+  "name": "AllAfrica",
+  "nameFa": "آل‌آفریکا",
+  "host": "allafrica.com",
+  "lang": "en",
+  "kind": "outlet",
+  "urls": [
+   "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "rudaw-net",
+  "name": "Rudaw English",
+  "nameFa": "روداو",
+  "host": "rudaw.net",
+  "lang": "en",
+  "kind": "outlet",
+  "urls": [
+   "https://www.rudaw.net/english/rss"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "unhcr-org",
+  "name": "UNHCR",
+  "nameFa": "کمیساریای پناهندگان",
+  "host": "unhcr.org",
+  "lang": "en",
+  "kind": "primary",
+  "urls": [
+   "https://www.unhcr.org/rss"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "reliefweb-int",
+  "name": "ReliefWeb",
+  "nameFa": "ریلیف‌وب",
+  "host": "reliefweb.int",
+  "lang": "en",
+  "kind": "primary",
+  "urls": [
+   "https://reliefweb.int/updates/rss.xml"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "imf-org",
+  "name": "IMF",
+  "nameFa": "صندوق بین‌المللی پول",
+  "host": "imf.org",
+  "lang": "en",
+  "kind": "primary",
+  "urls": [
+   "https://www.imf.org/en/News/rss?language=eng"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "apnews-com-ap-fact-check",
+  "name": "AP Fact Check",
+  "nameFa": "راستی‌آزمایی آسوشیتدپرس",
+  "host": "apnews.com",
+  "lang": "en",
+  "kind": "factcheck",
+  "urls": [
+   "https://news.google.com/rss/search?q=site%3Aapnews.com/article%20fact%20check%20when%3A7d&hl=en-US&gl=US&ceid=US:en"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "healthfeedback-org",
+  "name": "Health Feedback",
+  "nameFa": "هلث فیدبک",
+  "host": "healthfeedback.org",
+  "lang": "en",
+  "kind": "factcheck",
+  "urls": [
+   "https://healthfeedback.org/feed/"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "climatefeedback-org",
+  "name": "Climate Feedback",
+  "nameFa": "کلایمت فیدبک",
+  "host": "climatefeedback.org",
+  "lang": "en",
+  "kind": "factcheck",
+  "urls": [
+   "https://climatefeedback.org/feed/"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "boomlive-in",
+  "name": "BOOM",
+  "nameFa": "بوم",
+  "host": "boomlive.in",
+  "lang": "en",
+  "kind": "factcheck",
+  "urls": [
+   "https://www.boomlive.in/feeds/rss.xml"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "verafiles-org",
+  "name": "VERA Files",
+  "nameFa": "ورا فایلز",
+  "host": "verafiles.org",
+  "lang": "en",
+  "kind": "factcheck",
+  "urls": [
+   "https://verafiles.org/feed"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "pesacheck-org",
+  "name": "PesaCheck",
+  "nameFa": "پساچک",
+  "host": "pesacheck.org",
+  "lang": "en",
+  "kind": "factcheck",
+  "urls": [
+   "https://pesacheck.org/feed"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "dubawa-org",
+  "name": "Dubawa",
+  "nameFa": "دوباوا",
+  "host": "dubawa.org",
+  "lang": "en",
+  "kind": "factcheck",
+  "urls": [
+   "https://dubawa.org/feed/"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "euvsdisinfo-eu",
+  "name": "EUvsDisinfo",
+  "nameFa": "EUvsDisinfo",
+  "host": "euvsdisinfo.eu",
+  "lang": "en",
+  "kind": "factcheck",
+  "urls": [
+   "https://euvsdisinfo.eu/feed/"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "usatoday-com-factcheck",
+  "name": "USA Today Fact Check",
+  "nameFa": "راستی‌آزمایی یو‌اس‌ای تودی",
+  "host": "usatoday.com",
+  "lang": "en",
+  "kind": "factcheck",
+  "urls": [
+   "https://news.google.com/rss/search?q=site%3Ausatoday.com/story/news/factcheck%20when%3A7d&hl=en-US&gl=US&ceid=US:en"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "aap-com-au-factcheck",
+  "name": "AAP FactCheck",
+  "nameFa": "ای‌ای‌پی",
+  "host": "aap.com.au",
+  "lang": "en",
+  "kind": "factcheck",
+  "urls": [
+   "https://www.aap.com.au/factcheck/feed/"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "factcheck-afp-com-en",
+  "name": "AFP Fact Check (site)",
+  "nameFa": "راستی‌آزمایی AFP",
+  "host": "factcheck.afp.com",
+  "lang": "en",
+  "kind": "factcheck",
+  "urls": [
+   "https://factcheck.afp.com/rss.xml"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "bbc-com-verify",
+  "name": "BBC Verify",
+  "nameFa": "بی‌بی‌سی وریفای",
+  "host": "bbc.com",
+  "lang": "en",
+  "kind": "factcheck",
+  "urls": [
+   "https://news.google.com/rss/search?q=BBC%20Verify%20when%3A7d&hl=en-US&gl=US&ceid=US:en"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "alarabiya-net",
+  "name": "Al Arabiya",
+  "nameFa": "العربیه",
+  "host": "alarabiya.net",
+  "lang": "ar",
+  "kind": "outlet",
+  "urls": [
+   "https://www.alarabiya.net/.mrss/ar.xml"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "almayadeen-net",
+  "name": "Al Mayadeen",
+  "nameFa": "المیادین",
+  "host": "almayadeen.net",
+  "lang": "ar",
+  "kind": "outlet",
+  "urls": [
+   "https://www.almayadeen.net/rss"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "shorouknews-com",
+  "name": "Shorouk News",
+  "nameFa": "الشروق",
+  "host": "shorouknews.com",
+  "lang": "ar",
+  "kind": "outlet",
+  "urls": [
+   "https://www.shorouknews.com/rss"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "rudaw-net-arabic",
+  "name": "Rudaw Arabic",
+  "nameFa": "روداو عربی",
+  "host": "rudaw.net",
+  "lang": "ar",
+  "kind": "outlet",
+  "urls": [
+   "https://www.rudaw.net/arabic/rss"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "lepoint-fr",
+  "name": "Le Point",
+  "nameFa": "لوپوئن",
+  "host": "lepoint.fr",
+  "lang": "fr",
+  "kind": "outlet",
+  "urls": [
+   "https://www.lepoint.fr/rss.xml"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "euronews-com-fr",
+  "name": "Euronews FR",
+  "nameFa": "یورونیوز فرانسوی",
+  "host": "euronews.com",
+  "lang": "fr",
+  "kind": "outlet",
+  "urls": [
+   "https://fr.euronews.com/rss"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "lesoir-be",
+  "name": "Le Soir",
+  "nameFa": "لوسوار",
+  "host": "lesoir.be",
+  "lang": "fr",
+  "kind": "outlet",
+  "urls": [
+   "https://www.lesoir.be/rss/81853/cible_principale_gratuit"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "dw-com-fr",
+  "name": "DW Français",
+  "nameFa": "دویچه‌وله فرانسوی",
+  "host": "dw.com",
+  "lang": "fr",
+  "kind": "outlet",
+  "urls": [
+   "https://rss.dw.com/rdf/rss-fr-all"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "factuel-afp-com",
+  "name": "AFP Factuel",
+  "nameFa": "راستی‌آزمایی AFP فرانسوی",
+  "host": "factuel.afp.com",
+  "lang": "fr",
+  "kind": "factcheck",
+  "urls": [
+   "https://factuel.afp.com/rss.xml"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "euronews-com-de",
+  "name": "Euronews DE",
+  "nameFa": "یورونیوز آلمانی",
+  "host": "euronews.com",
+  "lang": "de",
+  "kind": "outlet",
+  "urls": [
+   "https://de.euronews.com/rss"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "efe-com",
+  "name": "EFE",
+  "nameFa": "افه",
+  "host": "efe.com",
+  "lang": "es",
+  "kind": "wire",
+  "urls": [
+   "https://efe.com/feed/"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "cnnespanol-cnn-com",
+  "name": "CNN en Español",
+  "nameFa": "سی‌ان‌ان اسپانیایی",
+  "host": "cnnespanol.cnn.com",
+  "lang": "es",
+  "kind": "outlet",
+  "urls": [
+   "https://cnnespanol.cnn.com/feed/"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "rbc-ru",
+  "name": "RBC",
+  "nameFa": "آر‌بی‌سی",
+  "host": "rbc.ru",
+  "lang": "ru",
+  "kind": "outlet",
+  "urls": [
+   "https://rssexport.rbc.ru/rbcnews/news/30/full.rss"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "gazeta-ru",
+  "name": "Gazeta.ru",
+  "nameFa": "گازتا",
+  "host": "gazeta.ru",
+  "lang": "ru",
+  "kind": "outlet",
+  "urls": [
+   "https://www.gazeta.ru/export/rss/lenta.xml"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "iz-ru",
+  "name": "Izvestia",
+  "nameFa": "ایزوستیا",
+  "host": "iz.ru",
+  "lang": "ru",
+  "kind": "outlet",
+  "urls": [
+   "https://iz.ru/xml/rss/all.xml"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "euronews-com-ru",
+  "name": "Euronews RU",
+  "nameFa": "یورونیوز روسی",
+  "host": "euronews.com",
+  "lang": "ru",
+  "kind": "outlet",
+  "urls": [
+   "https://ru.euronews.com/rss"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "milliyet-com-tr",
+  "name": "Milliyet",
+  "nameFa": "ملیت",
+  "host": "milliyet.com.tr",
+  "lang": "tr",
+  "kind": "outlet",
+  "urls": [
+   "https://www.milliyet.com.tr/rss/rssnew/gundemrss.xml"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "bianet-org",
+  "name": "Bianet",
+  "nameFa": "بیانت",
+  "host": "bianet.org",
+  "lang": "tr",
+  "kind": "outlet",
+  "urls": [
+   "https://bianet.org/biamag.rss"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "euronews-com-tr",
+  "name": "Euronews TR",
+  "nameFa": "یورونیوز ترکی",
+  "host": "euronews.com",
+  "lang": "tr",
+  "kind": "outlet",
+  "urls": [
+   "https://tr.euronews.com/rss"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "t24-com-tr",
+  "name": "T24",
+  "nameFa": "تی۲۴",
+  "host": "t24.com.tr",
+  "lang": "tr",
+  "kind": "outlet",
+  "urls": [
+   "https://t24.com.tr/rss"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "iha-com-tr",
+  "name": "İHA",
+  "nameFa": "ایها",
+  "host": "iha.com.tr",
+  "lang": "tr",
+  "kind": "outlet",
+  "urls": [
+   "https://www.iha.com.tr/rss"
+  ],
+  "unverified": true
+ },
+ {
+  "id": "rudaw-net-sorani",
+  "name": "Rudaw Sorani",
+  "nameFa": "روداو سورانی",
+  "host": "rudaw.net",
+  "lang": "ku",
+  "kind": "outlet",
+  "urls": [
+   "https://www.rudaw.net/sorani/rss"
+  ],
+  "unverified": true
  }
 ]

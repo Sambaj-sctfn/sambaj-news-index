@@ -120,13 +120,19 @@ console.log(`checking ${all.length} outlets (${legacy.length} legacy, ${cands.le
 const pick = args.limit ? all.filter((_, i) => i % Math.ceil(all.length / Number(args.limit)) === 0) : all;
 const results = await pool(pick, 24, discover);
 const usedUrls = new Set();
+// (dead) only counts outlets that ended with no URL at all
 for (const r of results) r.ok = r.ok.filter((f) => !usedUrls.has(f.url) && usedUrls.add(f.url));
 const feeds = [];
 const dead = [];
 for (const { o, ok, tried } of results) {
+  if (!ok.length && o.urls.length) {
+    // explicitly listed feeds are kept even when this check failed (a site may block one
+    // probe or be briefly down); every crawl re-checks them and backs off from dead ones
+    ok.push(...o.urls.map((url) => ({ url, unverified: true })));
+  }
   if (ok.length) {
     const stale = ok.every((r) => r.newest && Date.now() - Date.parse(r.newest) > 120 * 86400000);
-    feeds.push({ id: o.id, name: o.name, nameFa: o.nameFa, host: o.host, lang: o.lang, kind: o.kind, urls: ok.map((r) => r.url), ...(o.ifcn ? { ifcn: true } : {}), ...(stale ? { stale: true } : {}) });
+    feeds.push({ id: o.id, name: o.name, nameFa: o.nameFa, host: o.host, lang: o.lang, kind: o.kind, urls: ok.map((r) => r.url), ...(o.ifcn ? { ifcn: true } : {}), ...(stale ? { stale: true } : {}), ...(ok.every((r) => r.unverified) ? { unverified: true } : {}) });
   } else dead.push({ id: o.id, host: o.host, tried: tried.map((t) => `${t.url} → ${t.error || 'ok'}`) });
 }
 const OUTF = args.out || 'sources/feeds.json';

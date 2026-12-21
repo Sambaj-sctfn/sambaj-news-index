@@ -25,6 +25,7 @@ export async function fetchFeeds(outlets, { health, deadline, runNo, concurrency
     if (h.fails >= 12 && (runNo + (url.length % 24)) % 24 !== 0) { h.skipped = true; return; }
     delete h.skipped;
     if (Date.now() > deadline - 5000) { h.lastError = 'skipped: time budget'; return; }
+    h.run = runNo;
     const t0 = Date.now();
     try {
       const r = await get(url, { timeout: 15000, deadline: deadline - 3000 });
@@ -122,6 +123,41 @@ export async function fetchGdelt({ state, credibleHosts, deadline, maxFiles = 4,
     }
   }
   log(`gdelt: ${stats.files} files, ${stats.records} records, ${stats.kept} kept`);
+  return { items: out, stats };
+}
+
+/**
+ * History backfill: walks back from the first live file one hour at a time (both GKG
+ * streams of that quarter-hour), ≤ `files` downloads per run, until `days` back.
+ * Hourly sampling = ¼ of GDELT's volume for the past, enough for time-aware checks.
+ */
+export async function fetchGdeltBackfill({ state, credibleHosts, deadline, files = 16, days = 120, log = () => {} }) {
+  const out = [];
+  const stats = { files: 0, kept: 0, errors: [], cursor: state.backfill || null, done: false };
+  const stop = Date.now() - days * 86400000;
+  let cur = state.backfill ? fromStamp(state.backfill) : new Date(Math.floor((Date.now() - 2 * 3600000) / 3600000) * 3600000);
+  let n = 0;
+  while (n < files && cur.getTime() > stop && Date.now() < deadline - 30000) {
+    for (const stream of ['gkg', 'translation.gkg']) {
+      const name = `${stamp(cur)}.${stream}.csv.zip`;
+      n++;
+      try {
+        const r = await get(GDELT_BASE + name, { binary: true, timeout: 60000, maxBytes: 80 * 1024 * 1024, deadline, accept: '*/*' });
+        const csv = (await unzipFirst(r.buf)).toString('utf8');
+        stats.files++;
+        for (const line of csv.split('\n')) {
+          if (!line) continue;
+          const it = gkgRecord(line, credibleHosts);
+          if (it) { it.backfill = true; out.push(it); stats.kept++; }
+        }
+      } catch (e) { stats.errors.push(`${name}: ${String(e.message).slice(0, 40)}`); }
+    }
+    cur = new Date(cur.getTime() - 3600000);
+    state.backfill = stamp(cur);
+  }
+  stats.done = cur.getTime() <= stop;
+  stats.cursor = state.backfill;
+  log(`gdelt backfill: ${stats.files} files, ${stats.kept} kept, cursor ${stats.cursor}${stats.done ? ' (done)' : ''}`);
   return { items: out, stats };
 }
 

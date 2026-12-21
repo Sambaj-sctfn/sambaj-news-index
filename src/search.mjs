@@ -21,12 +21,19 @@ import { terms, shardOf, decodePostings, bm25, docTermFreqs, dayOf, unpackInfo, 
  * @param {string} [o.to]        ISO date (inclusive)
  * @param {string[]} [o.langs]   keep only these languages
  * @param {string} [o.minKind]   keep only sources of at least this kind (see KINDS)
+ * @param {number} [o.maxTerms]  cap on distinct query terms looked up
  * @returns {Promise<{hits: {doc:any[], score:number, matched:number}[], stats: object}>}
  */
-export async function search(queries, { meta, loadShard, loadInfo, loadBucket, limit = 8, minMatch = 0.6, from, to, langs, minKind } = {}) {
+export async function search(queries, { meta, loadShard, loadInfo, loadBucket, limit = 8, minMatch = 0.6, from, to, langs, minKind, maxTerms = 20 } = {}) {
   const stats = { segments: 0, shardFiles: 0, shardErrors: 0, candidates: 0, buckets: 0 };
-  const perQuery = queries.filter(Boolean).map((q) => [...new Set(terms(q))]).filter((ts) => ts.length);
-  const qTerms = [...new Set(perQuery.flat())].slice(0, 32);
+  const perQueryAll = queries.filter(Boolean).map((q) => [...new Set(terms(q))]).filter((ts) => ts.length);
+  // at most maxTerms terms are looked up (each costs one file per segment): terms shared by
+  // several queries first, then longer (rarer) ones; each query is then judged on its looked-up terms
+  const freq = new Map();
+  for (const ts of perQueryAll) for (const t of ts) freq.set(t, (freq.get(t) || 0) + 1);
+  const qTerms = [...freq.keys()].sort((a, b) => (freq.get(b) - freq.get(a)) || (b.length - a.length)).slice(0, maxTerms);
+  const keep = new Set(qTerms);
+  const perQuery = perQueryAll.map((ts) => ts.filter((t) => keep.has(t))).filter((ts) => ts.length);
   if (!qTerms.length || !meta?.N) return { hits: [], stats };
   const fromDay = from ? dayOf(from) : -Infinity;
   const toDay = to ? dayOf(to) : Infinity;

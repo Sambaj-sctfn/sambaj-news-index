@@ -17,7 +17,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Store, readJson, readGz } from './store.mjs';
-import { fetchFeeds, fetchGdelt, fetchCurrentEvents, gnewsOutlets, hostOf, sameSite } from './sources.mjs';
+import { fetchFeeds, fetchGdelt, fetchGdeltBackfill, fetchCurrentEvents, gnewsOutlets, hostOf, sameSite } from './sources.mjs';
 import { get, pool, allowed } from './net.mjs';
 import { metaDescription, cleanLead } from './parse.mjs';
 import { FORMAT_VERSION, NORM_VERSION, BUCKET, canonicalUrl, titleKey, dayOf, dayToIso, unpackInfo, detectLang, LANGS, KINDS } from './fmt.mjs';
@@ -49,17 +49,22 @@ export async function crawl() {
   const seenUrl = new Set();
   const seenTitle = new Set();
   const recentDay = today - DEDUPE_DAYS;
-  const segs = [...store.meta.segments].filter((s) => s.level >= 0 && s.maxDay !== null && s.maxDay >= recentDay);
-  const ranges = segs.map((s) => [s.lo, s.hi]);
-  ranges.push([store.meta.sealedHi, store.meta.nextId]);
+  const bucketsToLoad = new Set();
+  for (const s of store.meta.segments) {
+    if (s.level < 0 || s.maxDay === null || s.maxDay < recentDay) continue;
+    const info = store.segInfo(s);
+    for (let i = 0; i < info.length; i++) if (info[i] && unpackInfo(info[i]).day >= recentDay) bucketsToLoad.add(Math.floor((s.lo + i) / BUCKET));
+  }
+  for (let b = Math.floor(store.meta.sealedHi / BUCKET); b * BUCKET < store.meta.nextId; b++) bucketsToLoad.add(b);
   let loaded = 0;
-  for (const [lo, hi] of ranges) {
-    for (const d of store.docsIn(lo, hi)) {
+  for (const b of bucketsToLoad) {
+    for (const d of store.bucket(b)) {
       if (dayOf(d[4]) < recentDay && d[0] < store.meta.sealedHi) continue;
       seenUrl.add(canonicalUrl(d[1]));
       seenTitle.add(`${d[5]}|${titleKey(d[2])}`);
       loaded++;
     }
+    if (b < Math.floor(store.meta.sealedHi / BUCKET)) store.buckets.delete(b); // free memory: sealed buckets are not rewritten
   }
   log(`store: ${store.meta.nextId} ids, ${store.meta.segments.length} segments; dedupe set ${loaded} docs`);
 
@@ -71,6 +76,11 @@ export async function crawl() {
     fetchGdelt({ state: health.gdelt, credibleHosts, deadline: deadline - 60000, log }).catch((e) => ({ items: [], stats: { errors: [e.message] } })),
     fetchCurrentEvents({ state: health.wiki, deadline: deadline - 60000, log }).catch(() => [])
   ]);
+  // history backfill with the time left (GDELT, hourly sample, back to the window start)
+  const bf = !health.gdeltBackfillDone && Date.now() < deadline - 150000
+    ? await fetchGdeltBackfill({ state: health.gdelt, credibleHosts, deadline: deadline - 120000, files: Number(args['backfill-files'] ?? 32), days: WINDOW_DAYS, log }).catch((e) => ({ items: [], stats: { errors: [e.message] } }))
+    : { items: [], stats: {} };
+  if (bf.stats.done) health.gdeltBackfillDone = true;
 
   // ---- one-off import of the v1 index (docs/b*.json + meta.json of the first crawler)
   const imported = [];
@@ -86,7 +96,7 @@ export async function crawl() {
   }
 
   // ---- select new items (publisher links before aggregator copies)
-  const all = [...imported, ...feedItems, ...wiki, ...gd.items, ...gnItems];
+  const all = [...imported, ...feedItems, ...wiki, ...gd.items, ...gnItems, ...bf.items];
   const added = [];
   const perOutlet = new Map();
   for (const it of all) {
@@ -96,7 +106,7 @@ export async function crawl() {
     const day = dayOf(new Date(ts).toISOString());
     if (day < cutoffDay) continue;
     // items older than the dedupe horizon were seen before — except from a feed seen for the first time
-    if (day < recentDay && !it.firstFeed && !(it.outlet === 'wikipedia-current-events' && !health.wiki.backfilledAt)) continue;
+    if (day < recentDay && !it.firstFeed && !it.backfill && !(it.outlet === 'wikipedia-current-events' && !health.wiki.backfilledAt)) continue;
     const cu = canonicalUrl(it.url);
     const tk = `${it.outlet}|${titleKey(it.title)}`;
     if (titleKey(it.title).length < 8 || seenUrl.has(cu) || seenTitle.has(tk)) continue;
@@ -113,9 +123,9 @@ export async function crawl() {
   log(`new docs: ${added.length} (feeds ${feedItems.length}, gnews ${gnItems.length}, gdelt ${gd.items.length}, wiki ${wiki.length} fetched)`);
 
   // ---- safety: refuse to publish if the crawl clearly failed
-  const feedStates = Object.values(health.feeds).filter((h) => !h.skipped && h.outlet && !String(h.outlet).startsWith('gnews-'));
+  const feedStates = Object.values(health.feeds).filter((h) => h.run === health.runNo && h.outlet && !String(h.outlet).startsWith('gnews-'));
   const okFeeds = feedStates.filter((h) => h.ok).length;
-  if (outlets.length && okFeeds < feedStates.length * 0.3) {
+  if (feedStates.length >= 10 && okFeeds < feedStates.length * 0.3) {
     log(`only ${okFeeds}/${feedStates.length} feeds answered — not publishing`);
     return { failed: true };
   }
@@ -187,7 +197,7 @@ export async function crawl() {
   const run = {
     at: new Date().toISOString(), ms: Date.now() - t0, added: added.length, leadsFetched, docsWritten, merged, expired,
     feedsOk: feedsAll.filter(([, h]) => h.ok).length, feeds: feedsAll.length,
-    gdelt: { files: gd.stats?.files || 0, kept: gd.stats?.kept || 0, errors: (gd.stats?.errors || []).slice(0, 5) },
+    gdelt: { files: gd.stats?.files || 0, kept: gd.stats?.kept || 0, errors: (gd.stats?.errors || []).slice(0, 5), backfillFiles: bf.stats?.files || 0, backfillKept: bf.stats?.kept || 0, backfillCursor: bf.stats?.cursor || health.gdelt.backfill || null, backfillDone: Boolean(health.gdeltBackfillDone) },
     wiki: wiki.length, gnews: gnItems.length
   };
   health.runs = [run, ...(health.runs || [])].slice(0, 48);

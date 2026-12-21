@@ -29,4 +29,4 @@ jobs:
           git config user.name "sambaj-index-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add sources/feeds.json sources/discovery-report.json
-          git diff --cached --quiet || (git commit -m "sources: weekly feed validation ($new outlets)" && git push)
+          git diff --cached --quiet || (git commit -m "sources: weekly feed validation ($new outlets)" && git pull --rebase --quiet && git push)

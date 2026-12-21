@@ -19,7 +19,7 @@ fa|wire|irinn.ir|IRINN|شبکه خبر|
 fa|wire|presstv.ir|Press TV|پرس تی‌وی|https://www.presstv.ir/rss.xml
 fa|wire|ifpnews.com|IFP News|آی‌اف‌پی|https://ifpnews.com/feed/
 fa|wire|aa.com.tr/fa|Anadolu Persian|آناتولی فارسی|https://www.aa.com.tr/fa/rss/default?cat=guncel
-fa|wire|parstoday.ir|Pars Today|پارس تودی|https://parstoday.ir/fa/rss
+fa|wire|parstoday.ir|Pars Today|پارس تودی|https://parstoday.ir/fa/rss https://news.google.com/rss/search?q=site%3Aparstoday.ir%20when%3A1d&hl=fa&gl=IR&ceid=IR:fa
 fa|wire|ecna.ir|ECNA|اکنا|
 fa|wire|sena.ir|Sena|سنا|https://www.sena.ir/rss
 fa|wire|ilnanews|ILNA (all)|ایلنا|
@@ -29,7 +29,7 @@ fa|outlet|ettelaat.com|Ettelaat|اطلاعات|
 fa|outlet|sharghdaily.com|Shargh|شرق|https://www.sharghdaily.com/fa/rss/allnews
 fa|outlet|hammihanonline.ir|Ham-Mihan|هم‌میهن|https://hammihanonline.ir/fa/rss/allnews
 fa|outlet|jamejamonline.ir|Jame Jam|جام جم|https://jamejamonline.ir/fa/rss/allnews
-fa|outlet|irannewspaper.ir|Iran newspaper|روزنامه ایران|https://irannewspaper.ir/rss
+fa|outlet|irannewspaper.ir|Iran newspaper|روزنامه ایران|https://irannewspaper.ir/rss https://www.irannewspaper.ir/rss
 fa|outlet|javanonline.ir|Javan|جوان|https://www.javanonline.ir/fa/rss/allnews
 fa|outlet|vatanemrooz.ir|Vatan Emrooz|وطن امروز|
 fa|outlet|farhikhtegandaily.com|Farhikhtegan|فرهیختگان|
@@ -51,12 +51,12 @@ fa|outlet|aftabnews.ir|Aftab News|آفتاب نیوز|https://aftabnews.ir/fa/rs
 fa|outlet|didbaniran.ir|Didban Iran|دیدبان ایران|https://www.didbaniran.ir/fa/rss/allnews
 fa|outlet|rouydad24.ir|Rouydad24|رویداد۲۴|https://www.rouydad24.ir/fa/rss/allnews
 fa|outlet|nournews.ir|Nour News|نورنیوز|https://nournews.ir/fa/rss
-fa|outlet|alef.ir|Alef|الف|https://www.alef.ir/rss
+fa|outlet|alef.ir|Alef|الف|https://www.alef.ir/rss https://news.google.com/rss/search?q=site%3Aalef.ir%20when%3A2d&hl=fa&gl=IR&ceid=IR:fa
 fa|outlet|jamaran.news|Jamaran|جماران|https://www.jamaran.news/fa/rss/allnews
 fa|outlet|ensafnews.com|Ensaf News|انصاف نیوز|https://www.ensafnews.com/feed/
 fa|outlet|rokna.net|Rokna|رکنا|https://www.rokna.net/fa/rss/allnews
 fa|outlet|khabaronline.ir/econ|Khabaronline|خبرآنلاین|
-fa|outlet|iranwire.com|IranWire|ایران‌وایر|https://iranwire.com/fa/feed/
+fa|outlet|iranwire.com|IranWire|ایران‌وایر|https://iranwire.com/fa/feed/ https://news.google.com/rss/search?q=site%3Airanwire.com%20when%3A2d&hl=fa&gl=IR&ceid=IR:fa
 fa|outlet|radiozamaneh.com|Radio Zamaneh|رادیو زمانه|https://www.radiozamaneh.com/feed/
 fa|outlet|kayhan.london|Kayhan London|کیهان لندن|https://kayhan.london/fa/feed
 fa|outlet|manototv.com|Manoto|منوتو|
@@ -83,10 +83,10 @@ fa|outlet|598.ir|598|۵۹۸|https://www.598.ir/fa/rss/allnews
 fa|outlet|rajanews.com|Raja News|رجانیوز|https://www.rajanews.com/rss.xml
 fa|outlet|defapress.ir|Defa Press|دفاع پرس|https://www.defapress.ir/fa/rss/allnews
 fa|outlet|sepahnews.ir|Sepah News|سپاه نیوز|
-fa|outlet|khamenei.ir|Khamenei.ir|پایگاه رهبری|https://farsi.khamenei.ir/rss
-fa|primary|president.ir|President.ir|پایگاه ریاست جمهوری|https://www.president.ir/fa/rss
+fa|outlet|khamenei.ir|Khamenei.ir|پایگاه رهبری|https://farsi.khamenei.ir/rss https://news.google.com/rss/search?q=site%3Akhamenei.ir%20when%3A7d&hl=fa&gl=IR&ceid=IR:fa
+fa|primary|president.ir|President.ir|پایگاه ریاست جمهوری|https://www.president.ir/fa/rss https://news.google.com/rss/search?q=site%3Apresident.ir%20when%3A3d&hl=fa&gl=IR&ceid=IR:fa
 fa|primary|dolat.ir|Dolat.ir|پایگاه دولت|https://dolat.ir/rss
-fa|primary|mfa.ir|Iran MFA|وزارت خارجه|https://mfa.ir/portal/rss
+fa|primary|mfa.ir|Iran MFA|وزارت خارجه|https://mfa.ir/portal/rss https://news.google.com/rss/search?q=site%3Amfa.ir%20when%3A7d&hl=fa&gl=IR&ceid=IR:fa
 fa|primary|icana.ir|ICANA (Majlis)|خانه ملت|https://www.icana.ir/fa/rss
 fa|primary|cbi.ir|Central Bank of Iran|بانک مرکزی|
 fa|primary|irimo.ir|IRIMO|هواشناسی|
@@ -111,7 +111,7 @@ fa|outlet|halvash.org|Haalvsh|حال‌وش|
 fa|outlet|iranintl.com/afghanistan|Afghanistan International|افغانستان اینترنشنال|https://www.afintl.com/fa/feed
 # ---------------- Persian: Afghanistan (Dari) and Tajikistan
 fa|outlet|8am.media|Hasht-e Subh|هشت صبح|https://8am.media/fa/feed/
-fa|outlet|tolonews.com|TOLOnews|طلوع‌نیوز|https://tolonews.com/fa/rss.xml
+fa|outlet|tolonews.com|TOLOnews|طلوع‌نیوز|https://tolonews.com/fa/rss.xml https://news.google.com/rss/search?q=site%3Atolonews.com%20when%3A1d&hl=fa&gl=IR&ceid=IR:fa
 fa|outlet|pajhwok.com|Pajhwok|پژواک|https://pajhwok.com/fa/feed/
 fa|outlet|etilaatroz.com|Etilaatroz|اطلاعات روز|https://www.etilaatroz.com/feed/
 fa|outlet|khaama.com|Khaama Press|خامه پرس|https://www.khaama.com/persian/feed/
@@ -166,7 +166,7 @@ en|outlet|arabnews.com|Arab News|عرب نیوز|https://www.arabnews.com/cat/1/
 en|outlet|thenationalnews.com|The National|نشنال|https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml
 en|outlet|timesofisrael.com|The Times of Israel|تایمز اسرائیل|https://www.timesofisrael.com/feed/
 en|outlet|jpost.com|Jerusalem Post|جروزالم پست|https://www.jpost.com/rss/rssfeedsheadlines.aspx
-en|outlet|haaretz.com|Haaretz|هاآرتص|https://www.haaretz.com/srv/haaretz-latest-headlines
+en|outlet|haaretz.com|Haaretz|هاآرتص|https://www.haaretz.com/srv/haaretz-latest-headlines https://news.google.com/rss/search?q=site%3Ahaaretz.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en
 en|outlet|middleeasteye.net|Middle East Eye|میدل ایست آی|https://www.middleeasteye.net/rss
 en|outlet|al-monitor.com|Al-Monitor|المانیتور|https://www.al-monitor.com/rss
 en|outlet|voanews.com|VOA News|صدای آمریکا|https://www.voanews.com/api/
@@ -261,7 +261,7 @@ en|primary|worldbank.org|World Bank|بانک جهانی|
 en|primary|amnesty.org|Amnesty International|عفو بین‌الملل|https://www.amnesty.org/en/feed/
 en|primary|hrw.org|Human Rights Watch|دیده‌بان حقوق بشر|https://www.hrw.org/rss/news
 # ---------------- English fact-checkers (more; IFCN list is added by discovery)
-en|factcheck|apnews.com/ap-fact-check|AP Fact Check|راستی‌آزمایی آسوشیتدپرس|
+en|factcheck|apnews.com/ap-fact-check|AP Fact Check|راستی‌آزمایی آسوشیتدپرس|https://news.google.com/rss/search?q=site%3Aapnews.com/article%20fact%20check%20when%3A7d&hl=en-US&gl=US&ceid=US:en
 en|factcheck|healthfeedback.org|Health Feedback|هلث فیدبک|https://healthfeedback.org/feed/
 en|factcheck|climatefeedback.org|Climate Feedback|کلایمت فیدبک|https://climatefeedback.org/feed/
 en|factcheck|checkyourfact.com|Check Your Fact|چک یور فکت|https://checkyourfact.com/feed/
@@ -277,12 +277,12 @@ en|factcheck|euvsdisinfo.eu|EUvsDisinfo|EUvsDisinfo|https://euvsdisinfo.eu/feed/
 en|factcheck|logicallyfacts.com|Logically Facts|لاجیکالی|
 en|factcheck|thequint.com/webqoof|The Quint WebQoof|وب‌کوف|
 en|factcheck|factcheck.thecable.ng|TheCable Fact Check|کیبل|
-en|factcheck|usatoday.com/factcheck|USA Today Fact Check|راستی‌آزمایی یو‌اس‌ای تودی|
+en|factcheck|usatoday.com/factcheck|USA Today Fact Check|راستی‌آزمایی یو‌اس‌ای تودی|https://news.google.com/rss/search?q=site%3Ausatoday.com/story/news/factcheck%20when%3A7d&hl=en-US&gl=US&ceid=US:en
 en|factcheck|washingtonpost.com/fact-checker|WaPo Fact Checker|راستی‌آزمایی واشنگتن پست|
 en|factcheck|aap.com.au/factcheck|AAP FactCheck|ای‌ای‌پی|https://www.aap.com.au/factcheck/feed/
 en|factcheck|factcheck.afp.com/en|AFP Fact Check (site)|راستی‌آزمایی AFP|https://factcheck.afp.com/rss.xml
 en|factcheck|misbar.com/ar|Misbar Arabic|مسبار عربی|https://misbar.com/rss
-en|factcheck|bbc.com/verify|BBC Verify|بی‌بی‌سی وریفای|
+en|factcheck|bbc.com/verify|BBC Verify|بی‌بی‌سی وریفای|https://news.google.com/rss/search?q=BBC%20Verify%20when%3A7d&hl=en-US&gl=US&ceid=US:en
 # ---------------- Arabic
 ar|outlet|aljazeera.net|Al Jazeera Arabic|الجزیره عربی|https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9
 ar|outlet|alarabiya.net|Al Arabiya|العربیه|https://www.alarabiya.net/.mrss/ar.xml

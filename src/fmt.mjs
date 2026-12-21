@@ -179,5 +179,5 @@ export function detectLang(text, hint = '') {
     return /[پچژگ]/.test(s) || /[ی]/.test(s) && !/[ي]/.test(s) ? 'fa' : 'ar';
   }
   if (max === cyr) return ['ru', 'tg'].includes(hint) ? hint : 'ru';
-  return ['en', 'fr', 'de', 'es', 'tr'].includes(hint) ? hint : 'en';
+  return hint && !['fa', 'ar', 'ps', 'ur', 'ku', 'ru', 'tg', 'other'].includes(hint) ? hint : 'en';
 }
