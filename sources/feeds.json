@@ -2026,8 +2026,8 @@
  },
  {
   "id": "bbc-com-science",
-  "name": "BBC Science",
-  "nameFa": "بی‌بی‌سی علم",
+  "name": "BBC News (sections)",
+  "nameFa": "بی‌بی‌سی (بخش‌ها)",
   "host": "bbc.com",
   "lang": "en",
   "kind": "outlet",

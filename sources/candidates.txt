@@ -191,7 +191,7 @@ en|outlet|arstechnica.com|Ars Technica|آرس تکنیکا|https://feeds.arstech
 en|outlet|wired.com|Wired|وایرد|https://www.wired.com/feed/rss
 en|outlet|theverge.com|The Verge|ورج|https://www.theverge.com/rss/index.xml
 en|outlet|techcrunch.com|TechCrunch|تک‌کرانچ|https://techcrunch.com/feed/
-en|outlet|bbc.com/science|BBC Science|بی‌بی‌سی علم|https://feeds.bbci.co.uk/news/science_and_environment/rss.xml https://feeds.bbci.co.uk/news/health/rss.xml https://feeds.bbci.co.uk/news/business/rss.xml https://feeds.bbci.co.uk/news/world/middle_east/rss.xml
+en|outlet|bbc.com/science|BBC News (sections)|بی‌بی‌سی (بخش‌ها)|https://feeds.bbci.co.uk/news/science_and_environment/rss.xml https://feeds.bbci.co.uk/news/health/rss.xml https://feeds.bbci.co.uk/news/business/rss.xml https://feeds.bbci.co.uk/news/world/middle_east/rss.xml
 en|outlet|theguardian.com/all|The Guardian (all)|گاردین|https://www.theguardian.com/international/rss https://www.theguardian.com/science/rss https://www.theguardian.com/world/middleeast/rss
 en|outlet|aljazeera.com/me|Al Jazeera ME|الجزیره|
 en|outlet|presstv.ir/en|Press TV English|پرس تی‌وی انگلیسی|

@@ -78,7 +78,7 @@ export async function crawl() {
   ]);
   // history backfill with the time left (GDELT, hourly sample, back to the window start)
   const bf = !health.gdeltBackfillDone && Date.now() < deadline - 150000
-    ? await fetchGdeltBackfill({ state: health.gdelt, credibleHosts, deadline: deadline - 120000, files: Number(args['backfill-files'] ?? 32), days: WINDOW_DAYS, log }).catch((e) => ({ items: [], stats: { errors: [e.message] } }))
+    ? await fetchGdeltBackfill({ state: health.gdelt, credibleHosts, deadline: deadline - 120000, files: Number(args['backfill-files'] ?? 64), days: WINDOW_DAYS, log }).catch((e) => ({ items: [], stats: { errors: [e.message] } }))
     : { items: [], stats: {} };
   if (bf.stats.done) health.gdeltBackfillDone = true;
 
