@@ -1,0 +1,3289 @@
+{
+ "checkedAt": "2026-12-21T20:13:21.002Z",
+ "outlets": 654,
+ "withFeeds": 446,
+ "dead": [
+  {
+   "id": "tasnim",
+   "host": "tasnimnews.com",
+   "tried": [
+    "https://www.tasnimnews.com/fa/rss/feed/0/7/0/ → ENOTFOUND",
+    "https://news.google.com/rss/search?q=site%3Atasnimnews.com%20when%3A1d&hl=fa&gl=IR&ceid=IR:fa → no items"
+   ]
+  },
+  {
+   "id": "etemad",
+   "host": "etemadnewspaper.ir",
+   "tried": [
+    "https://news.google.com/rss/search?q=site%3Aetemadnewspaper.ir%20when%3A3d&hl=fa&gl=IR&ceid=IR:fa → no items"
+   ]
+  },
+  {
+   "id": "euronews-persian",
+   "host": "parsi.euronews.com",
+   "tried": [
+    "https://parsi.euronews.com/rss → HTTP 406",
+    "https://news.google.com/rss/search?q=site%3Aparsi.euronews.com%20when%3A2d&hl=fa&gl=IR&ceid=IR:fa → no items"
+   ]
+  },
+  {
+   "id": "factcheck-org",
+   "host": "factcheck.org",
+   "tried": [
+    "https://www.factcheck.org/feed/ → HTTP 403",
+    "https://factcheck.org → HTTP 403",
+    "https://factcheck.org/feed/ → HTTP 403",
+    "https://factcheck.org/rss → HTTP 403",
+    "https://factcheck.org/rss.xml → HTTP 403",
+    "https://factcheck.org/feed.xml → HTTP 403",
+    "https://factcheck.org/atom.xml → HTTP 403",
+    "https://factcheck.org/index.xml → HTTP 403",
+    "https://factcheck.org/feeds/posts/default → HTTP 403",
+    "https://factcheck.org/sitemap-news.xml → HTTP 403",
+    "https://factcheck.org/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "abna24-com",
+   "host": "abna24.com",
+   "tried": [
+    "https://www.abna24.com/rss → HTTP 404",
+    "https://abna24.com/feed/ → HTTP 404",
+    "https://abna24.com/rss → HTTP 404",
+    "https://abna24.com/rss.xml → HTTP 404",
+    "https://abna24.com/feed.xml → HTTP 404",
+    "https://abna24.com/atom.xml → HTTP 404",
+    "https://abna24.com/index.xml → HTTP 404",
+    "https://abna24.com/feeds/posts/default → HTTP 404",
+    "https://abna24.com/sitemap-news.xml → HTTP 404",
+    "https://abna24.com/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "irinn-ir",
+   "host": "irinn.ir",
+   "tried": [
+    "https://irinn.ir/fa/rss/allnews → no items",
+    "https://irinn.ir/feed/ → HTTP 404",
+    "https://irinn.ir/rss → HTTP 404",
+    "https://irinn.ir/rss.xml → HTTP 404",
+    "https://irinn.ir/feed.xml → HTTP 404",
+    "https://irinn.ir/atom.xml → HTTP 404",
+    "https://irinn.ir/index.xml → HTTP 404",
+    "https://irinn.ir/feeds/posts/default → HTTP 404",
+    "https://irinn.ir/sitemap-news.xml → HTTP 404",
+    "https://irinn.ir/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifpnews-com",
+   "host": "ifpnews.com",
+   "tried": [
+    "https://ifpnews.com/feed/ → EAI_AGAIN",
+    "https://ifpnews.com/feed/ → EAI_AGAIN",
+    "https://ifpnews.com/rss → EAI_AGAIN",
+    "https://ifpnews.com/rss.xml → EAI_AGAIN",
+    "https://ifpnews.com/feed.xml → EAI_AGAIN",
+    "https://ifpnews.com/atom.xml → EAI_AGAIN",
+    "https://ifpnews.com/index.xml → EAI_AGAIN",
+    "https://ifpnews.com/feeds/posts/default → EAI_AGAIN",
+    "https://ifpnews.com/sitemap-news.xml → EAI_AGAIN",
+    "https://ifpnews.com/news-sitemap.xml → EAI_AGAIN"
+   ]
+  },
+  {
+   "id": "parstoday-ir",
+   "host": "parstoday.ir",
+   "tried": [
+    "https://parstoday.ir/fa/rss → HTTP 403",
+    "https://parstoday.ir → HTTP 403",
+    "https://parstoday.ir/feed/ → HTTP 403",
+    "https://parstoday.ir/rss → HTTP 403",
+    "https://parstoday.ir/rss.xml → HTTP 403",
+    "https://parstoday.ir/feed.xml → HTTP 403",
+    "https://parstoday.ir/atom.xml → HTTP 403",
+    "https://parstoday.ir/index.xml → HTTP 403",
+    "https://parstoday.ir/feeds/posts/default → HTTP 403",
+    "https://parstoday.ir/sitemap-news.xml → HTTP 403",
+    "https://parstoday.ir/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "ecna-ir",
+   "host": "ecna.ir",
+   "tried": [
+    "https://ecna.ir/feed/ → UND_ERR_CONNECT_TIMEOUT",
+    "https://ecna.ir/rss → UND_ERR_CONNECT_TIMEOUT",
+    "https://ecna.ir/rss.xml → EAI_AGAIN",
+    "https://ecna.ir/feed.xml → EAI_AGAIN",
+    "https://ecna.ir/atom.xml → EAI_AGAIN",
+    "https://ecna.ir/index.xml → EAI_AGAIN",
+    "https://ecna.ir/feeds/posts/default → EAI_AGAIN",
+    "https://ecna.ir/sitemap-news.xml → EAI_AGAIN",
+    "https://ecna.ir/news-sitemap.xml → EAI_AGAIN"
+   ]
+  },
+  {
+   "id": "sena-ir",
+   "host": "sena.ir",
+   "tried": [
+    "https://www.sena.ir/rss → UND_ERR_CONNECT_TIMEOUT",
+    "https://sena.ir/feed/ → UND_ERR_CONNECT_TIMEOUT",
+    "https://sena.ir/rss → UND_ERR_CONNECT_TIMEOUT",
+    "https://sena.ir/rss.xml → UND_ERR_CONNECT_TIMEOUT",
+    "https://sena.ir/feed.xml → UND_ERR_CONNECT_TIMEOUT",
+    "https://sena.ir/atom.xml → UND_ERR_CONNECT_TIMEOUT",
+    "https://sena.ir/index.xml → UND_ERR_CONNECT_TIMEOUT",
+    "https://sena.ir/feeds/posts/default → UND_ERR_CONNECT_TIMEOUT",
+    "https://sena.ir/sitemap-news.xml → UND_ERR_CONNECT_TIMEOUT",
+    "https://sena.ir/news-sitemap.xml → UND_ERR_CONNECT_TIMEOUT"
+   ]
+  },
+  {
+   "id": "ettelaat-com",
+   "host": "ettelaat.com",
+   "tried": [
+    "https://ettelaat.com/feed/ → CERT_HAS_EXPIRED",
+    "https://ettelaat.com/rss → CERT_HAS_EXPIRED",
+    "https://ettelaat.com/rss.xml → CERT_HAS_EXPIRED",
+    "https://ettelaat.com/feed.xml → CERT_HAS_EXPIRED",
+    "https://ettelaat.com/atom.xml → CERT_HAS_EXPIRED",
+    "https://ettelaat.com/index.xml → CERT_HAS_EXPIRED",
+    "https://ettelaat.com/feeds/posts/default → CERT_HAS_EXPIRED",
+    "https://ettelaat.com/sitemap-news.xml → CERT_HAS_EXPIRED",
+    "https://ettelaat.com/news-sitemap.xml → CERT_HAS_EXPIRED"
+   ]
+  },
+  {
+   "id": "irannewspaper-ir",
+   "host": "irannewspaper.ir",
+   "tried": [
+    "https://irannewspaper.ir/rss → HTTP 404",
+    "https://irannewspaper.ir/feed/ → HTTP 404",
+    "https://irannewspaper.ir/rss → HTTP 404",
+    "https://irannewspaper.ir/rss.xml → HTTP 404",
+    "https://irannewspaper.ir/feed.xml → HTTP 404",
+    "https://irannewspaper.ir/atom.xml → HTTP 404",
+    "https://irannewspaper.ir/index.xml → HTTP 404",
+    "https://irannewspaper.ir/feeds/posts/default → HTTP 404",
+    "https://irannewspaper.ir/sitemap-news.xml → HTTP 404",
+    "https://irannewspaper.ir/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "farhikhtegandaily-com",
+   "host": "farhikhtegandaily.com",
+   "tried": [
+    "https://farhikhtegandaily.com/feed/ → no items",
+    "https://farhikhtegandaily.com/rss → no items",
+    "https://farhikhtegandaily.com/rss.xml → no items",
+    "https://farhikhtegandaily.com/feed.xml → no items",
+    "https://farhikhtegandaily.com/atom.xml → no items",
+    "https://farhikhtegandaily.com/index.xml → no items",
+    "https://farhikhtegandaily.com/feeds/posts/default → no items",
+    "https://farhikhtegandaily.com/sitemap-news.xml → no items",
+    "https://farhikhtegandaily.com/news-sitemap.xml → no items"
+   ]
+  },
+  {
+   "id": "khorasannews-com",
+   "host": "khorasannews.com",
+   "tried": [
+    "https://khorasannews.com/feed/ → HTTP 404",
+    "https://khorasannews.com/rss → HTTP 404",
+    "https://khorasannews.com/rss.xml → HTTP 404",
+    "https://khorasannews.com/feed.xml → HTTP 404",
+    "https://khorasannews.com/atom.xml → HTTP 404",
+    "https://khorasannews.com/index.xml → HTTP 404",
+    "https://khorasannews.com/feeds/posts/default → HTTP 404",
+    "https://khorasannews.com/sitemap-news.xml → HTTP 404",
+    "https://khorasannews.com/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "setaresobh-ir",
+   "host": "setaresobh.ir",
+   "tried": [
+    "https://setaresobh.ir/feed/ → HTTP 404",
+    "https://setaresobh.ir/rss → HTTP 404",
+    "https://setaresobh.ir/rss.xml → HTTP 404",
+    "https://setaresobh.ir/feed.xml → HTTP 404",
+    "https://setaresobh.ir/atom.xml → HTTP 404",
+    "https://setaresobh.ir/index.xml → HTTP 404",
+    "https://setaresobh.ir/feeds/posts/default → HTTP 404",
+    "https://setaresobh.ir/sitemap-news.xml → HTTP 404",
+    "https://setaresobh.ir/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "aftabeyazd-ir",
+   "host": "aftabeyazd.ir",
+   "tried": [
+    "https://aftabeyazd.ir/feed/ → ECONNREFUSED",
+    "https://aftabeyazd.ir/rss → ECONNREFUSED",
+    "https://aftabeyazd.ir/rss.xml → ECONNREFUSED",
+    "https://aftabeyazd.ir/feed.xml → ECONNREFUSED",
+    "https://aftabeyazd.ir/atom.xml → ECONNREFUSED",
+    "https://aftabeyazd.ir/index.xml → ECONNREFUSED",
+    "https://aftabeyazd.ir/feeds/posts/default → ECONNREFUSED",
+    "https://aftabeyazd.ir/sitemap-news.xml → ECONNREFUSED",
+    "https://aftabeyazd.ir/news-sitemap.xml → ECONNREFUSED"
+   ]
+  },
+  {
+   "id": "siasatrooz-ir",
+   "host": "siasatrooz.ir",
+   "tried": [
+    "https://siasatrooz.ir/feed/ → HTTP 403",
+    "https://siasatrooz.ir/rss → HTTP 403",
+    "https://siasatrooz.ir/rss.xml → no items",
+    "https://siasatrooz.ir/feed.xml → HTTP 403",
+    "https://siasatrooz.ir/atom.xml → HTTP 403",
+    "https://siasatrooz.ir/index.xml → HTTP 403",
+    "https://siasatrooz.ir/feeds/posts/default → HTTP 403",
+    "https://siasatrooz.ir/sitemap-news.xml → HTTP 403",
+    "https://siasatrooz.ir/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "alef-ir",
+   "host": "alef.ir",
+   "tried": [
+    "https://www.alef.ir/rss → HTTP 404",
+    "https://alef.ir/feed/ → HTTP 404",
+    "https://alef.ir/rss → HTTP 404",
+    "https://alef.ir/rss.xml → HTTP 404",
+    "https://alef.ir/feed.xml → HTTP 404",
+    "https://alef.ir/atom.xml → HTTP 404",
+    "https://alef.ir/index.xml → HTTP 404",
+    "https://alef.ir/feeds/posts/default → HTTP 404",
+    "https://alef.ir/sitemap-news.xml → HTTP 404",
+    "https://alef.ir/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "iranwire-com",
+   "host": "iranwire.com",
+   "tried": [
+    "https://iranwire.com/fa/feed/ → HTTP 403",
+    "https://iranwire.com → HTTP 403",
+    "https://iranwire.com/feed/ → HTTP 403",
+    "https://iranwire.com/rss → HTTP 403",
+    "https://iranwire.com/rss.xml → HTTP 403",
+    "https://iranwire.com/feed.xml → HTTP 403",
+    "https://iranwire.com/atom.xml → HTTP 403",
+    "https://iranwire.com/index.xml → HTTP 403",
+    "https://iranwire.com/feeds/posts/default → HTTP 403",
+    "https://iranwire.com/sitemap-news.xml → HTTP 403",
+    "https://iranwire.com/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "manototv-com",
+   "host": "manototv.com",
+   "tried": [
+    "https://manototv.com/feed/ → HTTP 404",
+    "https://manototv.com/rss → HTTP 404",
+    "https://manototv.com/rss.xml → HTTP 404",
+    "https://manototv.com/feed.xml → HTTP 404",
+    "https://manototv.com/atom.xml → HTTP 404",
+    "https://manototv.com/index.xml → HTTP 404",
+    "https://manototv.com/feeds/posts/default → HTTP 404",
+    "https://manototv.com/sitemap-news.xml → HTTP 404",
+    "https://manototv.com/news-sitemap.xml → no items"
+   ]
+  },
+  {
+   "id": "iran-emrooz-net",
+   "host": "iran-emrooz.net",
+   "tried": [
+    "https://www.iran-emrooz.net/index.php?format=feed&type=rss → HTTP 404",
+    "https://www.iran-emrooz.net/index.php/rss/ → HTTP 404",
+    "https://www.iran-emrooz.net/index.php/atom/ → HTTP 404",
+    "https://iran-emrooz.net/feed/ → HTTP 404",
+    "https://iran-emrooz.net/rss → HTTP 404",
+    "https://iran-emrooz.net/rss.xml → HTTP 404",
+    "https://iran-emrooz.net/feed.xml → HTTP 404",
+    "https://iran-emrooz.net/atom.xml → HTTP 404",
+    "https://iran-emrooz.net/index.xml → HTTP 404",
+    "https://iran-emrooz.net/feeds/posts/default → HTTP 404",
+    "https://iran-emrooz.net/sitemap-news.xml → HTTP 404",
+    "https://iran-emrooz.net/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "varzesh3-com",
+   "host": "varzesh3.com",
+   "tried": [
+    "https://www.varzesh3.com/rss/all → ENOTFOUND",
+    "https://varzesh3.com/feed/ → ENOTFOUND",
+    "https://varzesh3.com/rss → ENOTFOUND",
+    "https://varzesh3.com/rss.xml → ENOTFOUND",
+    "https://varzesh3.com/feed.xml → ENOTFOUND",
+    "https://varzesh3.com/atom.xml → ENOTFOUND",
+    "https://varzesh3.com/index.xml → ENOTFOUND",
+    "https://varzesh3.com/feeds/posts/default → ENOTFOUND",
+    "https://varzesh3.com/sitemap-news.xml → ENOTFOUND",
+    "https://varzesh3.com/news-sitemap.xml → ENOTFOUND"
+   ]
+  },
+  {
+   "id": "asrkhabar-com",
+   "host": "asrkhabar.com",
+   "tried": [
+    "https://asrkhabar.com → The operation was aborted due to timeout",
+    "https://asrkhabar.com/feed/ → The operation was aborted due to timeout",
+    "https://asrkhabar.com/rss → The operation was aborted due to timeout",
+    "https://asrkhabar.com/rss.xml → The operation was aborted due to timeout",
+    "https://asrkhabar.com/feed.xml → The operation was aborted due to timeout",
+    "https://asrkhabar.com/atom.xml → The operation was aborted due to timeout",
+    "https://asrkhabar.com/index.xml → The operation was aborted due to timeout",
+    "https://asrkhabar.com/feeds/posts/default → The operation was aborted due to timeout",
+    "https://asrkhabar.com/sitemap-news.xml → The operation was aborted due to timeout",
+    "https://asrkhabar.com/news-sitemap.xml → The operation was aborted due to timeout"
+   ]
+  },
+  {
+   "id": "rajanews-com",
+   "host": "rajanews.com",
+   "tried": [
+    "https://www.rajanews.com/rss.xml → The operation was aborted due to timeout",
+    "https://rajanews.com/feed/ → The operation was aborted due to timeout",
+    "https://rajanews.com/rss → The operation was aborted due to timeout",
+    "https://rajanews.com/rss.xml → The operation was aborted due to timeout",
+    "https://rajanews.com/feed.xml → The operation was aborted due to timeout",
+    "https://rajanews.com/atom.xml → The operation was aborted due to timeout",
+    "https://rajanews.com/index.xml → The operation was aborted due to timeout",
+    "https://rajanews.com/feeds/posts/default → The operation was aborted due to timeout",
+    "https://rajanews.com/sitemap-news.xml → The operation was aborted due to timeout",
+    "https://rajanews.com/news-sitemap.xml → The operation was aborted due to timeout"
+   ]
+  },
+  {
+   "id": "khamenei-ir",
+   "host": "khamenei.ir",
+   "tried": [
+    "https://farsi.khamenei.ir/rss → fetch failed",
+    "https://khamenei.ir → fetch failed",
+    "https://khamenei.ir/feed/ → fetch failed",
+    "https://khamenei.ir/rss → fetch failed",
+    "https://khamenei.ir/rss.xml → fetch failed",
+    "https://khamenei.ir/feed.xml → fetch failed",
+    "https://khamenei.ir/atom.xml → fetch failed",
+    "https://khamenei.ir/index.xml → fetch failed",
+    "https://khamenei.ir/feeds/posts/default → fetch failed",
+    "https://khamenei.ir/sitemap-news.xml → fetch failed",
+    "https://khamenei.ir/news-sitemap.xml → fetch failed"
+   ]
+  },
+  {
+   "id": "president-ir",
+   "host": "president.ir",
+   "tried": [
+    "https://www.president.ir/fa/rss → no items",
+    "https://president.ir/rss → HTTP 404",
+    "https://president.ir/feed/ → HTTP 404",
+    "https://president.ir/rss.xml → HTTP 404",
+    "https://president.ir/feed.xml → HTTP 404",
+    "https://president.ir/atom.xml → HTTP 404",
+    "https://president.ir/index.xml → HTTP 404",
+    "https://president.ir/feeds/posts/default → HTTP 404",
+    "https://president.ir/sitemap-news.xml → HTTP 404",
+    "https://president.ir/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "dolat-ir",
+   "host": "dolat.ir",
+   "tried": [
+    "https://dolat.ir/rss → no items",
+    "https://dolat.ir/feed/ → no items",
+    "https://dolat.ir/rss → no items",
+    "https://dolat.ir/rss.xml → no items",
+    "https://dolat.ir/feed.xml → no items",
+    "https://dolat.ir/atom.xml → no items",
+    "https://dolat.ir/index.xml → no items",
+    "https://dolat.ir/feeds/posts/default → no items",
+    "https://dolat.ir/sitemap-news.xml → no items",
+    "https://dolat.ir/news-sitemap.xml → no items"
+   ]
+  },
+  {
+   "id": "mfa-ir",
+   "host": "mfa.ir",
+   "tried": [
+    "https://mfa.ir/portal/rss → fetch failed",
+    "https://mfa.ir/feed/ → fetch failed",
+    "https://mfa.ir/rss → fetch failed",
+    "https://mfa.ir/rss.xml → fetch failed",
+    "https://mfa.ir/feed.xml → fetch failed",
+    "https://mfa.ir/atom.xml → fetch failed",
+    "https://mfa.ir/index.xml → fetch failed",
+    "https://mfa.ir/feeds/posts/default → fetch failed",
+    "https://mfa.ir/sitemap-news.xml → fetch failed",
+    "https://mfa.ir/news-sitemap.xml → fetch failed"
+   ]
+  },
+  {
+   "id": "cbi-ir",
+   "host": "cbi.ir",
+   "tried": [
+    "https://cbi.ir/feed/ → no items",
+    "https://cbi.ir/rss → no items",
+    "https://cbi.ir/rss.xml → no items",
+    "https://cbi.ir/feed.xml → no items",
+    "https://cbi.ir/atom.xml → no items",
+    "https://cbi.ir/index.xml → no items",
+    "https://cbi.ir/feeds/posts/default → no items",
+    "https://cbi.ir/sitemap-news.xml → no items",
+    "https://cbi.ir/news-sitemap.xml → no items"
+   ]
+  },
+  {
+   "id": "irimo-ir",
+   "host": "irimo.ir",
+   "tried": [
+    "https://irimo.ir/feed/ → UND_ERR_CONNECT_TIMEOUT",
+    "https://irimo.ir/rss → UND_ERR_CONNECT_TIMEOUT",
+    "https://irimo.ir/rss.xml → UND_ERR_CONNECT_TIMEOUT",
+    "https://irimo.ir/feed.xml → UND_ERR_CONNECT_TIMEOUT",
+    "https://irimo.ir/atom.xml → UND_ERR_CONNECT_TIMEOUT",
+    "https://irimo.ir/index.xml → UND_ERR_CONNECT_TIMEOUT",
+    "https://irimo.ir/feeds/posts/default → UND_ERR_CONNECT_TIMEOUT",
+    "https://irimo.ir/sitemap-news.xml → UND_ERR_CONNECT_TIMEOUT",
+    "https://irimo.ir/news-sitemap.xml → UND_ERR_CONNECT_TIMEOUT"
+   ]
+  },
+  {
+   "id": "khabarban-com",
+   "host": "khabarban.com",
+   "tried": [
+    "https://khabarban.com/feed/ → HTTP 404",
+    "https://khabarban.com/rss → no items",
+    "https://khabarban.com/rss.xml → HTTP 404",
+    "https://khabarban.com/feed.xml → HTTP 404",
+    "https://khabarban.com/atom.xml → HTTP 404",
+    "https://khabarban.com/index.xml → HTTP 404",
+    "https://khabarban.com/feeds/posts/default → HTTP 404",
+    "https://khabarban.com/sitemap-news.xml → HTTP 410",
+    "https://khabarban.com/news-sitemap.xml → HTTP 410"
+   ]
+  },
+  {
+   "id": "isfahanziba-ir",
+   "host": "isfahanziba.ir",
+   "tried": [
+    "https://isfahanziba.ir/feed/ → no items",
+    "https://isfahanziba.ir/rss → no items",
+    "https://isfahanziba.ir/rss.xml → HTTP 404",
+    "https://isfahanziba.ir/feed.xml → HTTP 404",
+    "https://isfahanziba.ir/atom.xml → HTTP 404",
+    "https://isfahanziba.ir/index.xml → HTTP 404",
+    "https://isfahanziba.ir/feeds/posts/default → HTTP 404",
+    "https://isfahanziba.ir/sitemap-news.xml → HTTP 404",
+    "https://isfahanziba.ir/news-sitemap.xml → no items"
+   ]
+  },
+  {
+   "id": "khabarjonoob-ir",
+   "host": "khabarjonoob.ir",
+   "tried": [
+    "https://www.khabarjonoob.ir/rss → ENOTFOUND",
+    "https://khabarjonoob.ir/feed/ → ENOTFOUND",
+    "https://khabarjonoob.ir/rss → ENOTFOUND",
+    "https://khabarjonoob.ir/rss.xml → ENOTFOUND",
+    "https://khabarjonoob.ir/feed.xml → ENOTFOUND",
+    "https://khabarjonoob.ir/atom.xml → ENOTFOUND",
+    "https://khabarjonoob.ir/index.xml → ENOTFOUND",
+    "https://khabarjonoob.ir/feeds/posts/default → ENOTFOUND",
+    "https://khabarjonoob.ir/sitemap-news.xml → ENOTFOUND",
+    "https://khabarjonoob.ir/news-sitemap.xml → ENOTFOUND"
+   ]
+  },
+  {
+   "id": "asriran-com-tabriz",
+   "host": "asriran.com",
+   "tried": [
+    "https://asriran.com/tabriz → HTTP 404",
+    "https://asriran.com/tabriz/feed/ → HTTP 404",
+    "https://asriran.com/tabriz/rss → HTTP 404",
+    "https://asriran.com/tabriz/rss.xml → HTTP 404",
+    "https://asriran.com/feed/ → HTTP 404",
+    "https://asriran.com/rss → HTTP 404",
+    "https://asriran.com/rss.xml → HTTP 404",
+    "https://asriran.com/feed.xml → HTTP 404",
+    "https://asriran.com/atom.xml → HTTP 404",
+    "https://asriran.com/index.xml → HTTP 404",
+    "https://asriran.com/feeds/posts/default → HTTP 404",
+    "https://asriran.com/sitemap-news.xml → HTTP 404",
+    "https://asriran.com/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "tabriz-ir",
+   "host": "tabriz.ir",
+   "tried": [
+    "https://tabriz.ir/feed/ → UND_ERR_CONNECT_TIMEOUT",
+    "https://tabriz.ir/rss → UND_ERR_CONNECT_TIMEOUT",
+    "https://tabriz.ir/rss.xml → UND_ERR_CONNECT_TIMEOUT",
+    "https://tabriz.ir/feed.xml → UND_ERR_CONNECT_TIMEOUT",
+    "https://tabriz.ir/atom.xml → UND_ERR_CONNECT_TIMEOUT",
+    "https://tabriz.ir/index.xml → UND_ERR_CONNECT_TIMEOUT",
+    "https://tabriz.ir/feeds/posts/default → UND_ERR_CONNECT_TIMEOUT",
+    "https://tabriz.ir/sitemap-news.xml → UND_ERR_CONNECT_TIMEOUT",
+    "https://tabriz.ir/news-sitemap.xml → UND_ERR_CONNECT_TIMEOUT"
+   ]
+  },
+  {
+   "id": "kermannews-ir",
+   "host": "kermannews.ir",
+   "tried": [
+    "https://kermannews.ir/feed/ → CERT_HAS_EXPIRED",
+    "https://kermannews.ir/rss → CERT_HAS_EXPIRED",
+    "https://kermannews.ir/rss.xml → CERT_HAS_EXPIRED",
+    "https://kermannews.ir/feed.xml → CERT_HAS_EXPIRED",
+    "https://kermannews.ir/atom.xml → CERT_HAS_EXPIRED",
+    "https://kermannews.ir/index.xml → CERT_HAS_EXPIRED",
+    "https://kermannews.ir/feeds/posts/default → CERT_HAS_EXPIRED",
+    "https://kermannews.ir/sitemap-news.xml → CERT_HAS_EXPIRED",
+    "https://kermannews.ir/news-sitemap.xml → CERT_HAS_EXPIRED"
+   ]
+  },
+  {
+   "id": "hamedanpayam-com",
+   "host": "hamedanpayam.com",
+   "tried": [
+    "https://hamedanpayam.com/feed/ → HTTP 404",
+    "https://hamedanpayam.com/rss → HTTP 404",
+    "https://hamedanpayam.com/rss.xml → HTTP 404",
+    "https://hamedanpayam.com/feed.xml → HTTP 404",
+    "https://hamedanpayam.com/atom.xml → HTTP 404",
+    "https://hamedanpayam.com/index.xml → HTTP 404",
+    "https://hamedanpayam.com/feeds/posts/default → HTTP 404",
+    "https://hamedanpayam.com/sitemap-news.xml → HTTP 404",
+    "https://hamedanpayam.com/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "gilannews-ir",
+   "host": "gilannews.ir",
+   "tried": [
+    "https://gilannews.ir/feed/ → ENOTFOUND",
+    "https://gilannews.ir/rss → ENOTFOUND",
+    "https://gilannews.ir/rss.xml → ENOTFOUND",
+    "https://gilannews.ir/feed.xml → ENOTFOUND",
+    "https://gilannews.ir/atom.xml → ENOTFOUND",
+    "https://gilannews.ir/index.xml → ENOTFOUND",
+    "https://gilannews.ir/feeds/posts/default → ENOTFOUND",
+    "https://gilannews.ir/sitemap-news.xml → ENOTFOUND",
+    "https://gilannews.ir/news-sitemap.xml → ENOTFOUND"
+   ]
+  },
+  {
+   "id": "mazandnume-com",
+   "host": "mazandnume.com",
+   "tried": [
+    "https://mazandnume.com/feed/ → ERR_TLS_CERT_ALTNAME_INVALID",
+    "https://mazandnume.com/rss → ERR_TLS_CERT_ALTNAME_INVALID",
+    "https://mazandnume.com/rss.xml → ERR_TLS_CERT_ALTNAME_INVALID",
+    "https://mazandnume.com/feed.xml → ERR_TLS_CERT_ALTNAME_INVALID",
+    "https://mazandnume.com/atom.xml → ERR_TLS_CERT_ALTNAME_INVALID",
+    "https://mazandnume.com/index.xml → ERR_TLS_CERT_ALTNAME_INVALID",
+    "https://mazandnume.com/feeds/posts/default → ERR_TLS_CERT_ALTNAME_INVALID",
+    "https://mazandnume.com/sitemap-news.xml → ERR_TLS_CERT_ALTNAME_INVALID",
+    "https://mazandnume.com/news-sitemap.xml → ERR_TLS_CERT_ALTNAME_INVALID"
+   ]
+  },
+  {
+   "id": "hengaw-net",
+   "host": "hengaw.net",
+   "tried": [
+    "https://hengaw.net/fa/feed → no items",
+    "https://hengaw.net/feed/ → no items",
+    "https://hengaw.net/rss → no items",
+    "https://hengaw.net/rss.xml → HTTP 404",
+    "https://hengaw.net/feed.xml → HTTP 404",
+    "https://hengaw.net/atom.xml → HTTP 404",
+    "https://hengaw.net/index.xml → HTTP 404",
+    "https://hengaw.net/feeds/posts/default → no items",
+    "https://hengaw.net/sitemap-news.xml → HTTP 404",
+    "https://hengaw.net/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "halvash-org",
+   "host": "halvash.org",
+   "tried": [
+    "https://halvash.org/feed/ → ENOTFOUND",
+    "https://halvash.org/rss → ENOTFOUND",
+    "https://halvash.org/rss.xml → ENOTFOUND",
+    "https://halvash.org/feed.xml → ENOTFOUND",
+    "https://halvash.org/atom.xml → ENOTFOUND",
+    "https://halvash.org/index.xml → ENOTFOUND",
+    "https://halvash.org/feeds/posts/default → ENOTFOUND",
+    "https://halvash.org/sitemap-news.xml → ENOTFOUND",
+    "https://halvash.org/news-sitemap.xml → ENOTFOUND"
+   ]
+  },
+  {
+   "id": "tolonews-com",
+   "host": "tolonews.com",
+   "tried": [
+    "https://tolonews.com/fa/rss.xml → HTTP 403",
+    "https://tolonews.com → HTTP 403",
+    "https://tolonews.com/feed/ → HTTP 403",
+    "https://tolonews.com/rss → HTTP 403",
+    "https://tolonews.com/rss.xml → HTTP 403",
+    "https://tolonews.com/feed.xml → HTTP 403",
+    "https://tolonews.com/atom.xml → HTTP 403",
+    "https://tolonews.com/index.xml → HTTP 403",
+    "https://tolonews.com/feeds/posts/default → HTTP 403",
+    "https://tolonews.com/sitemap-news.xml → HTTP 403",
+    "https://tolonews.com/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "khaama-com",
+   "host": "khaama.com",
+   "tried": [
+    "https://www.khaama.com/persian/feed/ → no items",
+    "https://khaama.com/feed/ → no items",
+    "https://khaama.com/rss → no items",
+    "https://khaama.com/rss.xml → no items",
+    "https://khaama.com/feed.xml → no items",
+    "https://khaama.com/atom.xml → no items",
+    "https://khaama.com/index.xml → no items",
+    "https://khaama.com/feeds/posts/default → no items",
+    "https://khaama.com/sitemap-news.xml → no items",
+    "https://khaama.com/news-sitemap.xml → no items"
+   ]
+  },
+  {
+   "id": "bakhtarnews-af",
+   "host": "bakhtarnews.af",
+   "tried": [
+    "https://bakhtarnews.af → HTTP 403",
+    "https://bakhtarnews.af/feed/ → HTTP 403",
+    "https://bakhtarnews.af/rss → HTTP 403",
+    "https://bakhtarnews.af/rss.xml → HTTP 403",
+    "https://bakhtarnews.af/feed.xml → HTTP 403",
+    "https://bakhtarnews.af/atom.xml → HTTP 403",
+    "https://bakhtarnews.af/index.xml → HTTP 403",
+    "https://bakhtarnews.af/feeds/posts/default → HTTP 403",
+    "https://bakhtarnews.af/sitemap-news.xml → HTTP 403",
+    "https://bakhtarnews.af/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "bbc-com-persian-afghanistan",
+   "host": "bbc.com",
+   "tried": [
+    "https://bbc.com/persian/afghanistan/feed/ → HTTP 404",
+    "https://bbc.com/persian/afghanistan/rss → HTTP 404",
+    "https://bbc.com/persian/afghanistan/rss.xml → HTTP 404",
+    "https://bbc.com/feed/ → HTTP 404",
+    "https://bbc.com/rss → HTTP 404",
+    "https://bbc.com/rss.xml → HTTP 404",
+    "https://bbc.com/feed.xml → HTTP 404",
+    "https://bbc.com/atom.xml → HTTP 404",
+    "https://bbc.com/index.xml → HTTP 404",
+    "https://bbc.com/feeds/posts/default → HTTP 404",
+    "https://bbc.com/sitemap-news.xml → HTTP 404",
+    "https://bbc.com/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "factyar-org",
+   "host": "factyar.org",
+   "tried": [
+    "https://factyar.org/fa/feed/ → ENOTFOUND",
+    "https://factyar.org/feed/ → ENOTFOUND",
+    "https://factyar.org/rss → ENOTFOUND",
+    "https://factyar.org/rss.xml → ENOTFOUND",
+    "https://factyar.org/feed.xml → ENOTFOUND",
+    "https://factyar.org/atom.xml → ENOTFOUND",
+    "https://factyar.org/index.xml → ENOTFOUND",
+    "https://factyar.org/feeds/posts/default → ENOTFOUND",
+    "https://factyar.org/sitemap-news.xml → ENOTFOUND",
+    "https://factyar.org/news-sitemap.xml → ENOTFOUND"
+   ]
+  },
+  {
+   "id": "gomaneh-com",
+   "host": "gomaneh.com",
+   "tried": [
+    "https://gomaneh.com/feed/ → no items",
+    "https://gomaneh.com/rss → no items",
+    "https://gomaneh.com/rss.xml → no items",
+    "https://gomaneh.com/feed.xml → no items",
+    "https://gomaneh.com/atom.xml → no items",
+    "https://gomaneh.com/index.xml → no items",
+    "https://gomaneh.com/feeds/posts/default → no items",
+    "https://gomaneh.com/sitemap-news.xml → no items",
+    "https://gomaneh.com/news-sitemap.xml → no items"
+   ]
+  },
+  {
+   "id": "cbc-ca",
+   "host": "cbc.ca",
+   "tried": [
+    "https://www.cbc.ca/webfeed/rss/rss-world → The operation was aborted due to timeout",
+    "https://www.cbc.ca/webfeed/rss/rss-topstories → The operation was aborted due to timeout",
+    "https://cbc.ca/feed/ → The operation was aborted due to timeout",
+    "https://cbc.ca/rss → The operation was aborted due to timeout",
+    "https://cbc.ca/rss.xml → The operation was aborted due to timeout",
+    "https://cbc.ca/feed.xml → The operation was aborted due to timeout",
+    "https://cbc.ca/atom.xml → The operation was aborted due to timeout",
+    "https://cbc.ca/index.xml → The operation was aborted due to timeout",
+    "https://cbc.ca/feeds/posts/default → The operation was aborted due to timeout",
+    "https://cbc.ca/sitemap-news.xml → The operation was aborted due to timeout",
+    "https://cbc.ca/news-sitemap.xml → The operation was aborted due to timeout"
+   ]
+  },
+  {
+   "id": "rnz-co-nz",
+   "host": "rnz.co.nz",
+   "tried": [
+    "https://www.rnz.co.nz/rss/world.xml → no items",
+    "https://rnz.co.nz/feed/ → no items",
+    "https://rnz.co.nz/rss → no items",
+    "https://rnz.co.nz/rss.xml → no items",
+    "https://rnz.co.nz/feed.xml → no items",
+    "https://rnz.co.nz/atom.xml → no items",
+    "https://rnz.co.nz/index.xml → no items",
+    "https://rnz.co.nz/feeds/posts/default → no items",
+    "https://rnz.co.nz/sitemap-news.xml → no items",
+    "https://rnz.co.nz/news-sitemap.xml → no items"
+   ]
+  },
+  {
+   "id": "haaretz-com",
+   "host": "haaretz.com",
+   "tried": [
+    "https://www.haaretz.com/srv/haaretz-latest-headlines → HTTP 403",
+    "https://haaretz.com → HTTP 403",
+    "https://haaretz.com/feed/ → HTTP 403",
+    "https://haaretz.com/rss → HTTP 403",
+    "https://haaretz.com/rss.xml → HTTP 403",
+    "https://haaretz.com/feed.xml → HTTP 403",
+    "https://haaretz.com/atom.xml → HTTP 403",
+    "https://haaretz.com/index.xml → HTTP 403",
+    "https://haaretz.com/feeds/posts/default → HTTP 403",
+    "https://haaretz.com/sitemap-news.xml → HTTP 403",
+    "https://haaretz.com/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "nature-com",
+   "host": "nature.com",
+   "tried": [
+    "https://www.nature.com/nature.rss → no items",
+    "https://nature.com/feed/ → no items",
+    "https://nature.com/rss → no items",
+    "https://nature.com/rss.xml → no items",
+    "https://nature.com/feed.xml → no items",
+    "https://nature.com/atom.xml → no items",
+    "https://nature.com/index.xml → no items",
+    "https://nature.com/feeds/posts/default → no items",
+    "https://nature.com/sitemap-news.xml → HTTP 404",
+    "https://nature.com/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "newscientist-com",
+   "host": "newscientist.com",
+   "tried": [
+    "https://www.newscientist.com/feed/home/ → HTTP 406",
+    "https://newscientist.com → HTTP 406",
+    "https://newscientist.com/feed/ → HTTP 406",
+    "https://newscientist.com/rss → HTTP 406",
+    "https://newscientist.com/rss.xml → HTTP 406",
+    "https://newscientist.com/feed.xml → HTTP 406",
+    "https://newscientist.com/atom.xml → HTTP 406",
+    "https://newscientist.com/index.xml → HTTP 406",
+    "https://newscientist.com/feeds/posts/default → HTTP 406",
+    "https://newscientist.com/sitemap-news.xml → HTTP 406",
+    "https://newscientist.com/news-sitemap.xml → HTTP 406"
+   ]
+  },
+  {
+   "id": "presstv-ir-en",
+   "host": "presstv.ir",
+   "tried": [
+    "https://presstv.ir/en/feed/ → HTTP 404",
+    "https://presstv.ir/en/rss → HTTP 404",
+    "https://presstv.ir/en/rss.xml → HTTP 404",
+    "https://presstv.ir/feed/ → HTTP 404",
+    "https://presstv.ir/rss → no items",
+    "https://presstv.ir/rss.xml → ok"
+   ]
+  },
+  {
+   "id": "tasnimnews-com-en",
+   "host": "tasnimnews.com",
+   "tried": [
+    "https://www.tasnimnews.com/en/rss/feed/0/7/0/ → ENOTFOUND",
+    "https://tasnimnews.com/en/feed/ → ENOTFOUND",
+    "https://tasnimnews.com/en/rss → ENOTFOUND",
+    "https://tasnimnews.com/en/rss.xml → ENOTFOUND",
+    "https://tasnimnews.com/feed/ → ENOTFOUND",
+    "https://tasnimnews.com/rss → ENOTFOUND",
+    "https://tasnimnews.com/rss.xml → ENOTFOUND",
+    "https://tasnimnews.com/feed.xml → ENOTFOUND",
+    "https://tasnimnews.com/atom.xml → ENOTFOUND",
+    "https://tasnimnews.com/index.xml → ENOTFOUND",
+    "https://tasnimnews.com/feeds/posts/default → ENOTFOUND",
+    "https://tasnimnews.com/sitemap-news.xml → ENOTFOUND",
+    "https://tasnimnews.com/news-sitemap.xml → ENOTFOUND"
+   ]
+  },
+  {
+   "id": "iranwire-com-en",
+   "host": "iranwire.com",
+   "tried": [
+    "https://iranwire.com/en/feed/ → HTTP 403",
+    "https://iranwire.com/en → HTTP 403",
+    "https://iranwire.com/en/feed/ → HTTP 403",
+    "https://iranwire.com/en/rss → HTTP 403",
+    "https://iranwire.com/en/rss.xml → HTTP 403",
+    "https://iranwire.com/feed/ → HTTP 403",
+    "https://iranwire.com/rss → HTTP 403",
+    "https://iranwire.com/rss.xml → HTTP 403",
+    "https://iranwire.com/feed.xml → HTTP 403",
+    "https://iranwire.com/atom.xml → HTTP 403",
+    "https://iranwire.com/index.xml → HTTP 403",
+    "https://iranwire.com/feeds/posts/default → HTTP 403",
+    "https://iranwire.com/sitemap-news.xml → HTTP 403",
+    "https://iranwire.com/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "tolonews-com-en",
+   "host": "tolonews.com",
+   "tried": [
+    "https://tolonews.com/rss.xml → HTTP 403",
+    "https://tolonews.com/en → HTTP 403",
+    "https://tolonews.com/en/feed/ → HTTP 403",
+    "https://tolonews.com/en/rss → HTTP 403",
+    "https://tolonews.com/en/rss.xml → HTTP 403",
+    "https://tolonews.com/feed/ → HTTP 403",
+    "https://tolonews.com/rss → HTTP 403",
+    "https://tolonews.com/rss.xml → HTTP 403",
+    "https://tolonews.com/feed.xml → HTTP 403",
+    "https://tolonews.com/atom.xml → HTTP 403",
+    "https://tolonews.com/index.xml → HTTP 403",
+    "https://tolonews.com/feeds/posts/default → HTTP 403",
+    "https://tolonews.com/sitemap-news.xml → HTTP 403",
+    "https://tolonews.com/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "hurriyetdailynews-com",
+   "host": "hurriyetdailynews.com",
+   "tried": [
+    "https://www.hurriyetdailynews.com/rss → no items",
+    "https://hurriyetdailynews.com/feed/ → HTTP 404",
+    "https://hurriyetdailynews.com/rss → no items",
+    "https://hurriyetdailynews.com/rss.xml → HTTP 404",
+    "https://hurriyetdailynews.com/feed.xml → HTTP 404",
+    "https://hurriyetdailynews.com/atom.xml → HTTP 404",
+    "https://hurriyetdailynews.com/index.xml → HTTP 404",
+    "https://hurriyetdailynews.com/feeds/posts/default → HTTP 404",
+    "https://hurriyetdailynews.com/sitemap-news.xml → HTTP 404",
+    "https://hurriyetdailynews.com/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "kyodonews-net",
+   "host": "kyodonews.net",
+   "tried": [
+    "https://english.kyodonews.net/rss/all.xml → HTTP 404",
+    "https://kyodonews.net/feed/ → ERR_TLS_CERT_ALTNAME_INVALID",
+    "https://kyodonews.net/rss → ERR_TLS_CERT_ALTNAME_INVALID",
+    "https://kyodonews.net/rss.xml → ERR_TLS_CERT_ALTNAME_INVALID",
+    "https://kyodonews.net/feed.xml → ERR_TLS_CERT_ALTNAME_INVALID",
+    "https://kyodonews.net/atom.xml → ERR_TLS_CERT_ALTNAME_INVALID",
+    "https://kyodonews.net/index.xml → ERR_TLS_CERT_ALTNAME_INVALID",
+    "https://kyodonews.net/feeds/posts/default → ERR_TLS_CERT_ALTNAME_INVALID",
+    "https://kyodonews.net/sitemap-news.xml → ERR_TLS_CERT_ALTNAME_INVALID",
+    "https://kyodonews.net/news-sitemap.xml → ERR_TLS_CERT_ALTNAME_INVALID"
+   ]
+  },
+  {
+   "id": "apnews-com-hub",
+   "host": "apnews.com",
+   "tried": [
+    "https://apnews.com/hub → HTTP 403",
+    "https://apnews.com/hub/feed/ → HTTP 403",
+    "https://apnews.com/hub/rss → HTTP 403",
+    "https://apnews.com/hub/rss.xml → HTTP 403",
+    "https://apnews.com/feed/ → HTTP 403",
+    "https://apnews.com/rss → HTTP 403",
+    "https://apnews.com/rss.xml → HTTP 403",
+    "https://apnews.com/feed.xml → HTTP 403",
+    "https://apnews.com/atom.xml → HTTP 403",
+    "https://apnews.com/index.xml → HTTP 403",
+    "https://apnews.com/feeds/posts/default → HTTP 403",
+    "https://apnews.com/sitemap-news.xml → HTTP 403",
+    "https://apnews.com/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "allafrica-com",
+   "host": "allafrica.com",
+   "tried": [
+    "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf → ECONNREFUSED",
+    "https://allafrica.com/feed/ → ECONNREFUSED",
+    "https://allafrica.com/rss → ECONNREFUSED",
+    "https://allafrica.com/rss.xml → ECONNREFUSED",
+    "https://allafrica.com/feed.xml → ECONNREFUSED",
+    "https://allafrica.com/atom.xml → ECONNREFUSED",
+    "https://allafrica.com/index.xml → ECONNREFUSED",
+    "https://allafrica.com/feeds/posts/default → ECONNREFUSED",
+    "https://allafrica.com/sitemap-news.xml → ECONNREFUSED",
+    "https://allafrica.com/news-sitemap.xml → ECONNREFUSED"
+   ]
+  },
+  {
+   "id": "thestar-com-my",
+   "host": "thestar.com.my",
+   "tried": [
+    "https://thestar.com.my/feed/ → HTTP 404",
+    "https://thestar.com.my/rss → HTTP 404",
+    "https://thestar.com.my/rss.xml → HTTP 404",
+    "https://thestar.com.my/feed.xml → HTTP 404",
+    "https://thestar.com.my/atom.xml → HTTP 404",
+    "https://thestar.com.my/index.xml → HTTP 404",
+    "https://thestar.com.my/feeds/posts/default → HTTP 404",
+    "https://thestar.com.my/sitemap-news.xml → HTTP 404",
+    "https://thestar.com.my/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "rudaw-net",
+   "host": "rudaw.net",
+   "tried": [
+    "https://www.rudaw.net/english/rss → no items",
+    "https://rudaw.net/feed/ → no items",
+    "https://rudaw.net/rss → no items",
+    "https://rudaw.net/rss.xml → HTTP 404",
+    "https://rudaw.net/feed.xml → HTTP 404",
+    "https://rudaw.net/atom.xml → HTTP 404",
+    "https://rudaw.net/index.xml → HTTP 404",
+    "https://rudaw.net/feeds/posts/default → no items",
+    "https://rudaw.net/sitemap-news.xml → HTTP 404",
+    "https://rudaw.net/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "kurdistan24-net",
+   "host": "kurdistan24.net",
+   "tried": [
+    "https://kurdistan24.net/feed/ → no items",
+    "https://kurdistan24.net/rss → no items",
+    "https://kurdistan24.net/rss.xml → no items",
+    "https://kurdistan24.net/feed.xml → no items",
+    "https://kurdistan24.net/atom.xml → no items",
+    "https://kurdistan24.net/index.xml → no items",
+    "https://kurdistan24.net/feeds/posts/default → no items",
+    "https://kurdistan24.net/sitemap-news.xml → no items",
+    "https://kurdistan24.net/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "unhcr-org",
+   "host": "unhcr.org",
+   "tried": [
+    "https://www.unhcr.org/rss → HTTP 404",
+    "https://unhcr.org/feed/ → no items",
+    "https://unhcr.org/rss → no items",
+    "https://unhcr.org/rss.xml → no items",
+    "https://unhcr.org/feed.xml → no items",
+    "https://unhcr.org/atom.xml → no items",
+    "https://unhcr.org/index.xml → no items",
+    "https://unhcr.org/feeds/posts/default → no items",
+    "https://unhcr.org/sitemap-news.xml → no items",
+    "https://unhcr.org/news-sitemap.xml → no items"
+   ]
+  },
+  {
+   "id": "reliefweb-int",
+   "host": "reliefweb.int",
+   "tried": [
+    "https://reliefweb.int/updates/rss.xml → HTTP 406",
+    "https://reliefweb.int → HTTP 406",
+    "https://reliefweb.int/feed/ → HTTP 406",
+    "https://reliefweb.int/rss → HTTP 406",
+    "https://reliefweb.int/rss.xml → HTTP 406",
+    "https://reliefweb.int/feed.xml → HTTP 406",
+    "https://reliefweb.int/atom.xml → HTTP 406",
+    "https://reliefweb.int/index.xml → HTTP 406",
+    "https://reliefweb.int/feeds/posts/default → HTTP 406",
+    "https://reliefweb.int/sitemap-news.xml → HTTP 406",
+    "https://reliefweb.int/news-sitemap.xml → HTTP 406"
+   ]
+  },
+  {
+   "id": "ec-europa-eu",
+   "host": "ec.europa.eu",
+   "tried": [
+    "https://ec.europa.eu/feed/ → HTTP 404",
+    "https://ec.europa.eu/rss → HTTP 404",
+    "https://ec.europa.eu/rss.xml → HTTP 404",
+    "https://ec.europa.eu/feed.xml → HTTP 404",
+    "https://ec.europa.eu/atom.xml → HTTP 404",
+    "https://ec.europa.eu/index.xml → HTTP 404",
+    "https://ec.europa.eu/feeds/posts/default → HTTP 404",
+    "https://ec.europa.eu/sitemap-news.xml → HTTP 404",
+    "https://ec.europa.eu/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "cdc-gov",
+   "host": "cdc.gov",
+   "tried": [
+    "https://cdc.gov/feed/ → HTTP 404",
+    "https://cdc.gov/rss → HTTP 404",
+    "https://cdc.gov/rss.xml → HTTP 404",
+    "https://cdc.gov/feed.xml → HTTP 404",
+    "https://cdc.gov/atom.xml → HTTP 404",
+    "https://cdc.gov/index.xml → HTTP 404",
+    "https://cdc.gov/feeds/posts/default → HTTP 404",
+    "https://cdc.gov/sitemap-news.xml → HTTP 404",
+    "https://cdc.gov/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "imf-org",
+   "host": "imf.org",
+   "tried": [
+    "https://www.imf.org/en/News/rss?language=eng → HTTP 404",
+    "https://imf.org → HTTP 404",
+    "https://imf.org/feed/ → HTTP 404",
+    "https://imf.org/rss → HTTP 404",
+    "https://imf.org/rss.xml → HTTP 404",
+    "https://imf.org/feed.xml → HTTP 404",
+    "https://imf.org/atom.xml → HTTP 404",
+    "https://imf.org/index.xml → HTTP 404",
+    "https://imf.org/feeds/posts/default → HTTP 404",
+    "https://imf.org/sitemap-news.xml → HTTP 404",
+    "https://imf.org/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "worldbank-org",
+   "host": "worldbank.org",
+   "tried": [
+    "https://worldbank.org/feed/ → HTTP 404",
+    "https://worldbank.org/rss → HTTP 404",
+    "https://worldbank.org/rss.xml → no items",
+    "https://worldbank.org/feed.xml → no items",
+    "https://worldbank.org/atom.xml → no items",
+    "https://worldbank.org/index.xml → no items",
+    "https://worldbank.org/feeds/posts/default → HTTP 404",
+    "https://worldbank.org/sitemap-news.xml → no items",
+    "https://worldbank.org/news-sitemap.xml → no items"
+   ]
+  },
+  {
+   "id": "apnews-com-ap-fact-check",
+   "host": "apnews.com",
+   "tried": [
+    "https://apnews.com/ap-fact-check → HTTP 403",
+    "https://apnews.com/ap-fact-check/feed/ → HTTP 403",
+    "https://apnews.com/ap-fact-check/rss → HTTP 403",
+    "https://apnews.com/ap-fact-check/rss.xml → HTTP 403",
+    "https://apnews.com/feed/ → HTTP 403",
+    "https://apnews.com/rss → HTTP 403",
+    "https://apnews.com/rss.xml → HTTP 403",
+    "https://apnews.com/feed.xml → HTTP 403",
+    "https://apnews.com/atom.xml → HTTP 403",
+    "https://apnews.com/index.xml → HTTP 403",
+    "https://apnews.com/feeds/posts/default → HTTP 403",
+    "https://apnews.com/sitemap-news.xml → HTTP 403",
+    "https://apnews.com/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "healthfeedback-org",
+   "host": "healthfeedback.org",
+   "tried": [
+    "https://healthfeedback.org/feed/ → HTTP 404",
+    "https://science.feedback.org/feed/ → ok"
+   ]
+  },
+  {
+   "id": "climatefeedback-org",
+   "host": "climatefeedback.org",
+   "tried": [
+    "https://climatefeedback.org/feed/ → HTTP 404",
+    "https://science.feedback.org/feed/ → ok"
+   ]
+  },
+  {
+   "id": "boomlive-in",
+   "host": "boomlive.in",
+   "tried": [
+    "https://www.boomlive.in/feeds/rss.xml → HTTP 403",
+    "https://www.boomlive.in/google_feeds.xml → HTTP 403",
+    "https://boomlive.in/feed/ → HTTP 403",
+    "https://boomlive.in/rss → HTTP 403",
+    "https://boomlive.in/rss.xml → HTTP 403",
+    "https://boomlive.in/feed.xml → HTTP 403",
+    "https://boomlive.in/atom.xml → HTTP 403",
+    "https://boomlive.in/index.xml → HTTP 403",
+    "https://boomlive.in/feeds/posts/default → HTTP 403",
+    "https://boomlive.in/sitemap-news.xml → HTTP 403",
+    "https://boomlive.in/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "verafiles-org",
+   "host": "verafiles.org",
+   "tried": [
+    "https://verafiles.org/feed → no items",
+    "https://verafiles.org/feed/ → no items",
+    "https://verafiles.org/rss → no items",
+    "https://verafiles.org/rss.xml → HTTP 404",
+    "https://verafiles.org/feed.xml → HTTP 404",
+    "https://verafiles.org/atom.xml → HTTP 404",
+    "https://verafiles.org/index.xml → HTTP 404",
+    "https://verafiles.org/feeds/posts/default → HTTP 404",
+    "https://verafiles.org/sitemap-news.xml → HTTP 404",
+    "https://verafiles.org/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "pesacheck-org",
+   "host": "pesacheck.org",
+   "tried": [
+    "https://pesacheck.org/feed → HTTP 403",
+    "https://pesacheck.org → HTTP 403",
+    "https://pesacheck.org/feed/ → HTTP 403",
+    "https://pesacheck.org/rss → HTTP 403",
+    "https://pesacheck.org/rss.xml → HTTP 403",
+    "https://pesacheck.org/feed.xml → HTTP 403",
+    "https://pesacheck.org/atom.xml → HTTP 403",
+    "https://pesacheck.org/index.xml → HTTP 403",
+    "https://pesacheck.org/feeds/posts/default → HTTP 403",
+    "https://pesacheck.org/sitemap-news.xml → HTTP 403",
+    "https://pesacheck.org/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "dubawa-org",
+   "host": "dubawa.org",
+   "tried": [
+    "https://dubawa.org/feed/ → HTTP 415",
+    "https://dubawa.org/feed/ → HTTP 415",
+    "https://dubawa.org/rss → HTTP 415",
+    "https://dubawa.org/rss.xml → HTTP 415",
+    "https://dubawa.org/feed.xml → HTTP 415",
+    "https://dubawa.org/atom.xml → HTTP 415",
+    "https://dubawa.org/index.xml → HTTP 415",
+    "https://dubawa.org/feeds/posts/default → HTTP 415",
+    "https://dubawa.org/sitemap-news.xml → HTTP 415",
+    "https://dubawa.org/news-sitemap.xml → HTTP 415"
+   ]
+  },
+  {
+   "id": "euvsdisinfo-eu",
+   "host": "euvsdisinfo.eu",
+   "tried": [
+    "https://euvsdisinfo.eu/feed/ → HTTP 403",
+    "https://euvsdisinfo.eu → HTTP 403",
+    "https://euvsdisinfo.eu/feed/ → HTTP 403",
+    "https://euvsdisinfo.eu/rss → HTTP 403",
+    "https://euvsdisinfo.eu/rss.xml → HTTP 403",
+    "https://euvsdisinfo.eu/feed.xml → HTTP 403",
+    "https://euvsdisinfo.eu/atom.xml → HTTP 403",
+    "https://euvsdisinfo.eu/index.xml → HTTP 403",
+    "https://euvsdisinfo.eu/feeds/posts/default → HTTP 403",
+    "https://euvsdisinfo.eu/sitemap-news.xml → HTTP 403",
+    "https://euvsdisinfo.eu/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "logicallyfacts-com",
+   "host": "logicallyfacts.com",
+   "tried": [
+    "https://logicallyfacts.com/feed/ → ENOTFOUND",
+    "https://logicallyfacts.com/rss → ENOTFOUND",
+    "https://logicallyfacts.com/rss.xml → ENOTFOUND",
+    "https://logicallyfacts.com/feed.xml → ENOTFOUND",
+    "https://logicallyfacts.com/atom.xml → ENOTFOUND",
+    "https://logicallyfacts.com/index.xml → ENOTFOUND",
+    "https://logicallyfacts.com/feeds/posts/default → ENOTFOUND",
+    "https://logicallyfacts.com/sitemap-news.xml → ENOTFOUND",
+    "https://logicallyfacts.com/news-sitemap.xml → ENOTFOUND"
+   ]
+  },
+  {
+   "id": "thequint-com-webqoof",
+   "host": "thequint.com",
+   "tried": [
+    "https://www.thequint.com/stories.rss?section=entertainment → no items",
+    "https://www.thequint.com/stories.rss?section=sports → no items",
+    "https://www.thequint.com/stories.rss?section=tech-and-auto → no items",
+    "https://www.thequint.com/stories.rss?section=education → no items",
+    "https://thequint.com/webqoof/feed/ → HTTP 404",
+    "https://thequint.com/webqoof/rss → HTTP 404",
+    "https://thequint.com/webqoof/rss.xml → HTTP 404",
+    "https://thequint.com/feed/ → no items",
+    "https://thequint.com/rss → HTTP 404",
+    "https://thequint.com/rss.xml → HTTP 404",
+    "https://thequint.com/feed.xml → HTTP 404",
+    "https://thequint.com/atom.xml → HTTP 404",
+    "https://thequint.com/index.xml → HTTP 404",
+    "https://thequint.com/feeds/posts/default → HTTP 404",
+    "https://thequint.com/sitemap-news.xml → HTTP 404",
+    "https://thequint.com/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "factcheck-thecable-ng",
+   "host": "factcheck.thecable.ng",
+   "tried": [
+    "https://factcheck.thecable.ng → HTTP 403",
+    "https://factcheck.thecable.ng/feed/ → HTTP 403",
+    "https://factcheck.thecable.ng/rss → HTTP 403",
+    "https://factcheck.thecable.ng/rss.xml → HTTP 403",
+    "https://factcheck.thecable.ng/feed.xml → HTTP 403",
+    "https://factcheck.thecable.ng/atom.xml → HTTP 403",
+    "https://factcheck.thecable.ng/index.xml → HTTP 403",
+    "https://factcheck.thecable.ng/feeds/posts/default → HTTP 403",
+    "https://factcheck.thecable.ng/sitemap-news.xml → HTTP 403",
+    "https://factcheck.thecable.ng/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "usatoday-com-factcheck",
+   "host": "usatoday.com",
+   "tried": [
+    "https://usatoday.com/factcheck → HTTP 402",
+    "https://usatoday.com/factcheck/feed/ → HTTP 404",
+    "https://usatoday.com/factcheck/rss → HTTP 404",
+    "https://usatoday.com/factcheck/rss.xml → HTTP 404",
+    "https://usatoday.com/feed/ → HTTP 404",
+    "https://usatoday.com/rss → HTTP 404",
+    "https://usatoday.com/rss.xml → HTTP 404",
+    "https://usatoday.com/feed.xml → HTTP 404",
+    "https://usatoday.com/atom.xml → HTTP 402",
+    "https://usatoday.com/index.xml → HTTP 404",
+    "https://usatoday.com/feeds/posts/default → HTTP 402",
+    "https://usatoday.com/sitemap-news.xml → HTTP 404",
+    "https://usatoday.com/news-sitemap.xml → ok"
+   ]
+  },
+  {
+   "id": "washingtonpost-com-fact-checker",
+   "host": "washingtonpost.com",
+   "tried": [
+    "https://washingtonpost.com/fact-checker → The operation was aborted due to timeout",
+    "https://washingtonpost.com/fact-checker/feed/ → The operation was aborted due to timeout",
+    "https://washingtonpost.com/fact-checker/rss → The operation was aborted due to timeout",
+    "https://washingtonpost.com/fact-checker/rss.xml → The operation was aborted due to timeout",
+    "https://washingtonpost.com/feed/ → The operation was aborted due to timeout",
+    "https://washingtonpost.com/rss → The operation was aborted due to timeout",
+    "https://washingtonpost.com/rss.xml → The operation was aborted due to timeout",
+    "https://washingtonpost.com/feed.xml → The operation was aborted due to timeout",
+    "https://washingtonpost.com/atom.xml → The operation was aborted due to timeout",
+    "https://washingtonpost.com/index.xml → The operation was aborted due to timeout",
+    "https://washingtonpost.com/feeds/posts/default → The operation was aborted due to timeout",
+    "https://washingtonpost.com/sitemap-news.xml → The operation was aborted due to timeout",
+    "https://washingtonpost.com/news-sitemap.xml → The operation was aborted due to timeout"
+   ]
+  },
+  {
+   "id": "aap-com-au-factcheck",
+   "host": "aap.com.au",
+   "tried": [
+    "https://www.aap.com.au/factcheck/feed/ → HTTP 403",
+    "https://aap.com.au/factcheck → HTTP 403",
+    "https://aap.com.au/factcheck/feed/ → HTTP 403",
+    "https://aap.com.au/factcheck/rss → HTTP 403",
+    "https://aap.com.au/factcheck/rss.xml → HTTP 403",
+    "https://aap.com.au/feed/ → HTTP 403",
+    "https://aap.com.au/rss → HTTP 403",
+    "https://aap.com.au/rss.xml → HTTP 403",
+    "https://aap.com.au/feed.xml → HTTP 403",
+    "https://aap.com.au/atom.xml → HTTP 403",
+    "https://aap.com.au/index.xml → HTTP 403",
+    "https://aap.com.au/feeds/posts/default → HTTP 403",
+    "https://aap.com.au/sitemap-news.xml → HTTP 403",
+    "https://aap.com.au/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "factcheck-afp-com-en",
+   "host": "factcheck.afp.com",
+   "tried": [
+    "https://factcheck.afp.com/rss.xml → HTTP 403",
+    "https://factcheck.afp.com/en → HTTP 403",
+    "https://factcheck.afp.com/en/feed/ → HTTP 403",
+    "https://factcheck.afp.com/en/rss → HTTP 403",
+    "https://factcheck.afp.com/en/rss.xml → HTTP 403",
+    "https://factcheck.afp.com/feed/ → HTTP 403",
+    "https://factcheck.afp.com/rss → HTTP 403",
+    "https://factcheck.afp.com/rss.xml → HTTP 403",
+    "https://factcheck.afp.com/feed.xml → HTTP 403",
+    "https://factcheck.afp.com/atom.xml → HTTP 403",
+    "https://factcheck.afp.com/index.xml → HTTP 403",
+    "https://factcheck.afp.com/feeds/posts/default → HTTP 403",
+    "https://factcheck.afp.com/sitemap-news.xml → HTTP 403",
+    "https://factcheck.afp.com/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "bbc-com-verify",
+   "host": "bbc.com",
+   "tried": [
+    "https://bbc.com/verify → HTTP 404",
+    "https://bbc.com/verify/feed/ → HTTP 404",
+    "https://bbc.com/verify/rss → HTTP 404",
+    "https://bbc.com/verify/rss.xml → HTTP 404",
+    "https://bbc.com/feed/ → HTTP 404",
+    "https://bbc.com/rss → HTTP 404",
+    "https://bbc.com/rss.xml → HTTP 404",
+    "https://bbc.com/feed.xml → HTTP 404",
+    "https://bbc.com/atom.xml → HTTP 404",
+    "https://bbc.com/index.xml → HTTP 404",
+    "https://bbc.com/feeds/posts/default → HTTP 404",
+    "https://bbc.com/sitemap-news.xml → HTTP 404",
+    "https://bbc.com/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "alarabiya-net",
+   "host": "alarabiya.net",
+   "tried": [
+    "https://www.alarabiya.net/.mrss/ar.xml → HTTP 403",
+    "https://alarabiya.net → HTTP 403",
+    "https://alarabiya.net/feed/ → HTTP 403",
+    "https://alarabiya.net/rss → HTTP 403",
+    "https://alarabiya.net/rss.xml → HTTP 403",
+    "https://alarabiya.net/feed.xml → HTTP 403",
+    "https://alarabiya.net/atom.xml → HTTP 403",
+    "https://alarabiya.net/index.xml → HTTP 403",
+    "https://alarabiya.net/feeds/posts/default → HTTP 403",
+    "https://alarabiya.net/sitemap-news.xml → HTTP 403",
+    "https://alarabiya.net/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "almayadeen-net",
+   "host": "almayadeen.net",
+   "tried": [
+    "https://www.almayadeen.net/rss → HTTP 403",
+    "https://almayadeen.net → HTTP 403",
+    "https://almayadeen.net/feed/ → HTTP 403",
+    "https://almayadeen.net/rss → HTTP 403",
+    "https://almayadeen.net/rss.xml → HTTP 403",
+    "https://almayadeen.net/feed.xml → HTTP 403",
+    "https://almayadeen.net/atom.xml → HTTP 403",
+    "https://almayadeen.net/index.xml → HTTP 403",
+    "https://almayadeen.net/feeds/posts/default → HTTP 403",
+    "https://almayadeen.net/sitemap-news.xml → HTTP 403",
+    "https://almayadeen.net/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "ahram-org-eg",
+   "host": "ahram.org.eg",
+   "tried": [
+    "https://ahram.org.eg → HTTP 403",
+    "https://ahram.org.eg/feed/ → HTTP 403",
+    "https://ahram.org.eg/rss → HTTP 403",
+    "https://ahram.org.eg/rss.xml → HTTP 403",
+    "https://ahram.org.eg/feed.xml → HTTP 403",
+    "https://ahram.org.eg/atom.xml → HTTP 403",
+    "https://ahram.org.eg/index.xml → HTTP 403",
+    "https://ahram.org.eg/feeds/posts/default → HTTP 403",
+    "https://ahram.org.eg/sitemap-news.xml → HTTP 403",
+    "https://ahram.org.eg/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "masrawy-com",
+   "host": "masrawy.com",
+   "tried": [
+    "https://masrawy.com/feed/ → HTTP 404",
+    "https://masrawy.com/rss → no items",
+    "https://masrawy.com/rss.xml → HTTP 404",
+    "https://masrawy.com/feed.xml → HTTP 404",
+    "https://masrawy.com/atom.xml → HTTP 404",
+    "https://masrawy.com/index.xml → HTTP 404",
+    "https://masrawy.com/feeds/posts/default → HTTP 404",
+    "https://masrawy.com/sitemap-news.xml → HTTP 404",
+    "https://masrawy.com/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "shorouknews-com",
+   "host": "shorouknews.com",
+   "tried": [
+    "https://www.shorouknews.com/rss → no items",
+    "https://shorouknews.com/feed/ → no items",
+    "https://shorouknews.com/rss → no items",
+    "https://shorouknews.com/rss.xml → no items",
+    "https://shorouknews.com/feed.xml → no items",
+    "https://shorouknews.com/atom.xml → no items",
+    "https://shorouknews.com/index.xml → no items",
+    "https://shorouknews.com/feeds/posts/default → no items",
+    "https://shorouknews.com/sitemap-news.xml → no items",
+    "https://shorouknews.com/news-sitemap.xml → no items"
+   ]
+  },
+  {
+   "id": "kuna-net-kw",
+   "host": "kuna.net.kw",
+   "tried": [
+    "https://kuna.net.kw/feed/ → ENOTFOUND",
+    "https://kuna.net.kw/rss → ENOTFOUND",
+    "https://kuna.net.kw/rss.xml → ENOTFOUND",
+    "https://kuna.net.kw/feed.xml → ENOTFOUND",
+    "https://kuna.net.kw/atom.xml → ENOTFOUND",
+    "https://kuna.net.kw/index.xml → ENOTFOUND",
+    "https://kuna.net.kw/feeds/posts/default → ENOTFOUND",
+    "https://kuna.net.kw/sitemap-news.xml → ENOTFOUND",
+    "https://kuna.net.kw/news-sitemap.xml → ENOTFOUND"
+   ]
+  },
+  {
+   "id": "wam-ae",
+   "host": "wam.ae",
+   "tried": [
+    "https://wam.ae/feed/ → HTTP 500",
+    "https://wam.ae/rss → no items",
+    "https://wam.ae/rss.xml → no items",
+    "https://wam.ae/feed.xml → no items",
+    "https://wam.ae/atom.xml → no items",
+    "https://wam.ae/index.xml → no items",
+    "https://wam.ae/feeds/posts/default → no items",
+    "https://wam.ae/sitemap-news.xml → no items",
+    "https://wam.ae/news-sitemap.xml → no items"
+   ]
+  },
+  {
+   "id": "spa-gov-sa",
+   "host": "spa.gov.sa",
+   "tried": [
+    "https://spa.gov.sa/feed/ → no items",
+    "https://spa.gov.sa/rss → no items",
+    "https://spa.gov.sa/rss.xml → no items",
+    "https://spa.gov.sa/feed.xml → no items",
+    "https://spa.gov.sa/atom.xml → no items",
+    "https://spa.gov.sa/index.xml → no items",
+    "https://spa.gov.sa/feeds/posts/default → no items",
+    "https://spa.gov.sa/sitemap-news.xml → no items",
+    "https://spa.gov.sa/news-sitemap.xml → no items"
+   ]
+  },
+  {
+   "id": "petra-gov-jo",
+   "host": "petra.gov.jo",
+   "tried": [
+    "https://petra.gov.jo → HTTP 403",
+    "https://petra.gov.jo/feed/ → HTTP 403",
+    "https://petra.gov.jo/rss → HTTP 403",
+    "https://petra.gov.jo/rss.xml → HTTP 403",
+    "https://petra.gov.jo/feed.xml → HTTP 403",
+    "https://petra.gov.jo/atom.xml → HTTP 403",
+    "https://petra.gov.jo/index.xml → HTTP 403",
+    "https://petra.gov.jo/feeds/posts/default → HTTP 403",
+    "https://petra.gov.jo/sitemap-news.xml → HTTP 403",
+    "https://petra.gov.jo/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "qna-org-qa",
+   "host": "qna.org.qa",
+   "tried": [
+    "https://qna.org.qa/feed/ → HTTP 404",
+    "https://qna.org.qa/rss → HTTP 404",
+    "https://qna.org.qa/rss.xml → HTTP 404",
+    "https://qna.org.qa/feed.xml → HTTP 404",
+    "https://qna.org.qa/atom.xml → HTTP 404",
+    "https://qna.org.qa/index.xml → HTTP 404",
+    "https://qna.org.qa/feeds/posts/default → HTTP 404",
+    "https://qna.org.qa/sitemap-news.xml → HTTP 404",
+    "https://qna.org.qa/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "elaph-com",
+   "host": "elaph.com",
+   "tried": [
+    "https://elaph.com → HTTP 403",
+    "https://elaph.com/feed/ → HTTP 403",
+    "https://elaph.com/rss → HTTP 403",
+    "https://elaph.com/rss.xml → HTTP 403",
+    "https://elaph.com/feed.xml → HTTP 403",
+    "https://elaph.com/atom.xml → HTTP 403",
+    "https://elaph.com/index.xml → HTTP 403",
+    "https://elaph.com/feeds/posts/default → HTTP 403",
+    "https://elaph.com/sitemap-news.xml → HTTP 403",
+    "https://elaph.com/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "shafaq-com",
+   "host": "shafaq.com",
+   "tried": [
+    "https://shafaq.com/feed/ → HTTP 404",
+    "https://shafaq.com/rss → HTTP 404",
+    "https://shafaq.com/rss.xml → HTTP 404",
+    "https://shafaq.com/feed.xml → HTTP 404",
+    "https://shafaq.com/atom.xml → HTTP 404",
+    "https://shafaq.com/index.xml → HTTP 404",
+    "https://shafaq.com/feeds/posts/default → HTTP 404",
+    "https://shafaq.com/sitemap-news.xml → HTTP 404",
+    "https://shafaq.com/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "alsumaria-tv",
+   "host": "alsumaria.tv",
+   "tried": [
+    "https://alsumaria.tv/feed/ → HTTP 404",
+    "https://alsumaria.tv/rss → no items",
+    "https://alsumaria.tv/rss.xml → HTTP 404",
+    "https://alsumaria.tv/feed.xml → HTTP 404",
+    "https://alsumaria.tv/atom.xml → HTTP 404",
+    "https://alsumaria.tv/index.xml → HTTP 404",
+    "https://alsumaria.tv/feeds/posts/default → HTTP 404",
+    "https://alsumaria.tv/sitemap-news.xml → HTTP 404",
+    "https://alsumaria.tv/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "rudaw-net-arabic",
+   "host": "rudaw.net",
+   "tried": [
+    "https://www.rudaw.net/arabic/rss → no items",
+    "https://rudaw.net/arabic/feed/ → no items",
+    "https://rudaw.net/arabic/rss → no items",
+    "https://rudaw.net/arabic/rss.xml → no items",
+    "https://rudaw.net/feed/ → no items",
+    "https://rudaw.net/rss → no items",
+    "https://rudaw.net/rss.xml → HTTP 404",
+    "https://rudaw.net/feed.xml → HTTP 404",
+    "https://rudaw.net/atom.xml → HTTP 404",
+    "https://rudaw.net/index.xml → HTTP 404",
+    "https://rudaw.net/feeds/posts/default → no items",
+    "https://rudaw.net/sitemap-news.xml → HTTP 404",
+    "https://rudaw.net/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "akhbarmeter-org",
+   "host": "akhbarmeter.org",
+   "tried": [
+    "https://akhbarmeter.org/feed/ → HTTP 404",
+    "https://akhbarmeter.org/rss → HTTP 404",
+    "https://akhbarmeter.org/rss.xml → HTTP 404",
+    "https://akhbarmeter.org/feed.xml → HTTP 404",
+    "https://akhbarmeter.org/atom.xml → HTTP 404",
+    "https://akhbarmeter.org/index.xml → HTTP 404",
+    "https://akhbarmeter.org/feeds/posts/default → HTTP 404",
+    "https://akhbarmeter.org/sitemap-news.xml → HTTP 404",
+    "https://akhbarmeter.org/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "lepoint-fr",
+   "host": "lepoint.fr",
+   "tried": [
+    "https://www.lepoint.fr/rss.xml → HTTP 404",
+    "https://lepoint.fr → HTTP 403",
+    "https://lepoint.fr/feed/ → HTTP 403",
+    "https://lepoint.fr/rss → HTTP 403",
+    "https://lepoint.fr/rss.xml → HTTP 404",
+    "https://lepoint.fr/feed.xml → HTTP 404",
+    "https://lepoint.fr/atom.xml → HTTP 404",
+    "https://lepoint.fr/index.xml → HTTP 404",
+    "https://lepoint.fr/feeds/posts/default → HTTP 403",
+    "https://lepoint.fr/sitemap-news.xml → HTTP 404",
+    "https://lepoint.fr/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "euronews-com-fr",
+   "host": "euronews.com",
+   "tried": [
+    "https://fr.euronews.com/rss → HTTP 406",
+    "https://euronews.com/fr → HTTP 406",
+    "https://euronews.com/fr/feed/ → HTTP 406",
+    "https://euronews.com/fr/rss → HTTP 406",
+    "https://euronews.com/fr/rss.xml → HTTP 406",
+    "https://euronews.com/feed/ → HTTP 406",
+    "https://euronews.com/rss → ok"
+   ]
+  },
+  {
+   "id": "rtbf-be",
+   "host": "rtbf.be",
+   "tried": [
+    "https://rtbf.be/feed/ → HTTP 404",
+    "https://rtbf.be/rss → HTTP 404",
+    "https://rtbf.be/rss.xml → HTTP 404",
+    "https://rtbf.be/feed.xml → HTTP 404",
+    "https://rtbf.be/atom.xml → HTTP 404",
+    "https://rtbf.be/index.xml → HTTP 404",
+    "https://rtbf.be/feeds/posts/default → HTTP 404",
+    "https://rtbf.be/sitemap-news.xml → HTTP 404",
+    "https://rtbf.be/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "lesoir-be",
+   "host": "lesoir.be",
+   "tried": [
+    "https://www.lesoir.be/rss/81853/cible_principale_gratuit → HTTP 403",
+    "https://lesoir.be → HTTP 403",
+    "https://lesoir.be/feed/ → HTTP 403",
+    "https://lesoir.be/rss → HTTP 403",
+    "https://lesoir.be/rss.xml → HTTP 403",
+    "https://lesoir.be/feed.xml → HTTP 403",
+    "https://lesoir.be/atom.xml → HTTP 403",
+    "https://lesoir.be/index.xml → HTTP 403",
+    "https://lesoir.be/feeds/posts/default → HTTP 403",
+    "https://lesoir.be/sitemap-news.xml → HTTP 403",
+    "https://lesoir.be/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "dw-com-fr",
+   "host": "dw.com",
+   "tried": [
+    "https://rss.dw.com/rdf/rss-fr-all → no items",
+    "https://dw.com/fr/feed/ → HTTP 404",
+    "https://dw.com/fr/rss → HTTP 404",
+    "https://dw.com/fr/rss.xml → HTTP 404",
+    "https://dw.com/feed/ → HTTP 404",
+    "https://dw.com/rss → HTTP 404",
+    "https://dw.com/rss.xml → HTTP 404",
+    "https://dw.com/feed.xml → HTTP 404",
+    "https://dw.com/atom.xml → HTTP 404",
+    "https://dw.com/index.xml → HTTP 404",
+    "https://dw.com/feeds/posts/default → HTTP 404",
+    "https://dw.com/sitemap-news.xml → HTTP 404",
+    "https://dw.com/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "factuel-afp-com",
+   "host": "factuel.afp.com",
+   "tried": [
+    "https://factuel.afp.com/rss.xml → HTTP 403",
+    "https://factuel.afp.com → HTTP 403",
+    "https://factuel.afp.com/feed/ → HTTP 403",
+    "https://factuel.afp.com/rss → HTTP 403",
+    "https://factuel.afp.com/rss.xml → HTTP 403",
+    "https://factuel.afp.com/feed.xml → HTTP 403",
+    "https://factuel.afp.com/atom.xml → HTTP 403",
+    "https://factuel.afp.com/index.xml → HTTP 403",
+    "https://factuel.afp.com/feeds/posts/default → HTTP 403",
+    "https://factuel.afp.com/sitemap-news.xml → HTTP 403",
+    "https://factuel.afp.com/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "euronews-com-de",
+   "host": "euronews.com",
+   "tried": [
+    "https://de.euronews.com/rss → HTTP 406",
+    "https://euronews.com/de → HTTP 406",
+    "https://euronews.com/de/feed/ → HTTP 406",
+    "https://euronews.com/de/rss → HTTP 406",
+    "https://euronews.com/de/rss.xml → HTTP 406",
+    "https://euronews.com/feed/ → HTTP 406",
+    "https://euronews.com/rss → ok"
+   ]
+  },
+  {
+   "id": "dpa-factchecking-com",
+   "host": "dpa-factchecking.com",
+   "tried": [
+    "https://dpa-factchecking.com/feed/ → HTTP 404",
+    "https://dpa-factchecking.com/rss → HTTP 404",
+    "https://dpa-factchecking.com/rss.xml → HTTP 404",
+    "https://dpa-factchecking.com/feed.xml → HTTP 404",
+    "https://dpa-factchecking.com/atom.xml → HTTP 404",
+    "https://dpa-factchecking.com/index.xml → HTTP 404",
+    "https://dpa-factchecking.com/feeds/posts/default → HTTP 404",
+    "https://dpa-factchecking.com/sitemap-news.xml → HTTP 404",
+    "https://dpa-factchecking.com/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "efe-com",
+   "host": "efe.com",
+   "tried": [
+    "https://efe.com/feed/ → HTTP 500",
+    "https://efe.com/feed/ → HTTP 500",
+    "https://efe.com/rss → HTTP 500",
+    "https://efe.com/rss.xml → HTTP 404",
+    "https://efe.com/feed.xml → HTTP 404",
+    "https://efe.com/atom.xml → HTTP 404",
+    "https://efe.com/index.xml → HTTP 404",
+    "https://efe.com/feeds/posts/default → HTTP 404",
+    "https://efe.com/sitemap-news.xml → HTTP 404",
+    "https://efe.com/news-sitemap.xml → ok"
+   ]
+  },
+  {
+   "id": "milenio-com",
+   "host": "milenio.com",
+   "tried": [
+    "https://milenio.com/feed/ → HTTP 404",
+    "https://milenio.com/rss → HTTP 404",
+    "https://milenio.com/rss.xml → HTTP 404",
+    "https://milenio.com/feed.xml → HTTP 404",
+    "https://milenio.com/atom.xml → HTTP 404",
+    "https://milenio.com/index.xml → HTTP 404",
+    "https://milenio.com/feeds/posts/default → HTTP 404",
+    "https://milenio.com/sitemap-news.xml → HTTP 404",
+    "https://milenio.com/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "cnnespanol-cnn-com",
+   "host": "cnnespanol.cnn.com",
+   "tried": [
+    "https://cnnespanol.cnn.com/feed/ → HTTP 404",
+    "https://cnnespanol.cnn.com/feed/ → HTTP 404",
+    "https://cnnespanol.cnn.com/rss → HTTP 404",
+    "https://cnnespanol.cnn.com/rss.xml → HTTP 404",
+    "https://cnnespanol.cnn.com/feed.xml → HTTP 404",
+    "https://cnnespanol.cnn.com/atom.xml → HTTP 404",
+    "https://cnnespanol.cnn.com/index.xml → HTTP 404",
+    "https://cnnespanol.cnn.com/feeds/posts/default → HTTP 404",
+    "https://cnnespanol.cnn.com/sitemap-news.xml → HTTP 404",
+    "https://cnnespanol.cnn.com/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "animalpolitico-com",
+   "host": "animalpolitico.com",
+   "tried": [
+    "https://animalpolitico.com/feed/ → HTTP 504",
+    "https://animalpolitico.com/rss → HTTP 504",
+    "https://animalpolitico.com/rss.xml → HTTP 504",
+    "https://animalpolitico.com/feed.xml → HTTP 504",
+    "https://animalpolitico.com/atom.xml → HTTP 504",
+    "https://animalpolitico.com/index.xml → HTTP 504",
+    "https://animalpolitico.com/feeds/posts/default → HTTP 504",
+    "https://animalpolitico.com/sitemap-news.xml → HTTP 504",
+    "https://animalpolitico.com/news-sitemap.xml → HTTP 504"
+   ]
+  },
+  {
+   "id": "efe-com-verifica",
+   "host": "efe.com",
+   "tried": [
+    "https://efe.com/verifica → HTTP 404",
+    "https://efe.com/verifica/feed/ → HTTP 404",
+    "https://efe.com/verifica/rss → HTTP 404",
+    "https://efe.com/verifica/rss.xml → HTTP 404",
+    "https://efe.com/feed/ → HTTP 500",
+    "https://efe.com/rss → HTTP 500",
+    "https://efe.com/rss.xml → HTTP 404",
+    "https://efe.com/feed.xml → HTTP 404",
+    "https://efe.com/atom.xml → HTTP 404",
+    "https://efe.com/index.xml → HTTP 404",
+    "https://efe.com/feeds/posts/default → HTTP 404",
+    "https://efe.com/sitemap-news.xml → HTTP 404",
+    "https://efe.com/news-sitemap.xml → ok"
+   ]
+  },
+  {
+   "id": "rbc-ru",
+   "host": "rbc.ru",
+   "tried": [
+    "https://rssexport.rbc.ru/rbcnews/news/30/full.rss → The operation was aborted due to timeout",
+    "https://rbc.ru/feed/ → HTTP 404",
+    "https://rbc.ru/rss → HTTP 404",
+    "https://rbc.ru/rss.xml → HTTP 404",
+    "https://rbc.ru/feed.xml → HTTP 404",
+    "https://rbc.ru/atom.xml → HTTP 404",
+    "https://rbc.ru/index.xml → HTTP 404",
+    "https://rbc.ru/feeds/posts/default → HTTP 404",
+    "https://rbc.ru/sitemap-news.xml → HTTP 404",
+    "https://rbc.ru/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "gazeta-ru",
+   "host": "gazeta.ru",
+   "tried": [
+    "https://www.gazeta.ru/export/rss/lenta.xml → HTTP 404",
+    "https://gazeta.ru/feed/ → no items",
+    "https://gazeta.ru/rss → HTTP 404",
+    "https://gazeta.ru/rss.xml → HTTP 404",
+    "https://gazeta.ru/feed.xml → HTTP 404",
+    "https://gazeta.ru/atom.xml → HTTP 404",
+    "https://gazeta.ru/index.xml → HTTP 404",
+    "https://gazeta.ru/feeds/posts/default → HTTP 404",
+    "https://gazeta.ru/sitemap-news.xml → HTTP 404",
+    "https://gazeta.ru/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "iz-ru",
+   "host": "iz.ru",
+   "tried": [
+    "https://iz.ru/xml/rss/all.xml → HTTP 403",
+    "https://iz.ru → HTTP 403",
+    "https://iz.ru/feed/ → HTTP 403",
+    "https://iz.ru/rss → HTTP 403",
+    "https://iz.ru/rss.xml → HTTP 403",
+    "https://iz.ru/feed.xml → HTTP 403",
+    "https://iz.ru/atom.xml → HTTP 403",
+    "https://iz.ru/index.xml → HTTP 403",
+    "https://iz.ru/feeds/posts/default → HTTP 403",
+    "https://iz.ru/sitemap-news.xml → HTTP 403",
+    "https://iz.ru/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "euronews-com-ru",
+   "host": "euronews.com",
+   "tried": [
+    "https://ru.euronews.com/rss → HTTP 406",
+    "https://euronews.com/ru → HTTP 406",
+    "https://euronews.com/ru/feed/ → HTTP 406",
+    "https://euronews.com/ru/rss → HTTP 406",
+    "https://euronews.com/ru/rss.xml → HTTP 406",
+    "https://euronews.com/feed/ → HTTP 406",
+    "https://euronews.com/rss → ok"
+   ]
+  },
+  {
+   "id": "milliyet-com-tr",
+   "host": "milliyet.com.tr",
+   "tried": [
+    "https://www.milliyet.com.tr/rss/rssnew/gundemrss.xml → no items",
+    "https://milliyet.com.tr/feed/ → no items",
+    "https://milliyet.com.tr/rss → no items",
+    "https://milliyet.com.tr/rss.xml → HTTP 404",
+    "https://milliyet.com.tr/feed.xml → HTTP 404",
+    "https://milliyet.com.tr/atom.xml → HTTP 404",
+    "https://milliyet.com.tr/index.xml → HTTP 404",
+    "https://milliyet.com.tr/feeds/posts/default → HTTP 404",
+    "https://milliyet.com.tr/sitemap-news.xml → HTTP 404",
+    "https://milliyet.com.tr/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "bianet-org",
+   "host": "bianet.org",
+   "tried": [
+    "https://bianet.org/biamag.rss → HTTP 403",
+    "https://bianet.org → HTTP 403",
+    "https://bianet.org/feed/ → HTTP 403",
+    "https://bianet.org/rss → HTTP 403",
+    "https://bianet.org/rss.xml → HTTP 403",
+    "https://bianet.org/feed.xml → HTTP 403",
+    "https://bianet.org/atom.xml → HTTP 403",
+    "https://bianet.org/index.xml → HTTP 403",
+    "https://bianet.org/feeds/posts/default → HTTP 403",
+    "https://bianet.org/sitemap-news.xml → HTTP 403",
+    "https://bianet.org/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "euronews-com-tr",
+   "host": "euronews.com",
+   "tried": [
+    "https://tr.euronews.com/rss → HTTP 406",
+    "https://euronews.com/tr → HTTP 406",
+    "https://euronews.com/tr/feed/ → HTTP 406",
+    "https://euronews.com/tr/rss → HTTP 406",
+    "https://euronews.com/tr/rss.xml → HTTP 406",
+    "https://euronews.com/feed/ → HTTP 406",
+    "https://euronews.com/rss → ok"
+   ]
+  },
+  {
+   "id": "t24-com-tr",
+   "host": "t24.com.tr",
+   "tried": [
+    "https://t24.com.tr/rss → no items",
+    "https://t24.com.tr → HTTP 403",
+    "https://t24.com.tr/feed/ → no items",
+    "https://t24.com.tr/rss → no items",
+    "https://t24.com.tr/rss.xml → HTTP 404",
+    "https://t24.com.tr/feed.xml → HTTP 404",
+    "https://t24.com.tr/atom.xml → HTTP 404",
+    "https://t24.com.tr/index.xml → HTTP 404",
+    "https://t24.com.tr/feeds/posts/default → no items",
+    "https://t24.com.tr/sitemap-news.xml → HTTP 404",
+    "https://t24.com.tr/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "gazeteduvar-com-tr",
+   "host": "gazeteduvar.com.tr",
+   "tried": [
+    "https://gazeteduvar.com.tr → HTTP 403",
+    "https://gazeteduvar.com.tr/feed/ → HTTP 403",
+    "https://gazeteduvar.com.tr/rss → HTTP 403",
+    "https://gazeteduvar.com.tr/rss.xml → HTTP 403",
+    "https://gazeteduvar.com.tr/feed.xml → HTTP 403",
+    "https://gazeteduvar.com.tr/atom.xml → HTTP 403",
+    "https://gazeteduvar.com.tr/index.xml → HTTP 403",
+    "https://gazeteduvar.com.tr/feeds/posts/default → HTTP 403",
+    "https://gazeteduvar.com.tr/sitemap-news.xml → HTTP 403",
+    "https://gazeteduvar.com.tr/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "iha-com-tr",
+   "host": "iha.com.tr",
+   "tried": [
+    "https://www.iha.com.tr/rss → HTTP 403",
+    "https://iha.com.tr → HTTP 403",
+    "https://iha.com.tr/feed/ → HTTP 403",
+    "https://iha.com.tr/rss → HTTP 403",
+    "https://iha.com.tr/rss.xml → HTTP 403",
+    "https://iha.com.tr/feed.xml → HTTP 403",
+    "https://iha.com.tr/atom.xml → HTTP 403",
+    "https://iha.com.tr/index.xml → HTTP 403",
+    "https://iha.com.tr/feeds/posts/default → HTTP 403",
+    "https://iha.com.tr/sitemap-news.xml → HTTP 403",
+    "https://iha.com.tr/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "dogrula-org",
+   "host": "dogrula.org",
+   "tried": [
+    "https://dogrula.org/feed/ → no items",
+    "https://dogrula.org/rss → no items",
+    "https://dogrula.org/rss.xml → HTTP 404",
+    "https://dogrula.org/feed.xml → HTTP 404",
+    "https://dogrula.org/atom.xml → HTTP 404",
+    "https://dogrula.org/index.xml → HTTP 404",
+    "https://dogrula.org/feeds/posts/default → HTTP 404",
+    "https://dogrula.org/sitemap-news.xml → HTTP 404",
+    "https://dogrula.org/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "rudaw-net-sorani",
+   "host": "rudaw.net",
+   "tried": [
+    "https://www.rudaw.net/sorani/rss → no items",
+    "https://rudaw.net/sorani/feed/ → no items",
+    "https://rudaw.net/sorani/rss → no items",
+    "https://rudaw.net/sorani/rss.xml → no items",
+    "https://rudaw.net/feed/ → no items",
+    "https://rudaw.net/rss → no items",
+    "https://rudaw.net/rss.xml → HTTP 404",
+    "https://rudaw.net/feed.xml → HTTP 404",
+    "https://rudaw.net/atom.xml → HTTP 404",
+    "https://rudaw.net/index.xml → HTTP 404",
+    "https://rudaw.net/feeds/posts/default → no items",
+    "https://rudaw.net/sitemap-news.xml → HTTP 404",
+    "https://rudaw.net/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-211check-org",
+   "host": "211check.org",
+   "tried": [
+    "https://211check.org/feed/ → HTTP 404",
+    "https://211check.org/rss → HTTP 404",
+    "https://211check.org/rss.xml → HTTP 404",
+    "https://211check.org/feed.xml → HTTP 404",
+    "https://211check.org/atom.xml → HTTP 404",
+    "https://211check.org/index.xml → HTTP 404",
+    "https://211check.org/feeds/posts/default → HTTP 404",
+    "https://211check.org/sitemap-news.xml → HTTP 404",
+    "https://211check.org/news-sitemap.xml → no items"
+   ]
+  },
+  {
+   "id": "ifcn-news-abs-cbn-com-factcheck",
+   "host": "news.abs-cbn.com",
+   "tried": [
+    "https://news.abs-cbn.com/factcheck → HTTP 403",
+    "https://news.abs-cbn.com/factcheck/feed/ → HTTP 403",
+    "https://news.abs-cbn.com/factcheck/rss → HTTP 403",
+    "https://news.abs-cbn.com/factcheck/rss.xml → HTTP 403",
+    "https://news.abs-cbn.com/feed/ → HTTP 403",
+    "https://news.abs-cbn.com/rss → HTTP 403",
+    "https://news.abs-cbn.com/rss.xml → HTTP 403",
+    "https://news.abs-cbn.com/feed.xml → HTTP 403",
+    "https://news.abs-cbn.com/atom.xml → HTTP 403",
+    "https://news.abs-cbn.com/index.xml → HTTP 403",
+    "https://news.abs-cbn.com/feeds/posts/default → HTTP 403",
+    "https://news.abs-cbn.com/sitemap-news.xml → HTTP 403",
+    "https://news.abs-cbn.com/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "ifcn-ap-org",
+   "host": "ap.org",
+   "tried": [
+    "https://www.ap.org/feed/ → no items",
+    "https://www.ap.org/rss → no items",
+    "https://www.ap.org/rss.xml → HTTP 404",
+    "https://www.ap.org/feed.xml → HTTP 404",
+    "https://www.ap.org/atom.xml → HTTP 404",
+    "https://www.ap.org/index.xml → HTTP 404",
+    "https://www.ap.org/feeds/posts/default → HTTP 404",
+    "https://www.ap.org/sitemap-news.xml → HTTP 404",
+    "https://www.ap.org/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-annir-ly",
+   "host": "annir.ly",
+   "tried": [
+    "https://annir.ly/feed/ → HTTP 404",
+    "https://annir.ly/rss → HTTP 404",
+    "https://annir.ly/rss.xml → HTTP 404",
+    "https://annir.ly/feed.xml → HTTP 404",
+    "https://annir.ly/atom.xml → HTTP 404",
+    "https://annir.ly/index.xml → HTTP 404",
+    "https://annir.ly/feeds/posts/default → HTTP 404",
+    "https://annir.ly/sitemap-news.xml → HTTP 404",
+    "https://annir.ly/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-balobakicheck-com",
+   "host": "balobakicheck.com",
+   "tried": [
+    "https://www.balobakicheck.com/feed/ → ETIMEDOUT",
+    "https://www.balobakicheck.com/rss → ETIMEDOUT",
+    "https://www.balobakicheck.com/rss.xml → ETIMEDOUT",
+    "https://www.balobakicheck.com/feed.xml → ETIMEDOUT",
+    "https://www.balobakicheck.com/atom.xml → ETIMEDOUT",
+    "https://www.balobakicheck.com/index.xml → ETIMEDOUT",
+    "https://www.balobakicheck.com/feeds/posts/default → ETIMEDOUT",
+    "https://www.balobakicheck.com/sitemap-news.xml → ETIMEDOUT",
+    "https://www.balobakicheck.com/news-sitemap.xml → ETIMEDOUT"
+   ]
+  },
+  {
+   "id": "ifcn-br-de-nachrichten-faktenfuchs-faktencheck-qzsizl3",
+   "host": "br.de",
+   "tried": [
+    "https://www.br.de/nachrichten/faktenfuchs-faktencheck,QzSIzl3/feed/ → HTTP 404",
+    "https://www.br.de/nachrichten/faktenfuchs-faktencheck,QzSIzl3/rss → HTTP 404",
+    "https://www.br.de/nachrichten/faktenfuchs-faktencheck,QzSIzl3/rss.xml → HTTP 404",
+    "https://www.br.de/feed/ → HTTP 404",
+    "https://www.br.de/rss → HTTP 404",
+    "https://www.br.de/rss.xml → HTTP 404",
+    "https://www.br.de/feed.xml → HTTP 404",
+    "https://www.br.de/atom.xml → HTTP 404",
+    "https://www.br.de/index.xml → HTTP 404",
+    "https://www.br.de/feeds/posts/default → HTTP 404",
+    "https://www.br.de/sitemap-news.xml → HTTP 404",
+    "https://www.br.de/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-beamreports-com",
+   "host": "beamreports.com",
+   "tried": [
+    "https://www.beamreports.com/feed/ → HTTP 415",
+    "https://www.beamreports.com/rss → HTTP 415",
+    "https://www.beamreports.com/rss.xml → HTTP 415",
+    "https://www.beamreports.com/feed.xml → HTTP 415",
+    "https://www.beamreports.com/atom.xml → HTTP 415",
+    "https://www.beamreports.com/index.xml → HTTP 415",
+    "https://www.beamreports.com/feeds/posts/default → HTTP 415",
+    "https://www.beamreports.com/sitemap-news.xml → HTTP 415",
+    "https://www.beamreports.com/news-sitemap.xml → HTTP 415"
+   ]
+  },
+  {
+   "id": "ifcn-civilnet-am",
+   "host": "civilnet.am",
+   "tried": [
+    "https://www.civilnet.am → HTTP 403",
+    "https://www.civilnet.am/feed/ → HTTP 403",
+    "https://www.civilnet.am/rss → HTTP 404",
+    "https://www.civilnet.am/rss.xml → HTTP 404",
+    "https://www.civilnet.am/feed.xml → HTTP 404",
+    "https://www.civilnet.am/atom.xml → HTTP 404",
+    "https://www.civilnet.am/index.xml → HTTP 404",
+    "https://www.civilnet.am/feeds/posts/default → HTTP 404",
+    "https://www.civilnet.am/sitemap-news.xml → HTTP 404",
+    "https://www.civilnet.am/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-cotejo-info",
+   "host": "cotejo.info",
+   "tried": [
+    "http://cotejo.info/feed/ → no items",
+    "http://cotejo.info/rss → no items",
+    "http://cotejo.info/rss.xml → no items",
+    "http://cotejo.info/feed.xml → no items",
+    "http://cotejo.info/atom.xml → no items",
+    "http://cotejo.info/index.xml → no items",
+    "http://cotejo.info/feeds/posts/default → no items",
+    "http://cotejo.info/sitemap-news.xml → no items",
+    "http://cotejo.info/news-sitemap.xml → no items"
+   ]
+  },
+  {
+   "id": "ifcn-data-check-org",
+   "host": "data-check.org",
+   "tried": [
+    "https://www.data-check.org/feed/ → ETIMEDOUT",
+    "https://www.data-check.org/rss → ETIMEDOUT",
+    "https://www.data-check.org/rss.xml → ETIMEDOUT",
+    "https://www.data-check.org/feed.xml → ETIMEDOUT",
+    "https://www.data-check.org/atom.xml → ETIMEDOUT",
+    "https://www.data-check.org/index.xml → ETIMEDOUT",
+    "https://www.data-check.org/feeds/posts/default → ETIMEDOUT",
+    "https://www.data-check.org/sitemap-news.xml → ETIMEDOUT",
+    "https://www.data-check.org/news-sitemap.xml → ETIMEDOUT"
+   ]
+  },
+  {
+   "id": "ifcn-epl-delfi-ee-faktikontrollid",
+   "host": "epl.delfi.ee",
+   "tried": [
+    "https://epl.delfi.ee/faktikontrollid/feed/ → no items",
+    "https://epl.delfi.ee/faktikontrollid/rss → no items",
+    "https://epl.delfi.ee/faktikontrollid/rss.xml → no items",
+    "https://epl.delfi.ee/feed/ → no items",
+    "https://epl.delfi.ee/rss → no items",
+    "https://epl.delfi.ee/rss.xml → no items",
+    "https://epl.delfi.ee/feed.xml → no items",
+    "https://epl.delfi.ee/atom.xml → no items",
+    "https://epl.delfi.ee/index.xml → no items",
+    "https://epl.delfi.ee/feeds/posts/default → no items",
+    "https://epl.delfi.ee/sitemap-news.xml → no items",
+    "https://epl.delfi.ee/news-sitemap.xml → no items"
+   ]
+  },
+  {
+   "id": "ifcn-demagog-cz",
+   "host": "demagog.cz",
+   "tried": [
+    "http://demagog.cz/feed/ → HTTP 404",
+    "http://demagog.cz/rss → HTTP 404",
+    "http://demagog.cz/rss.xml → HTTP 404",
+    "http://demagog.cz/feed.xml → HTTP 404",
+    "http://demagog.cz/atom.xml → HTTP 404",
+    "http://demagog.cz/index.xml → HTTP 404",
+    "http://demagog.cz/feeds/posts/default → HTTP 404",
+    "http://demagog.cz/sitemap-news.xml → HTTP 404",
+    "http://demagog.cz/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-demagog-sk",
+   "host": "demagog.sk",
+   "tried": [
+    "https://demagog.sk/feed/ → no items",
+    "https://demagog.sk/rss → no items",
+    "https://demagog.sk/rss.xml → no items",
+    "https://demagog.sk/feed.xml → no items",
+    "https://demagog.sk/atom.xml → no items",
+    "https://demagog.sk/index.xml → no items",
+    "https://demagog.sk/feeds/posts/default → no items",
+    "https://demagog.sk/sitemap-news.xml → no items",
+    "https://demagog.sk/news-sitemap.xml → no items"
+   ]
+  },
+  {
+   "id": "ifcn-digiteye-in",
+   "host": "digiteye.in",
+   "tried": [
+    "https://digiteye.in/feed/ → The operation was aborted due to timeout",
+    "https://digiteye.in/rss → The operation was aborted due to timeout",
+    "https://digiteye.in/rss.xml → HTTP 429",
+    "https://digiteye.in/feed.xml → HTTP 429",
+    "https://digiteye.in/atom.xml → HTTP 429",
+    "https://digiteye.in/index.xml → HTTP 429",
+    "https://digiteye.in/feeds/posts/default → HTTP 429",
+    "https://digiteye.in/sitemap-news.xml → HTTP 429",
+    "https://digiteye.in/news-sitemap.xml → The operation was aborted due to timeout"
+   ]
+  },
+  {
+   "id": "ifcn-doblecheck-cr",
+   "host": "doblecheck.cr",
+   "tried": [
+    "https://doblecheck.cr/feed/ → no items",
+    "https://doblecheck.cr/rss → no items",
+    "https://doblecheck.cr/rss.xml → no items",
+    "https://doblecheck.cr/feed.xml → no items",
+    "https://doblecheck.cr/atom.xml → no items",
+    "https://doblecheck.cr/index.xml → no items",
+    "https://doblecheck.cr/feeds/posts/default → no items",
+    "https://doblecheck.cr/sitemap-news.xml → no items",
+    "https://doblecheck.cr/news-sitemap.xml → no items"
+   ]
+  },
+  {
+   "id": "ifcn-efectococuyo-com",
+   "host": "efectococuyo.com",
+   "tried": [
+    "https://www.efectococuyo.com → HTTP 403",
+    "https://www.efectococuyo.com/feed/ → HTTP 403",
+    "https://www.efectococuyo.com/rss → HTTP 403",
+    "https://www.efectococuyo.com/rss.xml → HTTP 403",
+    "https://www.efectococuyo.com/feed.xml → HTTP 403",
+    "https://www.efectococuyo.com/atom.xml → HTTP 403",
+    "https://www.efectococuyo.com/index.xml → HTTP 403",
+    "https://www.efectococuyo.com/feeds/posts/default → HTTP 403",
+    "https://www.efectococuyo.com/sitemap-news.xml → HTTP 403",
+    "https://www.efectococuyo.com/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "ifcn-univision-com-eldetector",
+   "host": "univision.com",
+   "tried": [
+    "https://www.univision.com/eldetector → HTTP 404",
+    "https://www.univision.com/eldetector/feed/ → HTTP 404",
+    "https://www.univision.com/eldetector/rss → HTTP 404",
+    "https://www.univision.com/eldetector/rss.xml → HTTP 404",
+    "https://www.univision.com/feed/ → no items",
+    "https://www.univision.com/rss → HTTP 404",
+    "https://www.univision.com/rss.xml → HTTP 404",
+    "https://www.univision.com/feed.xml → HTTP 404",
+    "https://www.univision.com/atom.xml → HTTP 404",
+    "https://www.univision.com/index.xml → HTTP 404",
+    "https://www.univision.com/feeds/posts/default → HTTP 404",
+    "https://www.univision.com/sitemap-news.xml → HTTP 404",
+    "https://www.univision.com/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-greenefact-sapo-pt",
+   "host": "greenefact.sapo.pt",
+   "tried": [
+    "https://greenefact.sapo.pt/feed/ → HTTP 415",
+    "https://greenefact.sapo.pt/rss → HTTP 415",
+    "https://greenefact.sapo.pt/rss.xml → HTTP 415",
+    "https://greenefact.sapo.pt/feed.xml → HTTP 415",
+    "https://greenefact.sapo.pt/atom.xml → HTTP 415",
+    "https://greenefact.sapo.pt/index.xml → HTTP 415",
+    "https://greenefact.sapo.pt/feeds/posts/default → HTTP 415",
+    "https://greenefact.sapo.pt/sitemap-news.xml → HTTP 415",
+    "https://greenefact.sapo.pt/news-sitemap.xml → HTTP 415"
+   ]
+  },
+  {
+   "id": "ifcn-factcheckcyprus-org",
+   "host": "factcheckcyprus.org",
+   "tried": [
+    "https://factcheckcyprus.org/feed/ → ETIMEDOUT",
+    "https://factcheckcyprus.org/rss → ETIMEDOUT",
+    "https://factcheckcyprus.org/rss.xml → ETIMEDOUT",
+    "https://factcheckcyprus.org/feed.xml → ETIMEDOUT",
+    "https://factcheckcyprus.org/atom.xml → ETIMEDOUT",
+    "https://factcheckcyprus.org/index.xml → ETIMEDOUT",
+    "https://factcheckcyprus.org/feeds/posts/default → ETIMEDOUT",
+    "https://factcheckcyprus.org/sitemap-news.xml → ETIMEDOUT",
+    "https://factcheckcyprus.org/news-sitemap.xml → ETIMEDOUT"
+   ]
+  },
+  {
+   "id": "ifcn-factcheckzw-org",
+   "host": "factcheckzw.org",
+   "tried": [
+    "https://factcheckzw.org/feed/ → HTTP 404",
+    "https://factcheckzw.org/rss → HTTP 404",
+    "https://factcheckzw.org/rss.xml → HTTP 404",
+    "https://factcheckzw.org/feed.xml → HTTP 404",
+    "https://factcheckzw.org/atom.xml → HTTP 404",
+    "https://factcheckzw.org/index.xml → HTTP 404",
+    "https://factcheckzw.org/feeds/posts/default → HTTP 404",
+    "https://factcheckzw.org/sitemap-news.xml → HTTP 404",
+    "https://factcheckzw.org/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-fip-am",
+   "host": "fip.am",
+   "tried": [
+    "https://www.fip.am → HTTP 403",
+    "https://www.fip.am/feed/ → HTTP 403",
+    "https://www.fip.am/rss → HTTP 403",
+    "https://www.fip.am/rss.xml → HTTP 403",
+    "https://www.fip.am/feed.xml → HTTP 403",
+    "https://www.fip.am/atom.xml → HTTP 403",
+    "https://www.fip.am/index.xml → HTTP 403",
+    "https://www.fip.am/feeds/posts/default → HTTP 403",
+    "https://www.fip.am/sitemap-news.xml → HTTP 403",
+    "https://www.fip.am/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "ifcn-factcheck-ge",
+   "host": "factcheck.ge",
+   "tried": [
+    "http://factcheck.ge/feed/ → HTTP 404",
+    "http://factcheck.ge/rss → HTTP 404",
+    "http://factcheck.ge/rss.xml → HTTP 404",
+    "http://factcheck.ge/feed.xml → HTTP 404",
+    "http://factcheck.ge/atom.xml → HTTP 404",
+    "http://factcheck.ge/index.xml → HTTP 404",
+    "http://factcheck.ge/feeds/posts/default → HTTP 404",
+    "http://factcheck.ge/sitemap-news.xml → HTTP 404",
+    "http://factcheck.ge/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-factcheckni-org",
+   "host": "factcheckni.org",
+   "tried": [
+    "http://factcheckni.org/feed/ → HTTP 415",
+    "http://factcheckni.org/rss → HTTP 415",
+    "http://factcheckni.org/rss.xml → HTTP 415",
+    "http://factcheckni.org/feed.xml → HTTP 415",
+    "http://factcheckni.org/atom.xml → HTTP 415",
+    "http://factcheckni.org/index.xml → HTTP 415",
+    "http://factcheckni.org/feeds/posts/default → HTTP 415",
+    "http://factcheckni.org/sitemap-news.xml → HTTP 415",
+    "http://factcheckni.org/news-sitemap.xml → HTTP 415"
+   ]
+  },
+  {
+   "id": "ifcn-factchecker-in",
+   "host": "factchecker.in",
+   "tried": [
+    "http://factchecker.in/ → HTTP 403",
+    "http://factchecker.in/feed/ → HTTP 403",
+    "http://factchecker.in/rss → HTTP 403",
+    "http://factchecker.in/rss.xml → HTTP 403",
+    "http://factchecker.in/feed.xml → HTTP 403",
+    "http://factchecker.in/atom.xml → HTTP 403",
+    "http://factchecker.in/index.xml → HTTP 403",
+    "http://factchecker.in/feeds/posts/default → HTTP 403",
+    "http://factchecker.in/sitemap-news.xml → HTTP 403",
+    "http://factchecker.in/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "ifcn-ghanafact-com",
+   "host": "ghanafact.com",
+   "tried": [
+    "https://ghanafact.com/feed/ → HTTP 415",
+    "https://ghanafact.com/rss → HTTP 415",
+    "https://ghanafact.com/rss.xml → HTTP 415",
+    "https://ghanafact.com/feed.xml → HTTP 415",
+    "https://ghanafact.com/atom.xml → HTTP 415",
+    "https://ghanafact.com/index.xml → HTTP 415",
+    "https://ghanafact.com/feeds/posts/default → HTTP 415",
+    "https://ghanafact.com/sitemap-news.xml → HTTP 415",
+    "https://ghanafact.com/news-sitemap.xml → HTTP 415"
+   ]
+  },
+  {
+   "id": "ifcn-fact-watch-org-web",
+   "host": "fact-watch.org",
+   "tried": [
+    "https://www.fact-watch.org/web/feed/ → UND_ERR_CONNECT_TIMEOUT",
+    "https://www.fact-watch.org/web/rss → UND_ERR_CONNECT_TIMEOUT",
+    "https://www.fact-watch.org/web/rss.xml → UND_ERR_CONNECT_TIMEOUT",
+    "https://www.fact-watch.org/feed/ → UND_ERR_CONNECT_TIMEOUT",
+    "https://www.fact-watch.org/rss → UND_ERR_CONNECT_TIMEOUT",
+    "https://www.fact-watch.org/rss.xml → UND_ERR_CONNECT_TIMEOUT",
+    "https://www.fact-watch.org/feed.xml → UND_ERR_CONNECT_TIMEOUT",
+    "https://www.fact-watch.org/atom.xml → UND_ERR_CONNECT_TIMEOUT",
+    "https://www.fact-watch.org/index.xml → UND_ERR_CONNECT_TIMEOUT",
+    "https://www.fact-watch.org/feeds/posts/default → UND_ERR_CONNECT_TIMEOUT",
+    "https://www.fact-watch.org/sitemap-news.xml → UND_ERR_CONNECT_TIMEOUT",
+    "https://www.fact-watch.org/news-sitemap.xml → UND_ERR_CONNECT_TIMEOUT"
+   ]
+  },
+  {
+   "id": "ifcn-factcheck-bg",
+   "host": "factcheck.bg",
+   "tried": [
+    "https://factcheck.bg/feed/ → no items",
+    "https://factcheck.bg/rss → no items",
+    "https://factcheck.bg/rss.xml → no items",
+    "https://factcheck.bg/feed.xml → no items",
+    "https://factcheck.bg/atom.xml → no items",
+    "https://factcheck.bg/index.xml → no items",
+    "https://factcheck.bg/feeds/posts/default → no items",
+    "https://factcheck.bg/sitemap-news.xml → no items",
+    "https://factcheck.bg/news-sitemap.xml → no items"
+   ]
+  },
+  {
+   "id": "ifcn-factcheck-kz",
+   "host": "factcheck.kz",
+   "tried": [
+    "http://factcheck.kz/feed/ → HTTP 404",
+    "http://factcheck.kz/rss → HTTP 404",
+    "http://factcheck.kz/rss.xml → HTTP 404",
+    "http://factcheck.kz/feed.xml → HTTP 404",
+    "http://factcheck.kz/atom.xml → HTTP 404",
+    "http://factcheck.kz/index.xml → HTTP 404",
+    "http://factcheck.kz/feeds/posts/default → HTTP 404",
+    "http://factcheck.kz/sitemap-news.xml → HTTP 404",
+    "http://factcheck.kz/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-factico-org",
+   "host": "factico.org",
+   "tried": [
+    "https://factico.org/feed/ → ETIMEDOUT",
+    "https://factico.org/rss → ETIMEDOUT",
+    "https://factico.org/rss.xml → ETIMEDOUT",
+    "https://factico.org/feed.xml → ETIMEDOUT",
+    "https://factico.org/atom.xml → ETIMEDOUT",
+    "https://factico.org/index.xml → ETIMEDOUT",
+    "https://factico.org/feeds/posts/default → ETIMEDOUT",
+    "https://factico.org/sitemap-news.xml → ETIMEDOUT",
+    "https://factico.org/news-sitemap.xml → ETIMEDOUT"
+   ]
+  },
+  {
+   "id": "ifcn-faktyoxla-info",
+   "host": "faktyoxla.info",
+   "tried": [
+    "https://www.faktyoxla.info/feed/ → HTTP 404",
+    "https://www.faktyoxla.info/rss → HTTP 404",
+    "https://www.faktyoxla.info/rss.xml → HTTP 404",
+    "https://www.faktyoxla.info/feed.xml → HTTP 404",
+    "https://www.faktyoxla.info/atom.xml → HTTP 404",
+    "https://www.faktyoxla.info/index.xml → HTTP 404",
+    "https://www.faktyoxla.info/feeds/posts/default → HTTP 404",
+    "https://www.faktyoxla.info/sitemap-news.xml → HTTP 404",
+    "https://www.faktyoxla.info/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-faktisk-no",
+   "host": "faktisk.no",
+   "tried": [
+    "https://www.faktisk.no/feed/ → no items",
+    "https://www.faktisk.no/rss → no items",
+    "https://www.faktisk.no/rss.xml → no items",
+    "https://www.faktisk.no/feed.xml → no items",
+    "https://www.faktisk.no/atom.xml → HTTP 404",
+    "https://www.faktisk.no/index.xml → HTTP 404",
+    "https://www.faktisk.no/feeds/posts/default → no items",
+    "https://www.faktisk.no/sitemap-news.xml → no items",
+    "https://www.faktisk.no/news-sitemap.xml → no items"
+   ]
+  },
+  {
+   "id": "ifcn-theferret-scot-category-fact-check",
+   "host": "theferret.scot",
+   "tried": [
+    "https://theferret.scot/category/fact-check/ → HTTP 404",
+    "https://theferret.scot/category/fact-check/feed/ → HTTP 404",
+    "https://theferret.scot/category/fact-check/rss → HTTP 404",
+    "https://theferret.scot/category/fact-check/rss.xml → HTTP 404",
+    "https://theferret.scot/feed/ → HTTP 404",
+    "https://theferret.scot/rss → HTTP 404",
+    "https://theferret.scot/rss.xml → HTTP 404",
+    "https://theferret.scot/feed.xml → HTTP 404",
+    "https://theferret.scot/atom.xml → HTTP 404",
+    "https://theferret.scot/index.xml → HTTP 404",
+    "https://theferret.scot/feeds/posts/default → HTTP 404",
+    "https://theferret.scot/sitemap-news.xml → HTTP 404",
+    "https://theferret.scot/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-factual-ro",
+   "host": "factual.ro",
+   "tried": [
+    "https://www.factual.ro/ → HTTP 403",
+    "https://www.factual.ro/feed/ → HTTP 403",
+    "https://www.factual.ro/rss → HTTP 403",
+    "https://www.factual.ro/rss.xml → HTTP 403",
+    "https://www.factual.ro/feed.xml → HTTP 403",
+    "https://www.factual.ro/atom.xml → HTTP 403",
+    "https://www.factual.ro/index.xml → HTTP 403",
+    "https://www.factual.ro/feeds/posts/default → HTTP 403",
+    "https://www.factual.ro/sitemap-news.xml → HTTP 403",
+    "https://www.factual.ro/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "ifcn-indiatoday-in-fact-check",
+   "host": "indiatoday.in",
+   "tried": [
+    "https://www.indiatoday.in/fact-check/feed/ → HTTP 404",
+    "https://www.indiatoday.in/fact-check/rss → HTTP 404",
+    "https://www.indiatoday.in/fact-check/rss.xml → HTTP 404",
+    "https://www.indiatoday.in/feed/ → no items",
+    "https://www.indiatoday.in/rss → no items",
+    "https://www.indiatoday.in/rss.xml → no items",
+    "https://www.indiatoday.in/feed.xml → no items",
+    "https://www.indiatoday.in/atom.xml → HTTP 404",
+    "https://www.indiatoday.in/index.xml → HTTP 404",
+    "https://www.indiatoday.in/feeds/posts/default → HTTP 404",
+    "https://www.indiatoday.in/sitemap-news.xml → HTTP 404",
+    "https://www.indiatoday.in/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-news-jtbc-co-kr-factcheck",
+   "host": "news.jtbc.co.kr",
+   "tried": [
+    "http://news.jtbc.co.kr/factcheck/feed/ → HTTP 404",
+    "http://news.jtbc.co.kr/factcheck/rss → HTTP 404",
+    "http://news.jtbc.co.kr/factcheck/rss.xml → HTTP 404",
+    "http://news.jtbc.co.kr/feed/ → HTTP 404",
+    "http://news.jtbc.co.kr/rss → no items",
+    "http://news.jtbc.co.kr/rss.xml → HTTP 404",
+    "http://news.jtbc.co.kr/feed.xml → HTTP 404",
+    "http://news.jtbc.co.kr/atom.xml → HTTP 404",
+    "http://news.jtbc.co.kr/index.xml → HTTP 404",
+    "http://news.jtbc.co.kr/feeds/posts/default → HTTP 404",
+    "http://news.jtbc.co.kr/sitemap-news.xml → HTTP 404",
+    "http://news.jtbc.co.kr/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-kallkritikbyran-se",
+   "host": "kallkritikbyran.se",
+   "tried": [
+    "https://kallkritikbyran.se/feed/ → HTTP 415",
+    "https://kallkritikbyran.se/rss → HTTP 415",
+    "https://kallkritikbyran.se/rss.xml → HTTP 415",
+    "https://kallkritikbyran.se/feed.xml → HTTP 415",
+    "https://kallkritikbyran.se/atom.xml → HTTP 415",
+    "https://kallkritikbyran.se/index.xml → HTTP 415",
+    "https://kallkritikbyran.se/feeds/posts/default → HTTP 415",
+    "https://kallkritikbyran.se/sitemap-news.xml → HTTP 415",
+    "https://kallkritikbyran.se/news-sitemap.xml → HTTP 415"
+   ]
+  },
+  {
+   "id": "ifcn-lrt-lt",
+   "host": "lrt.lt",
+   "tried": [
+    "https://www.lrt.lt → HTTP 403",
+    "https://www.lrt.lt/feed/ → HTTP 403",
+    "https://www.lrt.lt/rss → HTTP 403",
+    "https://www.lrt.lt/rss.xml → HTTP 403",
+    "https://www.lrt.lt/feed.xml → HTTP 403",
+    "https://www.lrt.lt/atom.xml → HTTP 403",
+    "https://www.lrt.lt/index.xml → HTTP 403",
+    "https://www.lrt.lt/feeds/posts/default → HTTP 403",
+    "https://www.lrt.lt/sitemap-news.xml → HTTP 403",
+    "https://www.lrt.lt/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "ifcn-localvoicesliberia-com",
+   "host": "localvoicesliberia.com",
+   "tried": [
+    "https://localvoicesliberia.com/feed/ → ECONNREFUSED",
+    "https://localvoicesliberia.com/rss → ECONNREFUSED",
+    "https://localvoicesliberia.com/rss.xml → ECONNREFUSED",
+    "https://localvoicesliberia.com/feed.xml → ECONNREFUSED",
+    "https://localvoicesliberia.com/atom.xml → ECONNREFUSED",
+    "https://localvoicesliberia.com/index.xml → ECONNREFUSED",
+    "https://localvoicesliberia.com/feeds/posts/default → ECONNREFUSED",
+    "https://localvoicesliberia.com/sitemap-news.xml → ECONNREFUSED",
+    "https://localvoicesliberia.com/news-sitemap.xml → ECONNREFUSED"
+   ]
+  },
+  {
+   "id": "ifcn-maharat-news-com",
+   "host": "maharat-news.com",
+   "tried": [
+    "http://maharat-news.com/feed/ → HTTP 404",
+    "http://maharat-news.com/rss → HTTP 404",
+    "http://maharat-news.com/rss.xml → HTTP 404",
+    "http://maharat-news.com/feed.xml → HTTP 404",
+    "http://maharat-news.com/atom.xml → HTTP 404",
+    "http://maharat-news.com/index.xml → HTTP 404",
+    "http://maharat-news.com/feeds/posts/default → HTTP 404",
+    "http://maharat-news.com/sitemap-news.xml → HTTP 404",
+    "http://maharat-news.com/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-malaespinacheck-cl",
+   "host": "malaespinacheck.cl",
+   "tried": [
+    "http://www.malaespinacheck.cl → HTTP 403",
+    "http://www.malaespinacheck.cl/feed/ → HTTP 415",
+    "http://www.malaespinacheck.cl/rss → HTTP 403",
+    "http://www.malaespinacheck.cl/rss.xml → HTTP 415",
+    "http://www.malaespinacheck.cl/feed.xml → HTTP 415",
+    "http://www.malaespinacheck.cl/atom.xml → HTTP 415",
+    "http://www.malaespinacheck.cl/index.xml → HTTP 415",
+    "http://www.malaespinacheck.cl/feeds/posts/default → HTTP 415",
+    "http://www.malaespinacheck.cl/sitemap-news.xml → HTTP 415",
+    "http://www.malaespinacheck.cl/news-sitemap.xml → HTTP 415"
+   ]
+  },
+  {
+   "id": "ifcn-manoramaonline-com",
+   "host": "manoramaonline.com",
+   "tried": [
+    "https://www.manoramaonline.com/feed/ → HTTP 404",
+    "https://www.manoramaonline.com/rss → HTTP 404",
+    "https://www.manoramaonline.com/rss.xml → HTTP 404",
+    "https://www.manoramaonline.com/feed.xml → HTTP 404",
+    "https://www.manoramaonline.com/atom.xml → HTTP 404",
+    "https://www.manoramaonline.com/index.xml → HTTP 404",
+    "https://www.manoramaonline.com/feeds/posts/default → HTTP 404",
+    "https://www.manoramaonline.com/sitemap-news.xml → HTTP 404",
+    "https://www.manoramaonline.com/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-fact-checkghana-com-2",
+   "host": "fact-checkghana.com",
+   "tried": [
+    "https://www.fact-checkghana.com/feed/ → ok"
+   ]
+  },
+  {
+   "id": "ifcn-medicaldialogues-in",
+   "host": "medicaldialogues.in",
+   "tried": [
+    "https://medicaldialogues.in/google_feeds.xml → HTTP 403",
+    "https://medicaldialogues.in/feed/ → HTTP 403",
+    "https://medicaldialogues.in/rss → HTTP 403",
+    "https://medicaldialogues.in/rss.xml → HTTP 403",
+    "https://medicaldialogues.in/feed.xml → HTTP 403",
+    "https://medicaldialogues.in/atom.xml → HTTP 403",
+    "https://medicaldialogues.in/index.xml → HTTP 403",
+    "https://medicaldialogues.in/feeds/posts/default → HTTP 403",
+    "https://medicaldialogues.in/sitemap-news.xml → HTTP 403",
+    "https://medicaldialogues.in/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "ifcn-mindanews-com",
+   "host": "mindanews.com",
+   "tried": [
+    "https://www.mindanews.com/feed/ → HTTP 415",
+    "https://www.mindanews.com/rss → HTTP 415",
+    "https://www.mindanews.com/rss.xml → HTTP 415",
+    "https://www.mindanews.com/feed.xml → HTTP 415",
+    "https://www.mindanews.com/atom.xml → HTTP 415",
+    "https://www.mindanews.com/index.xml → HTTP 415",
+    "https://www.mindanews.com/feeds/posts/default → HTTP 415",
+    "https://www.mindanews.com/sitemap-news.xml → HTTP 415",
+    "https://www.mindanews.com/news-sitemap.xml → HTTP 415"
+   ]
+  },
+  {
+   "id": "ifcn-realornotmm-info",
+   "host": "realornotmm.info",
+   "tried": [
+    "http://www.realornotmm.info/feed/ → ENOTFOUND",
+    "http://www.realornotmm.info/rss → ENOTFOUND",
+    "http://www.realornotmm.info/rss.xml → ENOTFOUND",
+    "http://www.realornotmm.info/feed.xml → ENOTFOUND",
+    "http://www.realornotmm.info/atom.xml → ENOTFOUND",
+    "http://www.realornotmm.info/index.xml → ENOTFOUND",
+    "http://www.realornotmm.info/feeds/posts/default → ENOTFOUND",
+    "http://www.realornotmm.info/sitemap-news.xml → ENOTFOUND",
+    "http://www.realornotmm.info/news-sitemap.xml → ENOTFOUND"
+   ]
+  },
+  {
+   "id": "ifcn-mythdetector-com",
+   "host": "mythdetector.com",
+   "tried": [
+    "https://mythdetector.com/feed/ → HTTP 415",
+    "https://mythdetector.com/rss → HTTP 415",
+    "https://mythdetector.com/rss.xml → HTTP 415",
+    "https://mythdetector.com/feed.xml → HTTP 415",
+    "https://mythdetector.com/atom.xml → HTTP 415",
+    "https://mythdetector.com/index.xml → HTTP 415",
+    "https://mythdetector.com/feeds/posts/default → HTTP 415",
+    "https://mythdetector.com/sitemap-news.xml → HTTP 415",
+    "https://mythdetector.com/news-sitemap.xml → HTTP 415"
+   ]
+  },
+  {
+   "id": "ifcn-mfcc-mn",
+   "host": "mfcc.mn",
+   "tried": [
+    "http://www.mfcc.mn/feed/ → HTTP 415",
+    "http://www.mfcc.mn/rss → HTTP 415",
+    "http://www.mfcc.mn/rss.xml → HTTP 415",
+    "http://www.mfcc.mn/feed.xml → HTTP 415",
+    "http://www.mfcc.mn/atom.xml → HTTP 415",
+    "http://www.mfcc.mn/index.xml → HTTP 415",
+    "http://www.mfcc.mn/feeds/posts/default → HTTP 415",
+    "http://www.mfcc.mn/sitemap-news.xml → HTTP 415",
+    "http://www.mfcc.mn/news-sitemap.xml → HTTP 415"
+   ]
+  },
+  {
+   "id": "ifcn-newsmobile-in",
+   "host": "newsmobile.in",
+   "tried": [
+    "http://www.newsmobile.in/ → HTTP 403",
+    "http://www.newsmobile.in/feed/ → HTTP 403",
+    "http://www.newsmobile.in/rss → HTTP 403",
+    "http://www.newsmobile.in/rss.xml → HTTP 403",
+    "http://www.newsmobile.in/feed.xml → HTTP 403",
+    "http://www.newsmobile.in/atom.xml → HTTP 403",
+    "http://www.newsmobile.in/index.xml → HTTP 403",
+    "http://www.newsmobile.in/feeds/posts/default → HTTP 403",
+    "http://www.newsmobile.in/sitemap-news.xml → HTTP 403",
+    "http://www.newsmobile.in/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "ifcn-newstof-com",
+   "host": "newstof.com",
+   "tried": [
+    "http://www.newstof.com/feed/ → HTTP 404",
+    "http://www.newstof.com/rss → HTTP 404",
+    "http://www.newstof.com/rss.xml → HTTP 404",
+    "http://www.newstof.com/feed.xml → HTTP 404",
+    "http://www.newstof.com/atom.xml → HTTP 404",
+    "http://www.newstof.com/index.xml → HTTP 404",
+    "http://www.newstof.com/feeds/posts/default → HTTP 404",
+    "http://www.newstof.com/sitemap-news.xml → HTTP 404",
+    "http://www.newstof.com/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-newsmeter-in",
+   "host": "newsmeter.in",
+   "tried": [
+    "https://newsmeter.in → HTTP 403",
+    "https://newsmeter.in/feed/ → HTTP 403",
+    "https://newsmeter.in/rss → HTTP 403",
+    "https://newsmeter.in/rss.xml → HTTP 403",
+    "https://newsmeter.in/feed.xml → HTTP 403",
+    "https://newsmeter.in/atom.xml → HTTP 403",
+    "https://newsmeter.in/index.xml → HTTP 403",
+    "https://newsmeter.in/feeds/posts/default → HTTP 403",
+    "https://newsmeter.in/sitemap-news.xml → HTTP 403",
+    "https://newsmeter.in/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "ifcn-ostro-si-si-o-projektu-razkrinkavanje",
+   "host": "ostro.si",
+   "tried": [
+    "https://www.ostro.si/si/o-projektu-razkrinkavanje/feed/ → HTTP 415",
+    "https://www.ostro.si/si/o-projektu-razkrinkavanje/rss → HTTP 415",
+    "https://www.ostro.si/si/o-projektu-razkrinkavanje/rss.xml → HTTP 415",
+    "https://www.ostro.si/feed/ → HTTP 415",
+    "https://www.ostro.si/rss → HTTP 415",
+    "https://www.ostro.si/rss.xml → HTTP 415",
+    "https://www.ostro.si/feed.xml → HTTP 415",
+    "https://www.ostro.si/atom.xml → HTTP 415",
+    "https://www.ostro.si/index.xml → HTTP 415",
+    "https://www.ostro.si/feeds/posts/default → HTTP 415",
+    "https://www.ostro.si/sitemap-news.xml → HTTP 415",
+    "https://www.ostro.si/news-sitemap.xml → HTTP 415"
+   ]
+  },
+  {
+   "id": "ifcn-pa-media",
+   "host": "pa.media",
+   "tried": [
+    "https://pressassociation.com/feed.xml → ok"
+   ]
+  },
+  {
+   "id": "ifcn-kompas-com",
+   "host": "kompas.com",
+   "tried": [
+    "http://www.kompas.com/feed/ → HTTP 404",
+    "http://www.kompas.com/rss → HTTP 404",
+    "http://www.kompas.com/rss.xml → HTTP 404",
+    "http://www.kompas.com/feed.xml → HTTP 404",
+    "http://www.kompas.com/atom.xml → HTTP 404",
+    "http://www.kompas.com/index.xml → HTTP 404",
+    "http://www.kompas.com/feeds/posts/default → HTTP 404",
+    "http://www.kompas.com/sitemap-news.xml → HTTP 404",
+    "http://www.kompas.com/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-publico-pt",
+   "host": "publico.pt",
+   "tried": [
+    "https://www.publico.pt/feed/ → no items",
+    "https://www.publico.pt/rss → no items",
+    "https://www.publico.pt/rss.xml → no items",
+    "https://www.publico.pt/feed.xml → no items",
+    "https://www.publico.pt/atom.xml → no items",
+    "https://www.publico.pt/index.xml → no items",
+    "https://www.publico.pt/feeds/posts/default → HTTP 404",
+    "https://www.publico.pt/sitemap-news.xml → no items",
+    "https://www.publico.pt/news-sitemap.xml → no items"
+   ]
+  },
+  {
+   "id": "ifcn-pigafirimbi-africauncensored-net",
+   "host": "pigafirimbi.africauncensored.net",
+   "tried": [
+    "https://pigafirimbi.africauncensored.net/feed/ → ENOTFOUND",
+    "https://pigafirimbi.africauncensored.net/rss → ENOTFOUND",
+    "https://pigafirimbi.africauncensored.net/rss.xml → ENOTFOUND",
+    "https://pigafirimbi.africauncensored.net/feed.xml → ENOTFOUND",
+    "https://pigafirimbi.africauncensored.net/atom.xml → ENOTFOUND",
+    "https://pigafirimbi.africauncensored.net/index.xml → ENOTFOUND",
+    "https://pigafirimbi.africauncensored.net/feeds/posts/default → ENOTFOUND",
+    "https://pigafirimbi.africauncensored.net/sitemap-news.xml → ENOTFOUND",
+    "https://pigafirimbi.africauncensored.net/news-sitemap.xml → ENOTFOUND"
+   ]
+  },
+  {
+   "id": "ifcn-pravda-org-pl",
+   "host": "pravda.org.pl",
+   "tried": [
+    "https://www.pravda.org.pl/feed/ → DEPTH_ZERO_SELF_SIGNED_CERT",
+    "https://www.pravda.org.pl/rss → DEPTH_ZERO_SELF_SIGNED_CERT",
+    "https://www.pravda.org.pl/rss.xml → DEPTH_ZERO_SELF_SIGNED_CERT",
+    "https://www.pravda.org.pl/feed.xml → DEPTH_ZERO_SELF_SIGNED_CERT",
+    "https://www.pravda.org.pl/atom.xml → DEPTH_ZERO_SELF_SIGNED_CERT",
+    "https://www.pravda.org.pl/index.xml → DEPTH_ZERO_SELF_SIGNED_CERT",
+    "https://www.pravda.org.pl/feeds/posts/default → DEPTH_ZERO_SELF_SIGNED_CERT",
+    "https://www.pravda.org.pl/sitemap-news.xml → DEPTH_ZERO_SELF_SIGNED_CERT",
+    "https://www.pravda.org.pl/news-sitemap.xml → DEPTH_ZERO_SELF_SIGNED_CERT"
+   ]
+  },
+  {
+   "id": "ifcn-ptinews-com-factcheck-factcheck-aspx",
+   "host": "ptinews.com",
+   "tried": [
+    "https://www.ptinews.com/factcheck/factcheck.aspx/feed/ → no items",
+    "https://www.ptinews.com/factcheck/factcheck.aspx/rss → no items",
+    "https://www.ptinews.com/factcheck/factcheck.aspx/rss.xml → no items",
+    "https://www.ptinews.com/feed/ → no items",
+    "https://www.ptinews.com/rss → no items",
+    "https://www.ptinews.com/rss.xml → no items",
+    "https://www.ptinews.com/feed.xml → no items",
+    "https://www.ptinews.com/atom.xml → no items",
+    "https://www.ptinews.com/index.xml → no items",
+    "https://www.ptinews.com/feeds/posts/default → no items",
+    "https://www.ptinews.com/sitemap-news.xml → no items",
+    "https://www.ptinews.com/news-sitemap.xml → no items"
+   ]
+  },
+  {
+   "id": "ifcn-pressone-ph",
+   "host": "pressone.ph",
+   "tried": [
+    "https://pressone.ph/feed/ → HTTP 415",
+    "https://pressone.ph/rss → HTTP 415",
+    "https://pressone.ph/rss.xml → HTTP 415",
+    "https://pressone.ph/feed.xml → HTTP 415",
+    "https://pressone.ph/atom.xml → HTTP 415",
+    "https://pressone.ph/index.xml → HTTP 415",
+    "https://pressone.ph/feeds/posts/default → HTTP 415",
+    "https://pressone.ph/sitemap-news.xml → HTTP 415",
+    "https://pressone.ph/news-sitemap.xml → HTTP 415"
+   ]
+  },
+  {
+   "id": "ifcn-probe-ph",
+   "host": "probe.ph",
+   "tried": [
+    "https://probe.ph/feed/ → HTTP 404",
+    "https://probe.ph/rss → HTTP 404",
+    "https://probe.ph/rss.xml → HTTP 404",
+    "https://probe.ph/feed.xml → HTTP 404",
+    "https://probe.ph/atom.xml → HTTP 404",
+    "https://probe.ph/index.xml → HTTP 404",
+    "https://probe.ph/feeds/posts/default → HTTP 404",
+    "https://probe.ph/sitemap-news.xml → HTTP 404",
+    "https://probe.ph/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-raskrinkavanje-ba",
+   "host": "raskrinkavanje.ba",
+   "tried": [
+    "http://raskrinkavanje.ba → HTTP 403",
+    "http://raskrinkavanje.ba/feed/ → HTTP 404",
+    "http://raskrinkavanje.ba/rss → HTTP 404",
+    "http://raskrinkavanje.ba/rss.xml → HTTP 404",
+    "http://raskrinkavanje.ba/feed.xml → HTTP 404",
+    "http://raskrinkavanje.ba/atom.xml → HTTP 404",
+    "http://raskrinkavanje.ba/index.xml → HTTP 404",
+    "http://raskrinkavanje.ba/feeds/posts/default → HTTP 404",
+    "http://raskrinkavanje.ba/sitemap-news.xml → HTTP 404",
+    "http://raskrinkavanje.ba/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-reutersagency-com-en",
+   "host": "reutersagency.com",
+   "tried": [
+    "https://www.reutersagency.com/en/feed/ → HTTP 404",
+    "https://www.reutersagency.com/en/rss → HTTP 404",
+    "https://www.reutersagency.com/en/rss.xml → HTTP 404",
+    "https://www.reutersagency.com/feed/ → HTTP 404",
+    "https://www.reutersagency.com/rss → HTTP 404",
+    "https://www.reutersagency.com/rss.xml → HTTP 404",
+    "https://www.reutersagency.com/feed.xml → HTTP 404",
+    "https://www.reutersagency.com/atom.xml → HTTP 404",
+    "https://www.reutersagency.com/index.xml → HTTP 404",
+    "https://www.reutersagency.com/feeds/posts/default → HTTP 404",
+    "https://www.reutersagency.com/sitemap-news.xml → HTTP 404",
+    "https://www.reutersagency.com/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-rumorscanner-com",
+   "host": "rumorscanner.com",
+   "tried": [
+    "https://www.rumorscanner.com → HTTP 403",
+    "https://www.rumorscanner.com/feed/ → HTTP 403",
+    "https://www.rumorscanner.com/rss → HTTP 403",
+    "https://www.rumorscanner.com/rss.xml → HTTP 403",
+    "https://www.rumorscanner.com/feed.xml → HTTP 403",
+    "https://www.rumorscanner.com/atom.xml → HTTP 403",
+    "https://www.rumorscanner.com/index.xml → HTTP 403",
+    "https://www.rumorscanner.com/feeds/posts/default → HTTP 403",
+    "https://www.rumorscanner.com/sitemap-news.xml → HTTP 403",
+    "https://www.rumorscanner.com/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "ifcn-sawablb-com",
+   "host": "sawablb.com",
+   "tried": [
+    "https://www.sawablb.com/feed/ → ETIMEDOUT",
+    "https://www.sawablb.com/rss → ETIMEDOUT",
+    "https://www.sawablb.com/rss.xml → ETIMEDOUT",
+    "https://www.sawablb.com/feed.xml → ETIMEDOUT",
+    "https://www.sawablb.com/atom.xml → ETIMEDOUT",
+    "https://www.sawablb.com/index.xml → ETIMEDOUT",
+    "https://www.sawablb.com/feeds/posts/default → ETIMEDOUT",
+    "https://www.sawablb.com/sitemap-news.xml → ETIMEDOUT",
+    "https://www.sawablb.com/news-sitemap.xml → ETIMEDOUT"
+   ]
+  },
+  {
+   "id": "ifcn-southasiacheck-org",
+   "host": "southasiacheck.org",
+   "tried": [
+    "http://www.southasiacheck.org/feed/ → HTTP 404",
+    "http://www.southasiacheck.org/rss → HTTP 404",
+    "http://www.southasiacheck.org/rss.xml → HTTP 404",
+    "http://www.southasiacheck.org/feed.xml → HTTP 404",
+    "http://www.southasiacheck.org/atom.xml → HTTP 404",
+    "http://www.southasiacheck.org/index.xml → HTTP 404",
+    "http://www.southasiacheck.org/feeds/posts/default → HTTP 404",
+    "http://www.southasiacheck.org/sitemap-news.xml → HTTP 404",
+    "http://www.southasiacheck.org/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-stopfals-md",
+   "host": "stopfals.md",
+   "tried": [
+    "https://stopfals.md/feed/ → no items",
+    "https://stopfals.md/rss → no items",
+    "https://stopfals.md/rss.xml → no items",
+    "https://stopfals.md/feed.xml → no items",
+    "https://stopfals.md/atom.xml → no items",
+    "https://stopfals.md/index.xml → no items",
+    "https://stopfals.md/feeds/posts/default → HTTP 404",
+    "https://stopfals.md/sitemap-news.xml → no items",
+    "https://stopfals.md/news-sitemap.xml → no items"
+   ]
+  },
+  {
+   "id": "ifcn-suara-com",
+   "host": "suara.com",
+   "tried": [
+    "https://www.suara.com/feed/ → HTTP 404",
+    "https://www.suara.com/rss → HTTP 404",
+    "https://www.suara.com/rss.xml → no items",
+    "https://www.suara.com/feed.xml → no items",
+    "https://www.suara.com/atom.xml → no items",
+    "https://www.suara.com/index.xml → no items",
+    "https://www.suara.com/feeds/posts/default → HTTP 404",
+    "https://www.suara.com/sitemap-news.xml → no items",
+    "https://www.suara.com/news-sitemap.xml → no items"
+   ]
+  },
+  {
+   "id": "ifcn-telemundo-com-noticias-t-verifica",
+   "host": "telemundo.com",
+   "tried": [
+    "https://www.telemundo.com/noticias/t-verifica/feed/ → HTTP 404",
+    "https://www.telemundo.com/noticias/t-verifica/rss → HTTP 404",
+    "https://www.telemundo.com/noticias/t-verifica/rss.xml → HTTP 404",
+    "https://www.telemundo.com/feed/ → HTTP 404",
+    "https://www.telemundo.com/rss → HTTP 404",
+    "https://www.telemundo.com/rss.xml → HTTP 404",
+    "https://www.telemundo.com/feed.xml → HTTP 404",
+    "https://www.telemundo.com/atom.xml → HTTP 404",
+    "https://www.telemundo.com/index.xml → HTTP 404",
+    "https://www.telemundo.com/feeds/posts/default → HTTP 404",
+    "https://www.telemundo.com/sitemap-news.xml → HTTP 404",
+    "https://www.telemundo.com/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-thip-media",
+   "host": "thip.media",
+   "tried": [
+    "https://www.thip.media → HTTP 403",
+    "https://www.thip.media/feed/ → HTTP 403",
+    "https://www.thip.media/rss → HTTP 403",
+    "https://www.thip.media/rss.xml → HTTP 403",
+    "https://www.thip.media/feed.xml → HTTP 403",
+    "https://www.thip.media/atom.xml → HTTP 403",
+    "https://www.thip.media/index.xml → HTTP 403",
+    "https://www.thip.media/feeds/posts/default → HTTP 403",
+    "https://www.thip.media/sitemap-news.xml → HTTP 403",
+    "https://www.thip.media/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "ifcn-thelallantop-com",
+   "host": "thelallantop.com",
+   "tried": [
+    "https://www.thelallantop.com/feed/ → HTTP 404",
+    "https://www.thelallantop.com/rss → HTTP 404",
+    "https://www.thelallantop.com/rss.xml → HTTP 404",
+    "https://www.thelallantop.com/feed.xml → HTTP 404",
+    "https://www.thelallantop.com/atom.xml → HTTP 404",
+    "https://www.thelallantop.com/index.xml → HTTP 404",
+    "https://www.thelallantop.com/feeds/posts/default → HTTP 404",
+    "https://www.thelallantop.com/sitemap-news.xml → HTTP 404",
+    "https://www.thelallantop.com/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-weeklystandard-com",
+   "host": "weeklystandard.com",
+   "tried": [
+    "http://www.Weeklystandard.com/feed/ → The operation was aborted due to timeout",
+    "http://www.Weeklystandard.com/rss → The operation was aborted due to timeout",
+    "http://www.Weeklystandard.com/rss.xml → The operation was aborted due to timeout",
+    "http://www.weeklystandard.com/feed/ → The operation was aborted due to timeout",
+    "http://www.weeklystandard.com/rss → The operation was aborted due to timeout",
+    "http://www.weeklystandard.com/rss.xml → The operation was aborted due to timeout",
+    "http://www.weeklystandard.com/feed.xml → The operation was aborted due to timeout",
+    "http://www.weeklystandard.com/atom.xml → The operation was aborted due to timeout",
+    "http://www.weeklystandard.com/index.xml → The operation was aborted due to timeout",
+    "http://www.weeklystandard.com/feeds/posts/default → The operation was aborted due to timeout",
+    "http://www.weeklystandard.com/sitemap-news.xml → The operation was aborted due to timeout",
+    "http://www.weeklystandard.com/news-sitemap.xml → The operation was aborted due to timeout"
+   ]
+  },
+  {
+   "id": "ifcn-t4p-co",
+   "host": "t4p.co",
+   "tried": [
+    "http://t4p.co/ → HTTP 403",
+    "http://t4p.co/feed/ → HTTP 404",
+    "http://t4p.co/rss → HTTP 404",
+    "http://t4p.co/rss.xml → HTTP 404",
+    "http://t4p.co/feed.xml → HTTP 404",
+    "http://t4p.co/atom.xml → HTTP 404",
+    "http://t4p.co/index.xml → HTTP 404",
+    "http://t4p.co/feeds/posts/default → HTTP 404",
+    "http://t4p.co/sitemap-news.xml → HTTP 404",
+    "http://t4p.co/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-telugupost-com",
+   "host": "telugupost.com",
+   "tried": [
+    "https://www.telugupost.com/ → HTTP 403",
+    "https://www.telugupost.com/feed/ → HTTP 403",
+    "https://www.telugupost.com/rss → HTTP 403",
+    "https://www.telugupost.com/rss.xml → HTTP 403",
+    "https://www.telugupost.com/feed.xml → HTTP 403",
+    "https://www.telugupost.com/atom.xml → HTTP 403",
+    "https://www.telugupost.com/index.xml → HTTP 403",
+    "https://www.telugupost.com/feeds/posts/default → HTTP 403",
+    "https://www.telugupost.com/sitemap-news.xml → HTTP 403",
+    "https://www.telugupost.com/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "ifcn-tempo-co",
+   "host": "tempo.co",
+   "tried": [
+    "https://www.tempo.co/ → HTTP 403",
+    "https://www.tempo.co/feed/ → HTTP 403",
+    "https://www.tempo.co/rss → HTTP 403",
+    "https://www.tempo.co/rss.xml → HTTP 403",
+    "https://www.tempo.co/feed.xml → HTTP 403",
+    "https://www.tempo.co/atom.xml → HTTP 403",
+    "https://www.tempo.co/index.xml → HTTP 403",
+    "https://www.tempo.co/feeds/posts/default → HTTP 403",
+    "https://www.tempo.co/sitemap-news.xml → HTTP 403",
+    "https://www.tempo.co/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "ifcn-thecanadianpressnews-ca",
+   "host": "thecanadianpressnews.ca",
+   "tried": [
+    "https://www.thecanadianpressnews.ca → HTTP 403",
+    "https://www.thecanadianpressnews.ca/feed/ → HTTP 403",
+    "https://www.thecanadianpressnews.ca/rss → HTTP 403",
+    "https://www.thecanadianpressnews.ca/rss.xml → HTTP 403",
+    "https://www.thecanadianpressnews.ca/feed.xml → HTTP 403",
+    "https://www.thecanadianpressnews.ca/atom.xml → HTTP 403",
+    "https://www.thecanadianpressnews.ca/index.xml → HTTP 403",
+    "https://www.thecanadianpressnews.ca/feeds/posts/default → HTTP 403",
+    "https://www.thecanadianpressnews.ca/sitemap-news.xml → HTTP 403",
+    "https://www.thecanadianpressnews.ca/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "ifcn-tsmliberia-com",
+   "host": "tsmliberia.com",
+   "tried": [
+    "https://tsmliberia.com/feed/ → HTTP 404",
+    "https://tsmliberia.com/rss → HTTP 404",
+    "https://tsmliberia.com/rss.xml → HTTP 404",
+    "https://tsmliberia.com/feed.xml → HTTP 404",
+    "https://tsmliberia.com/atom.xml → HTTP 404",
+    "https://tsmliberia.com/index.xml → HTTP 404",
+    "https://tsmliberia.com/feeds/posts/default → HTTP 404",
+    "https://tsmliberia.com/sitemap-news.xml → HTTP 404",
+    "https://tsmliberia.com/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-tstm-tw",
+   "host": "tstm.tw",
+   "tried": [
+    "https://tstm.tw/feed/ → HTTP 404",
+    "https://tstm.tw/rss → HTTP 404",
+    "https://tstm.tw/rss.xml → HTTP 404",
+    "https://tstm.tw/feed.xml → HTTP 404",
+    "https://tstm.tw/atom.xml → HTTP 404",
+    "https://tstm.tw/index.xml → HTTP 404",
+    "https://tstm.tw/feeds/posts/default → HTTP 404",
+    "https://tstm.tw/sitemap-news.xml → HTTP 404",
+    "https://tstm.tw/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-tirto-id",
+   "host": "tirto.id",
+   "tried": [
+    "https://tirto.id/ → HTTP 403",
+    "https://tirto.id/feed/ → HTTP 403",
+    "https://tirto.id/rss → HTTP 403",
+    "https://tirto.id/rss.xml → HTTP 403",
+    "https://tirto.id/feed.xml → HTTP 403",
+    "https://tirto.id/atom.xml → HTTP 403",
+    "https://tirto.id/index.xml → HTTP 403",
+    "https://tirto.id/feeds/posts/default → HTTP 403",
+    "https://tirto.id/sitemap-news.xml → HTTP 403",
+    "https://tirto.id/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "ifcn-tjekdet-dk",
+   "host": "tjekdet.dk",
+   "tried": [
+    "http://www.tjekdet.dk/feed/ → UND_ERR_SOCKET",
+    "http://www.tjekdet.dk/rss → UND_ERR_SOCKET",
+    "http://www.tjekdet.dk/rss.xml → UND_ERR_SOCKET",
+    "http://www.tjekdet.dk/feed.xml → UND_ERR_SOCKET",
+    "http://www.tjekdet.dk/atom.xml → UND_ERR_SOCKET",
+    "http://www.tjekdet.dk/index.xml → UND_ERR_SOCKET",
+    "http://www.tjekdet.dk/feeds/posts/default → UND_ERR_SOCKET",
+    "http://www.tjekdet.dk/sitemap-news.xml → UND_ERR_SOCKET",
+    "http://www.tjekdet.dk/news-sitemap.xml → UND_ERR_SOCKET"
+   ]
+  },
+  {
+   "id": "ifcn-noticias-uol-com-br-confere",
+   "host": "noticias.uol.com.br",
+   "tried": [
+    "https://noticias.uol.com.br/confere/ → HTTP 403",
+    "https://noticias.uol.com.br/confere/feed/ → HTTP 403",
+    "https://noticias.uol.com.br/confere/rss → HTTP 403",
+    "https://noticias.uol.com.br/confere/rss.xml → HTTP 403",
+    "https://noticias.uol.com.br/feed/ → HTTP 403",
+    "https://noticias.uol.com.br/rss → HTTP 403",
+    "https://noticias.uol.com.br/rss.xml → HTTP 403",
+    "https://noticias.uol.com.br/feed.xml → HTTP 403",
+    "https://noticias.uol.com.br/atom.xml → HTTP 403",
+    "https://noticias.uol.com.br/index.xml → HTTP 403",
+    "https://noticias.uol.com.br/feeds/posts/default → HTTP 403",
+    "https://noticias.uol.com.br/sitemap-news.xml → HTTP 403",
+    "https://noticias.uol.com.br/news-sitemap.xml → HTTP 403"
+   ]
+  },
+  {
+   "id": "ifcn-vrtnws-be",
+   "host": "vrtnws.be",
+   "tried": [
+    "https://www.vrtnws.be/feed/ → no items",
+    "https://www.vrtnws.be/rss → no items",
+    "https://www.vrtnws.be/rss.xml → HTTP 404",
+    "https://www.vrtnws.be/feed.xml → HTTP 404",
+    "https://www.vrtnws.be/atom.xml → HTTP 404",
+    "https://www.vrtnws.be/index.xml → HTTP 404",
+    "https://www.vrtnws.be/feeds/posts/default → no items",
+    "https://www.vrtnws.be/sitemap-news.xml → HTTP 404",
+    "https://www.vrtnws.be/news-sitemap.xml → HTTP 404"
+   ]
+  },
+  {
+   "id": "ifcn-viralcheck-pt",
+   "host": "viralcheck.pt",
+   "tried": [
+    "https://viralcheck.pt/feed/ → HTTP 415",
+    "https://viralcheck.pt/rss → HTTP 415",
+    "https://viralcheck.pt/rss.xml → HTTP 415",
+    "https://viralcheck.pt/feed.xml → HTTP 415",
+    "https://viralcheck.pt/atom.xml → HTTP 415",
+    "https://viralcheck.pt/index.xml → HTTP 415",
+    "https://viralcheck.pt/feeds/posts/default → HTTP 415",
+    "https://viralcheck.pt/sitemap-news.xml → HTTP 415",
+    "https://viralcheck.pt/news-sitemap.xml → HTTP 415"
+   ]
+  },
+  {
+   "id": "ifcn-metro-se-viralgranskaren",
+   "host": "metro.se",
+   "tried": [
+    "http://www.metro.se/viralgranskaren/feed/ → no items",
+    "http://www.metro.se/viralgranskaren/rss → no items",
+    "http://www.metro.se/viralgranskaren/rss.xml → no items",
+    "http://www.metro.se/feed/ → no items",
+    "http://www.metro.se/rss → no items",
+    "http://www.metro.se/rss.xml → no items",
+    "http://www.metro.se/feed.xml → no items",
+    "http://www.metro.se/atom.xml → no items",
+    "http://www.metro.se/index.xml → no items",
+    "http://www.metro.se/feeds/posts/default → no items",
+    "http://www.metro.se/sitemap-news.xml → no items",
+    "http://www.metro.se/news-sitemap.xml → no items"
+   ]
+  },
+  {
+   "id": "ifcn-youturn-in",
+   "host": "youturn.in",
+   "tried": [
+    "https://youturn.in/feed/ → no items",
+    "https://youturn.in/rss → no items",
+    "https://youturn.in/rss.xml → no items",
+    "https://youturn.in/feed.xml → no items",
+    "https://youturn.in/atom.xml → no items",
+    "https://youturn.in/index.xml → no items",
+    "https://youturn.in/feeds/posts/default → no items",
+    "https://youturn.in/sitemap-news.xml → no items",
+    "https://youturn.in/news-sitemap.xml → no items"
+   ]
+  }
+ ]
+}
