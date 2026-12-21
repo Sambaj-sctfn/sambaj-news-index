@@ -1,0 +1,806 @@
+{
+ "v": 1,
+ "updatedAt": "2026-12-21T18:12:13.806Z",
+ "windowDays": 60,
+ "N": 1420,
+ "avgdl": 33.25,
+ "nextId": 1420,
+ "bucketSize": 500,
+ "termShards": 64,
+ "buckets": [
+  {
+   "b": 0,
+   "n": 500,
+   "newest": "2026-12-21T17:56:02.326Z"
+  },
+  {
+   "b": 1,
+   "n": 500,
+   "newest": "2026-12-21T17:54:56.000Z"
+  },
+  {
+   "b": 2,
+   "n": 420,
+   "newest": "2026-12-21T18:09:44.000Z"
+  }
+ ],
+ "oldest": "2026-10-30T00:00:00.000Z",
+ "run": {
+  "added": 38,
+  "leadsFetched": 0,
+  "ms": 20213,
+  "feedsOk": 48,
+  "feeds": 49
+ },
+ "outlets": {
+  "irna": {
+   "name": "IRNA",
+   "nameFa": "ایرنا",
+   "host": "irna.ir",
+   "lang": "fa",
+   "kind": "wire"
+  },
+  "isna": {
+   "name": "ISNA",
+   "nameFa": "ایسنا",
+   "host": "isna.ir",
+   "lang": "fa",
+   "kind": "wire"
+  },
+  "mehr": {
+   "name": "Mehr News",
+   "nameFa": "خبرگزاری مهر",
+   "host": "mehrnews.com",
+   "lang": "fa",
+   "kind": "wire"
+  },
+  "tasnim": {
+   "name": "Tasnim",
+   "nameFa": "خبرگزاری تسنیم",
+   "host": "tasnimnews.com",
+   "lang": "fa",
+   "kind": "wire",
+   "via": "mixed"
+  },
+  "fars": {
+   "name": "Fars",
+   "nameFa": "خبرگزاری فارس",
+   "host": "farsnews.ir",
+   "lang": "fa",
+   "kind": "wire",
+   "via": "mixed"
+  },
+  "hamshahri": {
+   "name": "Hamshahri Online",
+   "nameFa": "همشهری آنلاین",
+   "host": "hamshahrionline.ir",
+   "lang": "fa",
+   "kind": "outlet"
+  },
+  "khabaronline": {
+   "name": "Khabaronline",
+   "nameFa": "خبرآنلاین",
+   "host": "khabaronline.ir",
+   "lang": "fa",
+   "kind": "outlet"
+  },
+  "entekhab": {
+   "name": "Entekhab",
+   "nameFa": "انتخاب",
+   "host": "entekhab.ir",
+   "lang": "fa",
+   "kind": "outlet",
+   "via": "mixed"
+  },
+  "etemad": {
+   "name": "Etemad",
+   "nameFa": "روزنامه اعتماد",
+   "host": "etemadnewspaper.ir",
+   "lang": "fa",
+   "kind": "outlet",
+   "via": "gnews"
+  },
+  "donya": {
+   "name": "Donya-e-Eqtesad",
+   "nameFa": "دنیای اقتصاد",
+   "host": "donya-e-eqtesad.com",
+   "lang": "fa",
+   "kind": "outlet"
+  },
+  "ilna": {
+   "name": "ILNA",
+   "nameFa": "ایلنا",
+   "host": "ilna.ir",
+   "lang": "fa",
+   "kind": "outlet"
+  },
+  "asriran": {
+   "name": "Asr Iran",
+   "nameFa": "عصر ایران",
+   "host": "asriran.com",
+   "lang": "fa",
+   "kind": "outlet",
+   "via": "mixed"
+  },
+  "tabnak": {
+   "name": "Tabnak",
+   "nameFa": "تابناک",
+   "host": "tabnak.ir",
+   "lang": "fa",
+   "kind": "outlet"
+  },
+  "iribnews": {
+   "name": "IRIB News",
+   "nameFa": "خبرگزاری صداوسیما",
+   "host": "iribnews.ir",
+   "lang": "fa",
+   "kind": "outlet",
+   "via": "mixed"
+  },
+  "yjc": {
+   "name": "YJC",
+   "nameFa": "باشگاه خبرنگاران جوان",
+   "host": "yjc.ir",
+   "lang": "fa",
+   "kind": "outlet",
+   "via": "mixed"
+  },
+  "bbc-persian": {
+   "name": "BBC Persian",
+   "nameFa": "بی‌بی‌سی فارسی",
+   "host": "bbc.com",
+   "lang": "fa",
+   "kind": "outlet"
+  },
+  "radiofarda": {
+   "name": "Radio Farda",
+   "nameFa": "رادیو فردا",
+   "host": "radiofarda.com",
+   "lang": "fa",
+   "kind": "outlet"
+  },
+  "dw-persian": {
+   "name": "DW Persian",
+   "nameFa": "دویچه‌وله فارسی",
+   "host": "dw.com",
+   "lang": "fa",
+   "kind": "outlet"
+  },
+  "euronews-persian": {
+   "name": "Euronews Persian",
+   "nameFa": "یورونیوز فارسی",
+   "host": "parsi.euronews.com",
+   "lang": "fa",
+   "kind": "outlet",
+   "via": "mixed"
+  },
+  "independent-persian": {
+   "name": "Independent Persian",
+   "nameFa": "ایندیپندنت فارسی",
+   "host": "independentpersian.com",
+   "lang": "fa",
+   "kind": "outlet"
+  },
+  "iranintl": {
+   "name": "Iran International",
+   "nameFa": "ایران اینترنشنال",
+   "host": "iranintl.com",
+   "lang": "fa",
+   "kind": "outlet"
+  },
+  "factnameh": {
+   "name": "Factnameh",
+   "nameFa": "فکت‌نامه",
+   "host": "factnameh.com",
+   "lang": "fa",
+   "kind": "factcheck"
+  },
+  "reuters": {
+   "name": "Reuters",
+   "nameFa": "رویترز",
+   "host": "reuters.com",
+   "lang": "en",
+   "kind": "wire",
+   "via": "gnews"
+  },
+  "ap": {
+   "name": "Associated Press",
+   "nameFa": "آسوشیتدپرس",
+   "host": "apnews.com",
+   "lang": "en",
+   "kind": "wire",
+   "via": "gnews"
+  },
+  "afp": {
+   "name": "AFP",
+   "nameFa": "خبرگزاری فرانسه",
+   "host": "afp.com",
+   "lang": "en",
+   "kind": "wire",
+   "via": "gnews"
+  },
+  "irna-en": {
+   "name": "IRNA English",
+   "nameFa": "ایرنا انگلیسی",
+   "host": "irna.ir",
+   "lang": "en",
+   "kind": "wire"
+  },
+  "un-news": {
+   "name": "UN News",
+   "nameFa": "اخبار سازمان ملل",
+   "host": "news.un.org",
+   "lang": "en",
+   "kind": "primary"
+  },
+  "bbc": {
+   "name": "BBC News",
+   "nameFa": "بی‌بی‌سی",
+   "host": "bbc.com",
+   "lang": "en",
+   "kind": "outlet"
+  },
+  "guardian": {
+   "name": "The Guardian",
+   "nameFa": "گاردین",
+   "host": "theguardian.com",
+   "lang": "en",
+   "kind": "outlet",
+   "via": "mixed"
+  },
+  "aljazeera": {
+   "name": "Al Jazeera",
+   "nameFa": "الجزیره",
+   "host": "aljazeera.com",
+   "lang": "en",
+   "kind": "outlet"
+  },
+  "npr": {
+   "name": "NPR",
+   "nameFa": "ان‌پی‌آر",
+   "host": "npr.org",
+   "lang": "en",
+   "kind": "outlet"
+  },
+  "dw": {
+   "name": "DW",
+   "nameFa": "دویچه‌وله",
+   "host": "dw.com",
+   "lang": "en",
+   "kind": "outlet"
+  },
+  "france24": {
+   "name": "France 24",
+   "nameFa": "فرانس ۲۴",
+   "host": "france24.com",
+   "lang": "en",
+   "kind": "outlet"
+  },
+  "euronews": {
+   "name": "Euronews",
+   "nameFa": "یورونیوز",
+   "host": "euronews.com",
+   "lang": "en",
+   "kind": "outlet"
+  },
+  "cbs": {
+   "name": "CBS News",
+   "nameFa": "سی‌بی‌اس",
+   "host": "cbsnews.com",
+   "lang": "en",
+   "kind": "outlet"
+  },
+  "abc": {
+   "name": "ABC News",
+   "nameFa": "ای‌بی‌سی",
+   "host": "abcnews.go.com",
+   "lang": "en",
+   "kind": "outlet"
+  },
+  "tehrantimes": {
+   "name": "Tehran Times",
+   "nameFa": "تهران تایمز",
+   "host": "tehrantimes.com",
+   "lang": "en",
+   "kind": "outlet"
+  },
+  "rferl": {
+   "name": "RFE/RL",
+   "nameFa": "رادیو اروپای آزاد",
+   "host": "rferl.org",
+   "lang": "en",
+   "kind": "outlet"
+  },
+  "who": {
+   "name": "WHO",
+   "nameFa": "سازمان جهانی بهداشت",
+   "host": "who.int",
+   "lang": "en",
+   "kind": "primary"
+  },
+  "fullfact": {
+   "name": "Full Fact",
+   "nameFa": "فول‌فکت",
+   "host": "fullfact.org",
+   "lang": "en",
+   "kind": "factcheck"
+  },
+  "snopes": {
+   "name": "Snopes",
+   "nameFa": "اسنوپس",
+   "host": "snopes.com",
+   "lang": "en",
+   "kind": "factcheck"
+  },
+  "factcheck-org": {
+   "name": "FactCheck.org",
+   "nameFa": "فکت‌چک",
+   "host": "factcheck.org",
+   "lang": "en",
+   "kind": "factcheck"
+  },
+  "politifact": {
+   "name": "PolitiFact",
+   "nameFa": "پالیتی‌فکت",
+   "host": "politifact.com",
+   "lang": "en",
+   "kind": "factcheck",
+   "via": "gnews"
+  },
+  "leadstories": {
+   "name": "Lead Stories",
+   "nameFa": "لید استوریز",
+   "host": "leadstories.com",
+   "lang": "en",
+   "kind": "factcheck"
+  },
+  "sciencefeedback": {
+   "name": "Science Feedback",
+   "nameFa": "ساینس فیدبک",
+   "host": "science.feedback.org",
+   "lang": "en",
+   "kind": "factcheck"
+  },
+  "misbar": {
+   "name": "Misbar",
+   "nameFa": "مسبار",
+   "host": "misbar.com",
+   "lang": "en",
+   "kind": "factcheck"
+  },
+  "afp-factcheck": {
+   "name": "AFP Fact Check",
+   "nameFa": "راستی‌آزمایی خبرگزاری فرانسه",
+   "host": "factcheck.afp.com",
+   "lang": "en",
+   "kind": "factcheck",
+   "via": "gnews"
+  },
+  "reuters-factcheck": {
+   "name": "Reuters Fact Check",
+   "nameFa": "راستی‌آزمایی رویترز",
+   "host": "reuters.com",
+   "lang": "en",
+   "kind": "factcheck",
+   "via": "gnews"
+  },
+  "africacheck": {
+   "name": "Africa Check",
+   "nameFa": "آفریقا چک",
+   "host": "africacheck.org",
+   "lang": "en",
+   "kind": "factcheck",
+   "via": "gnews"
+  }
+ },
+ "feeds": [
+  {
+   "id": "irna",
+   "ok": true,
+   "items": 30,
+   "added": 3,
+   "ms": 1649,
+   "errors": []
+  },
+  {
+   "id": "isna",
+   "ok": true,
+   "items": 30,
+   "added": 3,
+   "ms": 1515,
+   "errors": []
+  },
+  {
+   "id": "mehr",
+   "ok": true,
+   "items": 30,
+   "added": 4,
+   "ms": 1512,
+   "errors": []
+  },
+  {
+   "id": "tasnim",
+   "ok": true,
+   "items": 0,
+   "added": 0,
+   "ms": 3077,
+   "errors": [
+    "https://www.tasnimnews.com/fa/rss/feed/0/7/0/: ENOTFOUND"
+   ]
+  },
+  {
+   "id": "fars",
+   "ok": true,
+   "items": 15,
+   "added": 0,
+   "ms": 4519,
+   "errors": [
+    "https://www.farsnews.ir/rss: ERR_TLS_CERT_ALTNAME_INVALID"
+   ]
+  },
+  {
+   "id": "hamshahri",
+   "ok": true,
+   "items": 30,
+   "added": 1,
+   "ms": 2321,
+   "errors": []
+  },
+  {
+   "id": "khabaronline",
+   "ok": true,
+   "items": 30,
+   "added": 2,
+   "ms": 4814,
+   "errors": []
+  },
+  {
+   "id": "entekhab",
+   "ok": true,
+   "items": 100,
+   "added": 1,
+   "ms": 10752,
+   "errors": [
+    "https://www.entekhab.ir/fa/rss/allnews: UND_ERR_CONNECT_TIMEOUT"
+   ]
+  },
+  {
+   "id": "etemad",
+   "ok": true,
+   "items": 0,
+   "added": 0,
+   "ms": 9252,
+   "errors": []
+  },
+  {
+   "id": "donya",
+   "ok": true,
+   "items": 30,
+   "added": 2,
+   "ms": 7785,
+   "errors": []
+  },
+  {
+   "id": "ilna",
+   "ok": true,
+   "items": 30,
+   "added": 2,
+   "ms": 8353,
+   "errors": []
+  },
+  {
+   "id": "asriran",
+   "ok": true,
+   "items": 0,
+   "added": 0,
+   "ms": 10235,
+   "errors": [
+    "https://www.asriran.com/fa/rss/allnews: UND_ERR_CONNECT_TIMEOUT"
+   ]
+  },
+  {
+   "id": "tabnak",
+   "ok": true,
+   "items": 30,
+   "added": 0,
+   "ms": 7967,
+   "errors": []
+  },
+  {
+   "id": "iribnews",
+   "ok": true,
+   "items": 8,
+   "added": 1,
+   "ms": 10428,
+   "errors": [
+    "https://www.iribnews.ir/fa/rss/allnews: UND_ERR_CONNECT_TIMEOUT"
+   ]
+  },
+  {
+   "id": "yjc",
+   "ok": true,
+   "items": 100,
+   "added": 1,
+   "ms": 10472,
+   "errors": [
+    "https://www.yjc.ir/fa/rss/allnews: UND_ERR_CONNECT_TIMEOUT"
+   ]
+  },
+  {
+   "id": "bbc-persian",
+   "ok": true,
+   "items": 29,
+   "added": 0,
+   "ms": 3627,
+   "errors": []
+  },
+  {
+   "id": "radiofarda",
+   "ok": true,
+   "items": 20,
+   "added": 1,
+   "ms": 2836,
+   "errors": []
+  },
+  {
+   "id": "dw-persian",
+   "ok": true,
+   "items": 17,
+   "added": 0,
+   "ms": 1794,
+   "errors": []
+  },
+  {
+   "id": "euronews-persian",
+   "ok": true,
+   "items": 50,
+   "added": 0,
+   "ms": 8079,
+   "errors": []
+  },
+  {
+   "id": "independent-persian",
+   "ok": true,
+   "items": 10,
+   "added": 0,
+   "ms": 326,
+   "errors": []
+  },
+  {
+   "id": "iranintl",
+   "ok": true,
+   "items": 50,
+   "added": 0,
+   "ms": 459,
+   "errors": []
+  },
+  {
+   "id": "factnameh",
+   "ok": true,
+   "items": 10,
+   "added": 0,
+   "ms": 771,
+   "errors": []
+  },
+  {
+   "id": "reuters",
+   "ok": true,
+   "items": 100,
+   "added": 3,
+   "ms": 3011,
+   "errors": []
+  },
+  {
+   "id": "ap",
+   "ok": true,
+   "items": 100,
+   "added": 3,
+   "ms": 5528,
+   "errors": []
+  },
+  {
+   "id": "afp",
+   "ok": true,
+   "items": 100,
+   "added": 9,
+   "ms": 1553,
+   "errors": []
+  },
+  {
+   "id": "irna-en",
+   "ok": true,
+   "items": 30,
+   "added": 0,
+   "ms": 1566,
+   "errors": []
+  },
+  {
+   "id": "un-news",
+   "ok": true,
+   "items": 30,
+   "added": 0,
+   "ms": 34,
+   "errors": []
+  },
+  {
+   "id": "bbc",
+   "ok": true,
+   "items": 70,
+   "added": 0,
+   "ms": 30,
+   "errors": []
+  },
+  {
+   "id": "guardian",
+   "ok": true,
+   "items": 100,
+   "added": 1,
+   "ms": 9389,
+   "errors": [
+    "https://www.theguardian.com/world/rss: HTTP 403"
+   ]
+  },
+  {
+   "id": "aljazeera",
+   "ok": true,
+   "items": 25,
+   "added": 0,
+   "ms": 172,
+   "errors": []
+  },
+  {
+   "id": "npr",
+   "ok": true,
+   "items": 20,
+   "added": 0,
+   "ms": 144,
+   "errors": []
+  },
+  {
+   "id": "dw",
+   "ok": true,
+   "items": 135,
+   "added": 0,
+   "ms": 8,
+   "errors": []
+  },
+  {
+   "id": "france24",
+   "ok": true,
+   "items": 24,
+   "added": 0,
+   "ms": 94,
+   "errors": []
+  },
+  {
+   "id": "euronews",
+   "ok": true,
+   "items": 50,
+   "added": 1,
+   "ms": 103,
+   "errors": []
+  },
+  {
+   "id": "cbs",
+   "ok": true,
+   "items": 30,
+   "added": 0,
+   "ms": 33,
+   "errors": []
+  },
+  {
+   "id": "abc",
+   "ok": true,
+   "items": 25,
+   "added": 0,
+   "ms": 153,
+   "errors": []
+  },
+  {
+   "id": "tehrantimes",
+   "ok": true,
+   "items": 30,
+   "added": 0,
+   "ms": 1098,
+   "errors": []
+  },
+  {
+   "id": "rferl",
+   "ok": true,
+   "items": 20,
+   "added": 0,
+   "ms": 166,
+   "errors": []
+  },
+  {
+   "id": "who",
+   "ok": true,
+   "items": 83,
+   "added": 0,
+   "ms": 425,
+   "errors": []
+  },
+  {
+   "id": "fullfact",
+   "ok": true,
+   "items": 10,
+   "added": 0,
+   "ms": 361,
+   "errors": []
+  },
+  {
+   "id": "snopes",
+   "ok": true,
+   "items": 20,
+   "added": 0,
+   "ms": 48,
+   "errors": []
+  },
+  {
+   "id": "factcheck-org",
+   "ok": false,
+   "items": 0,
+   "added": 0,
+   "ms": 215,
+   "errors": [
+    "https://www.factcheck.org/feed/: HTTP 403"
+   ]
+  },
+  {
+   "id": "politifact",
+   "ok": true,
+   "items": 4,
+   "added": 0,
+   "ms": 6805,
+   "errors": []
+  },
+  {
+   "id": "leadstories",
+   "ok": true,
+   "items": 15,
+   "added": 0,
+   "ms": 160,
+   "errors": []
+  },
+  {
+   "id": "sciencefeedback",
+   "ok": true,
+   "items": 10,
+   "added": 0,
+   "ms": 1192,
+   "errors": []
+  },
+  {
+   "id": "misbar",
+   "ok": true,
+   "items": 8,
+   "added": 0,
+   "ms": 937,
+   "errors": []
+  },
+  {
+   "id": "afp-factcheck",
+   "ok": true,
+   "items": 100,
+   "added": 0,
+   "ms": 4262,
+   "errors": []
+  },
+  {
+   "id": "reuters-factcheck",
+   "ok": true,
+   "items": 8,
+   "added": 0,
+   "ms": 1645,
+   "errors": []
+  },
+  {
+   "id": "africacheck",
+   "ok": true,
+   "items": 18,
+   "added": 0,
+   "ms": 8320,
+   "errors": []
+  }
+ ]
+}
